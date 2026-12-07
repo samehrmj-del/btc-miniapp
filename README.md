@@ -101,3 +101,9 @@ https://samehrmj-del.github.io/btc-miniapp/
 - به‌روزرسانی خودکار هر ۶۰ ثانیه است (قابل خاموش‌کردن؛ انتخاب شما در مرورگر ذخیره می‌شود). اگر دریافت ناموفق باشد، آخرین اعداد می‌ماند و پیام «قیمت تازه خوانده نشد» نمایش داده می‌شود.
 - روند: «صعودی» یعنی قیمت بالای میانگین ۲۰، میانگین ۲۰ بالای میانگین ۵۰ و شیب میانگین ۲۰ (۵ کندل) مثبت؛ «نزولی» برعکس؛ بقیه «خنثی».
 - حمایت/مقاومت: نزدیک‌ترین کف/سقف چرخشی (پنجره ۳ کندل در ۱۲۰ کندل اخیر). اگر قیمت از همه کف‌ها پایین‌تر رفته باشد، «کف اخیر» نشان داده می‌شود.
+
+## Live chart (Persian app)
+`chart.js` draws the 15m/1H/4H/1D/3D chart with TradingView Lightweight Charts™ v4.2.3 (Apache-2.0),
+self-hosted in `vendor/` (license + NOTICE there) so no CDN is needed. Data: Nobitex UDF candles (BTCUSDT / BTCIRT),
+last candle polled every 7 s while the page is visible. Overlays: support/resistance and the current signal plan.
+It only reads data; signal/alert logic in `core.js` is untouched.

@@ -1,0 +1,6 @@
+TradingView Lightweight Charts™
+Copyright (с) 2025 TradingView, Inc. https://www.tradingview.com/
+
+vendor/lightweight-charts.standalone.production.js is v4.2.3 of the
+lightweight-charts npm package, unmodified, licensed under the Apache License 2.0
+(see LIGHTWEIGHT-CHARTS-LICENSE.txt). Self-hosted so the chart works where CDNs are filtered.
