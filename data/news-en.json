@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:12:32.222Z",
+  "updatedAt": "2026-12-07T22:12:30.613Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 31
+      "items": 30
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-07T21:21:48.000Z"
+    },
     {
       "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
       "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-07T11:38:28.000Z"
-    },
-    {
-      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-      "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-      "source": "Decrypt",
-      "time": "2026-12-07T11:28:35.000Z"
     }
   ]
 }
