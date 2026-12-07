@@ -54,10 +54,15 @@ async function send(chatId, text) {
 }
 async function findChat() {
   try {
-    const ups = await tg('getUpdates', { limit: 100, allowed_updates: ['message'] });
-    const priv = ups.map(u => u.message).filter(m => m && m.chat && m.chat.type === 'private');
-    return priv.length ? String(priv[priv.length - 1].chat.id) : null;
-  } catch (e) { console.warn(e.message); return null; }
+    const me = await tg('getMe');
+    const wh = await tg('getWebhookInfo').catch(() => ({}));
+    console.log(`bot @${me.username}; webhook: ${wh.url ? 'SET (blocks getUpdates)' : 'none'}; pending: ${wh.pending_update_count ?? '?'}`);
+    const ups = await tg('getUpdates', { limit: 100 });
+    console.log('getUpdates:', ups.length, 'updates', JSON.stringify(ups.map(u => Object.keys(u).filter(k => k !== 'update_id'))));
+    const chats = ups.map(u => (u.message || u.edited_message || u.my_chat_member || (u.callback_query && u.callback_query.message) || {}).chat)
+      .filter(c => c && c.type === 'private');
+    return chats.length ? String(chats[chats.length - 1].id) : null;
+  } catch (e) { console.warn('getUpdates failed:', e.message); return null; }
 }
 
 const DISC = 'صرفاً آموزشی؛ پیشنهاد خرید/فروش نیست.';
