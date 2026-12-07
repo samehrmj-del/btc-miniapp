@@ -2,3 +2,6 @@ name = "btc-miniapp-bot"
 main = "worker.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
+
+[triggers]
+crons = ["4,19,34,49 * * * *", "12 * * * *"]

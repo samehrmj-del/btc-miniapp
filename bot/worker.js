@@ -638,5 +638,15 @@ export default {
     // (callback queries: answered implicitly by the new message; spinner times out on its own)
     return new Response(JSON.stringify({ method: 'sendMessage', chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, reply_markup: kb() }),
       { headers: { 'content-type': 'application/json' } });
+  },
+  // Cron Trigger: GitHub's own schedule never fires for this repo, so the worker dispatches the workflows.
+  async scheduled(ev, env, ctx) {
+    if (!env.GH_TOKEN) return;
+    const wf = ev.cron === '12 * * * *' ? 'news.yml' : 'alerts.yml';
+    ctx.waitUntil(fetch('https://api.github.com/repos/samehrmj-del/btc-miniapp/actions/workflows/' + wf + '/dispatches', {
+      method: 'POST',
+      headers: { 'Authorization': 'Bearer ' + env.GH_TOKEN, 'Accept': 'application/vnd.github+json', 'User-Agent': 'btc-miniapp-bot', 'X-GitHub-Api-Version': '2022-11-28' },
+      body: JSON.stringify({ ref: 'main' })
+    }));
   }
 };
