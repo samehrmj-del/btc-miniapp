@@ -626,7 +626,7 @@ async function route(cmd) {
 // ---- public market-data proxy for the mini app (Binance/Coinbase are unreachable from Iran) ----
 // GET /api/klines?symbol=BTCUSDT&interval=1h&limit=N  -> Binance kline array format
 // GET /api/ticker24h?symbol=BTCUSDT                    -> Binance 24hr ticker fields
-// Order: data-api.binance.vision -> api.exchange.coinbase.com -> OKX. Cached 30-60s in caches.default. CORS *.
+// Order: data-api.binance.vision -> api.exchange.coinbase.com -> OKX -> Bitstamp. Cached 30-60s in caches.default. CORS *.
 const PX_IV = { '15m': 900, '1h': 3600, '4h': 14400, '1d': 86400, '3d': 259200 };
 const PX_CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, OPTIONS', 'Access-Control-Expose-Headers': 'X-Source' };
 async function pxJ(url, ms = 6000) {
@@ -661,13 +661,22 @@ async function pxOkxK(iv, limit) { // newest first, 300 per page, paged with `af
   const bar = { '15m': '15m', '1h': '1H', '4h': '4H', '1d': '1Dutc', '3d': '3Dutc' }[iv], sec = PX_IV[iv], m = {};
   let after = '';
   for (let p = 0; p < 4 && Object.keys(m).length < limit; p++) {
-    const j = await pxJ(`https://www.okx.com/api/v5/market/candles?instId=BTC-USDT&bar=${bar}&limit=300${after ? '&after=' + after : ''}`);
+    const u = `https://www.okx.com/api/v5/market/candles?instId=BTC-USDT&bar=${bar}&limit=300${after ? '&after=' + after : ''}`;
+    let j; for (let t = 0; ; t++) { try { j = await pxJ(u); break; } catch (e) {
+      if (t < 2 && /HTTP 429/.test(e.message)) { await new Promise(r => setTimeout(r, 400 * (t + 1))); continue; }
+      if (p > 0 && Object.keys(m).length >= 100) { j = null; break; } throw e; } }
+    if (!j) break;
     if (!j || j.code !== '0' || !j.data || !j.data.length) break;
     j.data.forEach(k => { m[k[0]] = pxK(Math.floor(+k[0] / 1000), k[1], k[2], k[3], k[4], k[5], sec); });
     after = j.data[j.data.length - 1][0];
   }
   const rows = Object.values(m).sort((a, b) => a[0] - b[0]); if (!rows.length) throw new Error('okx empty');
   return rows.slice(-limit);
+}
+async function pxBitstampK(iv, limit) { // ascending; steps include 3d; up to 1000
+  const sec = PX_IV[iv], j = await pxJ(`https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=${sec}&limit=${limit}`);
+  const a = j && j.data && j.data.ohlc; if (!a || !a.length) throw new Error('bitstamp empty');
+  return a.map(k => pxK(+k.timestamp, k.open, k.high, k.low, k.close, k.volume, sec));
 }
 async function pxTicker() {
   const srcs = [
@@ -680,12 +689,16 @@ async function pxTicker() {
     ['okx', async () => { const j = await pxJ('https://www.okx.com/api/v5/market/ticker?instId=BTC-USDT'); const d = j && j.data && j.data[0];
       if (!d || !(+d.last > 0)) throw new Error('okx ticker'); const last = +d.last, open = +d.open24h;
       return { symbol: 'BTCUSDT', lastPrice: d.last, openPrice: d.open24h, highPrice: d.high24h, lowPrice: d.low24h, volume: d.vol24h,
+        priceChange: String(last - open), priceChangePercent: String(((last / open - 1) * 100).toFixed(3)) }; }],
+    ['bitstamp', async () => { const j = await pxJ('https://www.bitstamp.net/api/v2/ticker/btcusd/'); const last = +j.last, open = +j.open_24;
+      if (!(last > 0)) throw new Error('bitstamp ticker');
+      return { symbol: 'BTCUSDT', lastPrice: j.last, openPrice: j.open_24, highPrice: j.high, lowPrice: j.low, volume: j.volume,
         priceChange: String(last - open), priceChangePercent: String(((last / open - 1) * 100).toFixed(3)) }; }]];
-  let err; for (const [n, f] of srcs) { try { return [n, await f()]; } catch (e) { err = e; } } throw err;
+  const errs = []; for (const [n, f] of srcs) { try { return [n, await f(), errs]; } catch (e) { errs.push(n + ': ' + (e && e.message)); } } throw new Error(errs.join('; '));
 }
 async function pxKlines(iv, limit) {
-  let err; for (const [n, f] of [['binance', pxBinanceK], ['coinbase', pxCoinbaseK], ['okx', pxOkxK]]) {
-    try { return [n, await f(iv, limit)]; } catch (e) { err = e; } } throw err;
+  const errs = []; for (const [n, f] of [['binance', pxBinanceK], ['coinbase', pxCoinbaseK], ['okx', pxOkxK], ['bitstamp', pxBitstampK]]) {
+    try { return [n, await f(iv, limit), errs]; } catch (e) { errs.push(n + ': ' + (e && e.message)); } } throw new Error(errs.join('; '));
 }
 async function proxyApi(req, url, ctx) {
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...PX_CORS, 'Access-Control-Max-Age': '86400' } });
@@ -702,8 +715,9 @@ async function proxyApi(req, url, ctx) {
   const hit = await cache.match(ck);
   if (hit) { const r = new Response(hit.body, hit); r.headers.set('X-Cache', 'HIT'); return r; }
   try {
-    const [src, data] = await job();
+    const [src, data, errs] = await job();
     const r = new Response(JSON.stringify(data), { headers: { ...PX_CORS, 'content-type': 'application/json', 'cache-control': 'public, max-age=' + ttl, 'X-Source': src, 'X-Cache': 'MISS' } });
+    if (errs && errs.length) r.headers.set('X-Skipped', errs.join('; ').slice(0, 300));
     ctx.waitUntil(cache.put(ck, r.clone()));
     return r;
   } catch (e) { return bad('all upstream sources failed: ' + (e && e.message), 502); }
