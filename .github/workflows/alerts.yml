@@ -1,7 +1,7 @@
 name: BTC 4H alerts
 on:
   schedule:
-    - cron: '3,18,33,48 * * * *'
+    - cron: '4,19,34,49 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
