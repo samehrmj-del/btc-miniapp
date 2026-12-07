@@ -35,7 +35,7 @@
       "sent": true
     }
   ],
-  "updatedAt": "2026-12-07T17:55:27.532Z",
+  "updatedAt": "2026-12-07T19:04:14.846Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -71,6 +71,16 @@
       "confidence": 8,
       "price": 14166000007,
       "alertAt": 0
+    }
+  },
+  "regime1h": {
+    "BTCUSDT": {
+      "regime": "up",
+      "flipT": 1796625000
+    },
+    "BTCIRT": {
+      "regime": "up",
+      "flipT": 1796628600
     }
   }
 }
