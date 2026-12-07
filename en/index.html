@@ -148,6 +148,26 @@ canvas{display:block;width:100%;height:180px}
 .credit{font-size:11px;color:var(--hint);margin-top:6px}
 .credit a{color:var(--accent);text-decoration:none}
 .sdet .sig .sig-tf{margin-top:0}
+/* trader tools: confluence card + tools section */
+.cf>summary,.tl>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:13px;font-weight:700}
+.cf>summary::-webkit-details-marker,.tl>summary::-webkit-details-marker{display:none}
+.cf>summary:after,.tl>summary:after{content:'▾';color:var(--hint);transition:transform .2s;flex:none}
+.cf[open]>summary:after,.tl[open]>summary:after{transform:rotate(180deg)}
+.cf .chips{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;min-width:0;flex:1}
+.cfc{font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:8px;background:var(--line);white-space:nowrap}
+.cfc.g{color:var(--up)} .cfc.r{color:var(--down)}
+.cft{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px;table-layout:fixed}
+.cft th{font-weight:600;color:var(--hint);text-align:center;padding:3px 2px;font-size:11px}
+.cft th:first-child,.cft td:first-child{text-align:left;width:31%}
+.cft th:nth-child(2),.cft th:nth-child(3),.cft td:nth-child(2),.cft td:nth-child(3){width:11%;text-align:center}
+.cft td{padding:5px 2px;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.cft td:last-child{color:var(--hint);font-size:11px}
+.tl .sec{font-size:12px;font-weight:700;margin:10px 0 6px;color:var(--accent)}
+.tl .ln{font-size:12px;line-height:1.7;overflow-wrap:anywhere}
+.tl .rd{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:8px;background:var(--line)}
+.tl .grid{gap:6px} .tl .cell .val{font-size:13.5px} .tl .cell .note{white-space:normal}
+.cf .dsc,.tl .dsc{font-size:11px;color:var(--hint);margin-top:8px;line-height:1.7}
+.dsc{font-size:11px;color:var(--hint);margin-top:8px}
 </style>
 </head>
 <body>
@@ -181,6 +201,7 @@ canvas{display:block;width:100%;height:180px}
 <!-- timeframe tabs: strip, price/chart card (chart host persists across re-renders), indicators, plan, alignment -->
 <div id="tfView">
   <div id="strip"></div>
+  <div id="confl"></div>
   <div class="card" id="pcard">
     <div class="head"><div class="price" id="pPrice"><span class="na">Loading…</span></div><div class="sub" id="pCandle"></div></div>
     <div id="tvHost" class="tvhost"></div>
@@ -195,7 +216,7 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="disc">Algorithmic and educational, not financial advice.</div>
 
-<script src="../core.js?v=5"></script>
+<script src="../core.js?v=6"></script>
 <script>
 (function(){
   var C = window.CORE, $ = function(id){return document.getElementById(id);};
@@ -249,7 +270,7 @@ canvas{display:block;width:100%;height:180px}
             set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}},
             json:function(k,d){ try{ var v=localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }};
   var S = { tab:LS.get('btc_en_tab','4h'), auto:LS.get('btc_en_auto','1')==='1', candles:{}, tick:null, src:null,
-    lastOk:null, busy:false, priceFail:false, failAll:false, files:{}, filesAt:0, unread:+LS.get('btc_en_alert_unread','0')||0, sigOpen:false };
+    lastOk:null, busy:false, priceFail:false, failAll:false, files:{}, filesAt:0, unread:+LS.get('btc_en_alert_unread','0')||0, sigOpen:false, book:null, deriv:null, cfOpen:false, toolsOpen:false };
   if(['1h','4h','1d','3d','mkt','news','alerts'].indexOf(S.tab)<0) S.tab='4h';
 
   // ---------- fetching: direct Binance -> our Worker proxy -> Coinbase -> Nobitex (BTC/USDT) ----------
@@ -274,7 +295,7 @@ canvas{display:block;width:100%;height:180px}
   var T_DIRECT = 4000, T_PROXY = 6000, T_NBX = 5000;
   function parseKlines(a, what){
     if(!a || !a.length || !Array.isArray(a[0])) throw new Error('empty '+what);
-    return a.map(function(k){ return {t:Math.floor(k[0]/1000), o:+k[1], h:+k[2], l:+k[3], c:+k[4]}; });
+    return a.map(function(k){ return {t:Math.floor(k[0]/1000), o:+k[1], h:+k[2], l:+k[3], c:+k[4], v:+k[5]||0}; });
   }
   function bnTicker(j){ if(!j || !(+j.lastPrice>0)) throw new Error('bad ticker'); return {price:+j.lastPrice, change:+j.priceChangePercent, high:+j.highPrice, low:+j.lowPrice}; }
   // Binance-format source (direct Binance or the Worker proxy, which returns the same arrays)
@@ -292,7 +313,7 @@ canvas{display:block;width:100%;height:180px}
   function cbPage(gran, end){ // Coinbase: max 300 candles per call, newest first: [time, low, high, open, close, volume]
     var start = end - gran*300;
     return getJSON(CB+'/candles?granularity='+gran+'&start='+new Date(start*1000).toISOString()+'&end='+new Date(end*1000).toISOString(), T_DIRECT)
-      .then(function(a){ return a.map(function(k){ return {t:k[0], o:+k[3], h:+k[2], l:+k[1], c:+k[4]}; }); });
+      .then(function(a){ return a.map(function(k){ return {t:k[0], o:+k[3], h:+k[2], l:+k[1], c:+k[4], v:+k[5]||0}; }); });
   }
   function cbCandles(gran, pages){
     var now = Math.floor(Date.now()/1000), ps = [];
@@ -354,6 +375,13 @@ canvas{display:block;width:100%;height:180px}
     })).then(function(){ filesBusy=false; S.filesAt=Date.now(); render(); });
   }
 
+  // trader tools (optional): order book depth (OKX -> Bitstamp, else Nobitex BTC/USDT) + derivatives, both via the Worker
+  function loadTools(){
+    firstOk([function(){ return getJSON(PX+'/depth', T_PROXY).then(function(j){ if(!j || !j.bids) throw new Error('depth'); return {bids:j.bids, asks:j.asks, src:j.src}; }); },
+      function(){ return nbxGet('/v3/orderbook/BTCUSDT').then(function(j){ var b=C.parseNobitexBook(j,1); b.src='Nobitex BTC/USDT'; return b; }); }])
+      .then(function(b){ S.book=b; render(); }, function(e){ if(window.console) console.warn('depth failed:', e && e.message); });
+    getJSON(PX+'/deriv', T_PROXY).then(function(j){ if(j && j.funding!=null){ S.deriv=j; render(); } }, function(e){ if(window.console) console.warn('deriv failed:', e && e.message); });
+  }
   var retryTimer=null;
   function refresh(){
     if(S.busy) return; S.busy=true; S.failAll=false; clearTimeout(retryTimer); $('refresh').disabled=true; $('refresh').textContent='…'; render();
@@ -372,6 +400,7 @@ canvas{display:block;width:100%;height:180px}
         S.src=r.src; LS.set('btc_en_src2', r.key);
         var tfs=['15m','1h','4h','1d','3d'], jobs=tfs.map(function(tf){ return r.p[tf].then(function(c){ S.candles[tf]=c; }, function(){}); });
         jobs.push(r.tk.then(function(t){ S.tick=t; }, function(){ S.tick=null; }));
+        loadTools();
         return Promise.all(jobs).then(function(){ done(true); });
       }, function(e){ if(window.console) console.warn('all sources failed:', e && e.message); done(false); });
   }
@@ -552,9 +581,72 @@ canvas{display:block;width:100%;height:180px}
       : tvState.failed ? 'TradingView chart unavailable; showing a built-in chart from '+(S.src||'exchange')+' data' : 'Loading chart…';
   }
 
+
+  // ---------- trader tools (display-only; the signal rules are unchanged) ----------
+  function toolsCalc(){
+    var now=Math.floor(Date.now()/1000), px=livePrice(), c=S.candles, T={tf:{}};
+    T.ob = S.book ? C.obPressure(S.book, px) : null;
+    T.dr = S.deriv ? C.derivRead(S.deriv) : null;
+    var vw = C.vwap(c['15m'], now) || C.vwap(c['1h'], now); T.vw = vw ? {vwap:vw.vwap, n:vw.n, price:px} : null;
+    ['1h','4h'].forEach(function(t){ T.tf[t] = c[t] ? C.tfTools(c[t], C.TF_SEC[t], now) : null; });
+    return T;
+  }
+  function cfCalc(tf, T){ var s=sigCalc(tf); if(!s) return null; var x=T.tf[tf]||{};
+    return C.confluence(s, {ob:T.ob, div:x.div, vol:x.vol, vw:T.vw, deriv:T.dr}, 'en'); }
+  function confCard(tf){
+    var T=toolsCalc(), cf={'1h':cfCalc('1h',T), '4h':cfCalc('4h',T)}, main = tf==='1h' ? '1h' : '4h';
+    if(!cf['1h'] && !cf['4h']) return '';
+    var chips='';
+    ['1h','4h'].forEach(function(t){ var x=cf[t]; if(!x) return;
+      chips+='<span class="cfc '+(x.ok>x.bad?'g':x.bad>x.ok?'r':'')+'">'+SIG_TFN[t]+' ✅'+x.ok+' ⚠️'+x.bad+'</span>'; });
+    var h='<details class="card cf" id="cfd"'+(S.cfOpen?' open':'')+'><summary><span>🧩 Confluence</span><span class="chips">'+chips+'</span></summary>';
+    var m=cf[main]||cf['1h']||cf['4h'];
+    h+='<div class="sub" style="margin-top:6px">'+(cf['1h']?'1H: '+cf['1h'].head+(cf['1h'].bad?', '+cf['1h'].bad+' against':'')+' ('+cf['1h'].dirText+' bias)':'')+(cf['1h']&&cf['4h']?'<br>':'')+(cf['4h']?'4H: '+cf['4h'].head+(cf['4h'].bad?', '+cf['4h'].bad+' against':'')+' ('+cf['4h'].dirText+' bias)':'')+'</div>';
+    h+='<table class="cft"><tr><th>Factor</th><th>1H</th><th>4H</th><th>Reading ('+SIG_TFN[main]+')</th></tr>';
+    m.factors.forEach(function(f,i){
+      var a=cf['1h']?cf['1h'].factors[i]:null, b=cf['4h']?cf['4h'].factors[i]:null, d=(cf[main]||m).factors[i];
+      h+='<tr><td>'+esc(f.label)+'</td><td>'+(a?C.CF_IC[a.mark]:'')+'</td><td>'+(b?C.CF_IC[b.mark]:'')+'</td><td>'+esc(d.detail)+'</td></tr>'; });
+    h+='</table><div class="dsc">✅ agrees with the signal direction · ⚠️ against · ➖ neutral or no data. Confirmation only; it does not change the signal score.</div></details>';
+    return h;
+  }
+  function toolsCard(){
+    var T=toolsCalc(), ob=T.ob, na='<span class="na">—</span>', P=C.fmtPctEnS, F=C.fmtEn;
+    var h='<details class="card tl" id="tld"'+(S.toolsOpen?' open':'')+'><summary><span>🧰 Trader tools</span><span class="muted" style="font-size:11.5px;font-weight:400">'+
+      (ob?C.OB_EN[ob.key]+' · ':'')+(T.tf['1h']&&T.tf['1h'].vola?C.VOL_EN[T.tf['1h'].vola.level]+(T.tf['1h'].vola.squeeze?' · squeeze':''):'')+'</span></summary>';
+    h+='<div class="sec">📚 Order book pressure'+(S.book?' ('+esc(S.book.src||'')+')':'')+'</div>';
+    if(ob){
+      h+='<div class="ln"><span class="rd '+(ob.key==='buy'?'up':ob.key==='sell'?'down':'')+'">'+C.OB_EN[ob.key]+'</span> Imbalance ±1%: <b class="num">'+P(ob.imb1)+'</b> · ±0.5%: <b class="num">'+P(ob.imb05)+'</b></div><div class="grid" style="margin-top:6px">'+
+        cell('Bids / asks ±0.5%','<span class="num">'+F(ob.b05,2)+' / '+F(ob.a05,2)+'</span>','BTC')+
+        cell('Bids / asks ±1%','<span class="num">'+F(ob.b1,2)+' / '+F(ob.a1,2)+'</span>', ob.cover<1?'Book depth seen: '+F(ob.cover,2)+'%':'BTC')+
+        cell('Largest bid wall', ob.bidWall?money(ob.bidWall.p):na, ob.bidWall?F(ob.bidWall.q,3)+' BTC':'')+
+        cell('Largest ask wall', ob.askWall?money(ob.askWall.p):na, ob.askWall?F(ob.askWall.q,3)+' BTC':'')+'</div>';
+    } else h+='<div class="empty">Order book unavailable</div>';
+    h+='<div class="sec">📏 Daily VWAP & volume</div><div class="grid">'+
+      cell('VWAP (from 00:00 Tehran)', T.vw?money(T.vw.vwap):na, T.vw?('Price '+pctSpan((T.vw.price/T.vw.vwap-1)*100)+' '+(T.vw.price>=T.vw.vwap?'above':'below')):'No volume data', true);
+    ['1h','4h'].forEach(function(t){ var v=T.tf[t]&&T.tf[t].vol;
+      h+=cell(SIG_TFN[t]+' candle volume', v?'<span class="num">'+F(v.ratio,2)+'×</span>':na, v?(v.breakout?(v.weak?'<span class="down">Breakout without volume: weak</span>':'<span class="up">Breakout on volume</span>'):'vs 20-candle average'):''); });
+    h+='</div><div class="sec">🌡 Volatility (Bollinger & ATR, 120 candles)</div><div class="grid">';
+    ['1h','4h'].forEach(function(t){ var v=T.tf[t]&&T.tf[t].vola;
+      h+=cell(SIG_TFN[t]+' volatility', v?'<span class="'+(v.level==='high'?'down':v.level==='low'?'up':'')+'">'+C.VOL_EN[v.level]+'</span>':na,
+        v?(v.squeeze?'<span style="color:var(--warn)">🔥 Squeeze: sharp move likely</span>':'ATR pct '+F(v.atrPctile,0)+' · width pct '+F(v.bwPctile,0)):''); });
+    h+='</div><div class="sec">↗️ RSI / MACD divergence (last 40 candles)</div>';
+    ['1h','4h'].forEach(function(t){ var d=T.tf[t]&&T.tf[t].div;
+      h+='<div class="ln"><b>'+SIG_TFN[t]+':</b> <span class="'+(d&&d.type==='bull'?'up':d&&d.type==='bear'?'down':'muted')+'">'+esc(C.divText(d,'en'))+'</span></div>'; });
+    var D=S.deriv, r=T.dr;
+    h+='<div class="sec">💸 Derivatives (BTC perpetual'+(D?', '+esc(D.src):'')+')</div>';
+    if(D) h+='<div class="grid">'+
+      cell('Funding rate', D.funding==null?na:'<span class="num '+(D.funding<0?'up':D.funding>=0.0005?'down':'')+'">'+(D.funding>0?'+':D.funding<0?'-':'')+F(Math.abs(D.funding*100),4)+'%</span>', r&&r.fundKey?esc(C.FUND_EN[r.fundKey]):'')+
+      cell('Open interest 24h', D.oiChg24==null?na:pctSpan(D.oiChg24), r&&r.oiKey?esc(C.OI_EN[r.oiKey]):'')+
+      cell('Long/short (accounts)', D.lsr==null?na:'<span class="num">'+F(D.lsr,2)+'</span>', r&&r.lsrKey?esc(C.LSR_EN[r.lsrKey]):'')+
+      cell('OI size', D.oiUsd?'<span class="num">$'+F(D.oiUsd/1e9,2)+'B</span>':na, 'Source: '+esc(D.src))+'</div>';
+    else h+='<div class="empty">Derivatives data unavailable</div>';
+    h+='<div class="dsc">'+SIG_DISC+'</div></details>';
+    return h;
+  }
   function renderTf(tf){
     var c=S.candles[tf], a=an(tf);
     $('strip').innerHTML=sigStrip(tf);
+    $('confl').innerHTML=confCard(tf);
     mountTv(tf);
     $('pPrice').innerHTML = a ? '<span class="num">'+C.moneyEn(a.price)+'</span><small>USD</small>' : '<span class="na">'+(S.failAll?'n/a':S.busy||!S.lastOk?'Loading…':'n/a')+'</span>';
     $('pCandle').innerHTML = a ? 'Current '+TF_LBL[tf]+' candle: '+pctSpan(a.candleChg) : '';
@@ -581,10 +673,12 @@ canvas{display:block;width:100%;height:180px}
       cell('Signal line', mc?money(mc.signal):na)+
       cell('Histogram', mc?'<span class="num '+(mc.hist>=0?'up':'down')+'">'+C.moneyEn(mc.hist)+'</span>':na, mc&&mc.rising!=null?(mc.rising?'Rising ↑':'Falling ↓'):'')+
       cell('EMA 200', a.ema200==null?na:money(a.ema200), a.ema200!=null?(a.price>a.ema200?'Price above':'Price below'):'')+
-      cell('Candles', '<span class="num">'+a.n+'</span>', 'Source: '+srcLbl(), true)+'</div>';
+      cell('Candles', '<span class="num">'+a.n+'</span>', 'Source: '+srcLbl(), true)+'</div>'+toolsCard();
     h+=((tf==='1h'||tf==='4h')?sigDetails(tf):'')+alignRow();
     $('tfRest').innerHTML=h;
     var dd=$('sdet'); if(dd) dd.addEventListener('toggle',function(){ S.sigOpen=dd.open; });
+    var cfd=$('cfd'); if(cfd) cfd.addEventListener('toggle',function(){ S.cfOpen=cfd.open; });
+    var tld=$('tld'); if(tld) tld.addEventListener('toggle',function(){ S.toolsOpen=tld.open; });
     if(tvState.failed && c) drawChart($('cv'), c, a);
   }
 

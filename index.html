@@ -143,6 +143,25 @@ canvas{display:block;width:100%;height:180px}
 .sdet .sig{margin:0;border:none;border-top:1px solid var(--line);border-radius:0}
 .sdet .sig .sig-h{display:none}
 .sdet details.more>summary{font-size:12px;font-weight:700;margin-top:10px;cursor:pointer;color:var(--accent)}
+/* trader tools: confluence card + tools section */
+.cf>summary,.tl>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:13px;font-weight:700}
+.cf>summary::-webkit-details-marker,.tl>summary::-webkit-details-marker{display:none}
+.cf>summary:after,.tl>summary:after{content:'▾';color:var(--hint);transition:transform .2s;flex:none}
+.cf[open]>summary:after,.tl[open]>summary:after{transform:rotate(180deg)}
+.cf .chips{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;min-width:0;flex:1}
+.cfc{font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:8px;background:var(--line);white-space:nowrap}
+.cfc.g{color:var(--up)} .cfc.r{color:var(--down)}
+.cft{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px;table-layout:fixed}
+.cft th{font-weight:600;color:var(--hint);text-align:center;padding:3px 2px;font-size:11px}
+.cft th:first-child,.cft td:first-child{text-align:right;width:31%}
+.cft th:nth-child(2),.cft th:nth-child(3),.cft td:nth-child(2),.cft td:nth-child(3){width:11%;text-align:center}
+.cft td{padding:5px 2px;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.cft td:last-child{color:var(--hint);font-size:11px}
+.tl .sec{font-size:12px;font-weight:700;margin:10px 0 6px;color:var(--accent)}
+.tl .ln{font-size:12px;line-height:1.8;overflow-wrap:anywhere}
+.tl .rd{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:8px;background:var(--line)}
+.tl .grid{gap:6px} .tl .cell .val{font-size:13.5px} .tl .cell .note{white-space:normal}
+.cf .dsc,.tl .dsc{font-size:11px;color:var(--hint);margin-top:8px;line-height:1.7}
 /* live chart (Lightweight Charts) — chart itself is LTR */
 .lc{direction:ltr;margin-top:6px}
 .lc-bar{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;flex-wrap:wrap}
@@ -168,7 +187,7 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="top">
   <div class="stamp"><b id="stamp">به‌روز: —</b><span class="age" id="age">در حال دریافت…</span></div>
-  <a class="lang" href="en/?v=5" lang="en" hreflang="en">English</a>
+  <a class="lang" href="en/?v=6" lang="en" hreflang="en">English</a>
   <button class="btn" id="refresh">به‌روزرسانی</button>
   <button class="auto" id="autoBtn" aria-label="به‌روزرسانی خودکار"><span class="sw" id="sw"></span>خودکار</button>
 </div>
@@ -194,9 +213,9 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="disc">صرفاً آموزشی؛ پیشنهاد خرید/فروش نیست</div>
 
-<script src="core.js?v=5"></script>
+<script src="core.js?v=6"></script>
 <script src="vendor/lightweight-charts.standalone.production.js?v=4.2.3"></script>
-<script src="chart.js?v=1"></script>
+<script src="chart.js?v=2"></script>
 <script>
 (function(){
   var C = window.CORE, $ = function(id){return document.getElementById(id);};
@@ -253,7 +272,7 @@ canvas{display:block;width:100%;height:180px}
   var S = {
     tab:'1h', cur:LS.get('btc_cur','usd'), auto:LS.get('btc_auto','1')==='1',
     candles:{usd:{},irt:{}}, nbx:null, lastOk:null, busy:false, priceFail:false,
-    files:{}, filesAt:0, unread:+LS.get('btc_alert_unread','0')||0
+    files:{}, filesAt:0, ob:{usd:null,irt:null}, deriv:null, cfOpen:false, toolsOpen:false, unread:+LS.get('btc_alert_unread','0')||0
   };
   if(S.cur!=='usd' && S.cur!=='irt') S.cur='usd';
 
@@ -305,6 +324,7 @@ canvas{display:block;width:100%;height:180px}
       plan: (s && s.plan && (s.action!=='wait' || s.lean!=='wait')) ? s.plan : null, planTf: stf};
   }});
 
+  var WORKER = 'https://btc-miniapp-bot.samehrmj.workers.dev/api';
   // data files published to this same github.io site by GitHub Actions / Hark
   var FILES = {market:'data/market.json', news:'data/news.json', fund:'data/fundamental.json', alerts:'data/alert-state.json'};
   var filesBusy=false;
@@ -324,6 +344,10 @@ canvas{display:block;width:100%;height:180px}
       if(window.console) console.warn('fetch failed ['+name+']:', e && e.message || e); })); }
     job('stats', nbxGet('/market/stats?srcCurrency=btc,usdt&dstCurrency=rls,usdt').then(C.parseNobitexStats)
       .then(function(n){ S.nbx=n; if(!n.btc && !n.btcUsdt) throw new Error('stats empty'); }));
+    // trader tools (optional; never block the main data): Nobitex order books + derivatives via the Worker
+    [['usd','BTCUSDT',1],['irt','BTCIRT',10]].forEach(function(m){
+      job('ob'+m[0], nbxGet('/v3/orderbook/'+m[1]).then(function(j){ S.ob[m[0]] = C.parseNobitexBook(j, m[2]); })); });
+    job('deriv', getJSON(WORKER+'/deriv', 7000).then(function(j){ if(j && j.funding!=null) S.deriv=j; else throw new Error('deriv'); }));
     var nu = nbxSeries('BTCUSDT'), ni = nbxSeries('BTCIRT');
     tfs.concat(['15m']).forEach(function(tf){
       job('usd'+tf, nu[tf].then(function(c){ S.candles.usd[tf]=c; }));
@@ -485,8 +509,85 @@ canvas{display:block;width:100%;height:180px}
     var a=s.action, lbl=a==='sell'?'فروش / خروج':SIG_SHORT[a];
     return '<details class="card sdet" id="sdet"'+(S.sigOpen?' open':'')+'><summary><span>'+SIG_IC[tf]+' جزئیات پیشنهاد '+SIG_TFN[tf]+' · <span class="'+(a==='buy'?'up':a==='sell'?'down':'muted')+'">'+lbl+'</span></span></summary>'+sigBox(cur,false,tf)+'</details>';
   }
+
+  // ---------- trader tools (display-only; the signal rules are unchanged) ----------
+  var CF_TF = {'1h':'۱س','4h':'۴س'};
+  function toolsCalc(cur){
+    var now=Math.floor(Date.now()/1000), px=livePrice(cur), c=S.candles[cur], T={tf:{}};
+    T.ob = S.ob[cur] ? C.obPressure(S.ob[cur], px) : null;
+    T.dr = S.deriv ? C.derivRead(S.deriv) : null;
+    var vw = C.vwap(c['15m'], now) || C.vwap(c['1h'], now); T.vw = vw ? {vwap:vw.vwap, n:vw.n, price:px} : null;
+    ['1h','4h'].forEach(function(t){ T.tf[t] = c[t] ? C.tfTools(c[t], C.TF_SEC[t], now) : null; });
+    if(cur==='irt' && S.nbx && S.nbx.btc && S.nbx.btcUsdt && S.nbx.usdt) T.prem = C.tetherPremium(S.nbx.btc.price, S.nbx.btcUsdt.price, S.nbx.usdt.price);
+    return T;
+  }
+  function cfCalc(cur, tf, T){ var s=sigCalc(cur,tf); if(!s) return null; var x=T.tf[tf]||{};
+    return C.confluence(s, {ob:T.ob, div:x.div, vol:x.vol, vw:T.vw, deriv:T.dr}); }
+  function confCard(cur, tf){
+    var T=toolsCalc(cur), cf={'1h':cfCalc(cur,'1h',T), '4h':cfCalc(cur,'4h',T)}, main = tf==='1h' ? '1h' : '4h';
+    if(!cf['1h'] && !cf['4h']) return '';
+    var chips='';
+    ['1h','4h'].forEach(function(t){ var x=cf[t]; if(!x) return;
+      chips+='<span class="cfc '+(x.ok>x.bad?'g':x.bad>x.ok?'r':'')+'">'+CF_TF[t]+' ✅'+C.toFa(x.ok)+' ⚠️'+C.toFa(x.bad)+'</span>'; });
+    var h='<details class="card cf" id="cfd"'+(S.cfOpen?' open':'')+'><summary><span>🧩 تأیید چندگانه</span><span class="chips">'+chips+'</span></summary>';
+    var m=cf[main]||cf['1h']||cf['4h'];
+    h+='<div class="sub" style="margin-top:6px">'+(cf['1h']?'۱ ساعته: '+cf['1h'].head+(cf['1h'].bad?'، '+C.toFa(cf['1h'].bad)+' مخالف':'')+' (جهت '+cf['1h'].dirText+')':'')+(cf['1h']&&cf['4h']?'<br>':'')+(cf['4h']?'۴ ساعته: '+cf['4h'].head+(cf['4h'].bad?'، '+C.toFa(cf['4h'].bad)+' مخالف':'')+' (جهت '+cf['4h'].dirText+')':'')+'</div>';
+    h+='<table class="cft"><tr><th>عامل</th><th>۱س</th><th>۴س</th><th>وضعیت ('+(main==='1h'?'۱ ساعته':'۴ ساعته')+')</th></tr>';
+    m.factors.forEach(function(f,i){
+      var a=cf['1h']?cf['1h'].factors[i]:null, b=cf['4h']?cf['4h'].factors[i]:null, d=(cf[main]||m).factors[i];
+      h+='<tr><td>'+esc(f.label)+'</td><td>'+(a?C.CF_IC[a.mark]:'')+'</td><td>'+(b?C.CF_IC[b.mark]:'')+'</td><td>'+esc(d.detail)+'</td></tr>'; });
+    h+='</table><div class="dsc">✅ موافق جهت سیگنال، ⚠️ مخالف، ➖ خنثی یا بدون داده. فقط تأیید کمکی است و امتیاز سیگنال را تغییر نمی‌دهد.</div></details>';
+    return h;
+  }
+  function toolsCard(cur, tf){
+    var T=toolsCalc(cur), M=function(v){ return money(v,cur); }, ob=T.ob, na='<span class="na">—</span>', P=C.fmtPctS;
+    var h='<details class="card tl" id="tld"'+(S.toolsOpen?' open':'')+'><summary><span>🧰 ابزار تریدر</span><span class="muted" style="font-size:11.5px;font-weight:400">'+
+      (ob?C.OB_FA[ob.key]+' · ':'')+(T.tf['1h']&&T.tf['1h'].vola?C.VOL_FA[T.tf['1h'].vola.level]+(T.tf['1h'].vola.squeeze?' · فشردگی':''):'')+'</span></summary>';
+    // order book
+    h+='<div class="sec">📚 فشار دفتر سفارش (نوبیتکس '+(cur==='usd'?'BTCUSDT':'BTCIRT')+')</div>';
+    if(ob){
+      h+='<div class="ln"><span class="rd '+(ob.key==='buy'?'up':ob.key==='sell'?'down':'')+'">'+C.OB_FA[ob.key]+'</span> عدم‌توازن ±۱٪: <b class="num">'+P(ob.imb1)+'</b> · ±۰٫۵٪: <b class="num">'+P(ob.imb05)+'</b></div><div class="grid" style="margin-top:6px">'+
+        cell('خرید / فروش ±۰٫۵٪','<span class="num">'+C.fmt(ob.b05,3)+' / '+C.fmt(ob.a05,3)+'</span>','BTC')+
+        cell('خرید / فروش ±۱٪','<span class="num">'+C.fmt(ob.b1,3)+' / '+C.fmt(ob.a1,3)+'</span>', ob.cover<1?'عمق دیده‌شده '+C.fmt(ob.cover,2)+'٪':'BTC')+
+        cell('بزرگ‌ترین دیوار خرید', ob.bidWall?M(ob.bidWall.p):na, ob.bidWall?C.fmt(ob.bidWall.q,3)+' BTC':'')+
+        cell('بزرگ‌ترین دیوار فروش', ob.askWall?M(ob.askWall.p):na, ob.askWall?C.fmt(ob.askWall.q,3)+' BTC':'')+'</div>';
+    } else h+='<div class="empty">دفتر سفارش در دسترس نیست</div>';
+    // VWAP + volume
+    h+='<div class="sec">📏 VWAP روزانه و تأیید حجم</div><div class="grid">'+
+      cell('VWAP (از ۰۰:۰۰ تهران)', T.vw?M(T.vw.vwap):na, T.vw?('قیمت '+pctSpan((T.vw.price/T.vw.vwap-1)*100)+' '+(T.vw.price>=T.vw.vwap?'بالای آن':'زیر آن')):'حجم در دسترس نیست', true);
+    ['1h','4h'].forEach(function(t){ var v=T.tf[t]&&T.tf[t].vol;
+      h+=cell('حجم کندل '+SIG_TFN[t], v?'<span class="num">'+C.fmt(v.ratio,2)+'×</span>':na, v?(v.breakout?(v.weak?'<span class="down">شکست بدون حجم: ضعیف</span>':'<span class="up">شکست با حجم</span>'):'نسبت به میانگین ۲۰ کندل'):''); });
+    h+='</div>';
+    // volatility
+    h+='<div class="sec">🌡 نوسان (بولینگر و ATR، ۱۲۰ کندل)</div><div class="grid">';
+    ['1h','4h'].forEach(function(t){ var v=T.tf[t]&&T.tf[t].vola;
+      h+=cell('نوسان '+SIG_TFN[t], v?'<span class="'+(v.level==='high'?'down':v.level==='low'?'up':'')+'">'+C.VOL_FA[v.level]+'</span>':na,
+        v?(v.squeeze?'<span style="color:var(--warn)">🔥 فشردگی: احتمال حرکت شدید</span>':'ATR صدک '+C.fmt(v.atrPctile,0)+' · پهنا صدک '+C.fmt(v.bwPctile,0)):''); });
+    h+='</div>';
+    // divergence
+    h+='<div class="sec">↗️ واگرایی RSI / MACD (۴۰ کندل اخیر)</div>';
+    ['1h','4h'].forEach(function(t){ var d=T.tf[t]&&T.tf[t].div;
+      h+='<div class="ln"><b>'+SIG_TFN[t]+':</b> <span class="'+(d&&d.type==='bull'?'up':d&&d.type==='bear'?'down':'muted')+'">'+esc(C.divText(d))+'</span></div>'; });
+    // derivatives
+    var D=S.deriv, r=T.dr;
+    h+='<div class="sec">💸 مشتقات (پرپچوال BTC'+(D?'، '+esc(D.src):'')+')</div>';
+    if(D) h+='<div class="grid">'+
+      cell('نرخ فاندینگ', D.funding==null?na:'<span class="num '+(D.funding<0?'up':D.funding>=0.0005?'down':'')+'">'+(D.funding>0?'+':D.funding<0?'-':'')+C.fmt(Math.abs(D.funding*100),4)+'٪</span>', r&&r.fundKey?esc(C.FUND_FA[r.fundKey]):'')+
+      cell('اپن اینترست ۲۴س', D.oiChg24==null?na:pctSpan(D.oiChg24), r&&r.oiKey?esc(C.OI_FA[r.oiKey]):'')+
+      cell('لانگ/شورت (حساب‌ها)', D.lsr==null?na:'<span class="num">'+C.fmt(D.lsr,2)+'</span>', r&&r.lsrKey?esc(C.LSR_FA[r.lsrKey]):'')+
+      cell('حجم OI', D.oiUsd?'<span class="num">'+C.fmt(D.oiUsd/1e9,2)+'</span> <small class="muted">میلیارد $</small>':na, 'منبع: '+esc(D.src))+'</div>';
+    else h+='<div class="empty">داده مشتقات در دسترس نیست</div>';
+    // tether premium (toman market only)
+    if(cur==='irt'){
+      var tp=T.prem; h+='<div class="sec">🇮🇷 پرمیوم تتر</div>';
+      h+= tp ? '<div class="grid">'+cell('نرخ ضمنی تتر', '<span class="num">'+C.fmt(tp.implied,0)+'</span>', 'بیت‌کوین تومانی ÷ بیت‌کوین تتری')+
+        cell('پرمیوم / دیسکانت', pctSpan(tp.prem), 'در برابر تتر نوبیتکس '+C.fmt(tp.usdt,0))+'</div><div class="ln muted" style="margin-top:4px">'+esc(C.PREM_FA[tp.key])+'</div>' : '<div class="empty">در دسترس نیست</div>';
+    }
+    h+='<div class="dsc">'+SIG_DISC+'</div></details>';
+    return h;
+  }
   function renderTf(tf){
-    var cur=S.cur, c=S.candles[cur][tf], a=an(cur,tf), h=sigStrip(cur,tf);
+    var cur=S.cur, c=S.candles[cur][tf], a=an(cur,tf), h=sigStrip(cur,tf)+confCard(cur,tf);
     h+='<div class="card"><div class="head"><div class="price">'+(a?'<span class="num">'+C.fmtPrice(a.price,cur)+'</span><small>'+unit(cur)+'</small>':'<span class="na">در دسترس نیست</span>')+'</div>'+
        '<div class="seg"><button data-cur="usd" class="'+(cur==='usd'?'on':'')+'">دلار (تتر)</button><button data-cur="irt" class="'+(cur==='irt'?'on':'')+'">تومان</button></div></div>';
     if(!a){ $('view').innerHTML = h+'<div class="sub">نمودار '+unit(cur)+' در دسترس نیست</div></div>'; return; }
@@ -514,10 +615,12 @@ canvas{display:block;width:100%;height:180px}
       cell('هیستوگرام', mc?'<span class="num '+(mc.hist>=0?'up':'down')+'">'+C.fmtPrice(mc.hist,cur)+'</span>':na, mc&&mc.rising!=null?(mc.rising?'رو به افزایش ↑':'رو به کاهش ↓'):'')+
       cell('نمایی ۲۰۰', a.ema200==null?na:money(a.ema200,cur), a.ema200!=null?(a.price>a.ema200?'قیمت بالای آن':'قیمت زیر آن'):'')+
       cell('تعداد کندل', '<span class="num">'+C.toFa(a.n)+'</span>', 'منبع: نوبیتکس'+(cur==='usd'?' (BTCUSDT)':' (BTCIRT)'), true)+
-      '</div>';
+      '</div>'+toolsCard(cur,tf);
     h+=((tf==='1h'||tf==='4h')?sigDetails(cur,tf):'')+alignRow(cur);
     $('view').innerHTML=h;
     var dd=$('sdet'); if(dd) dd.addEventListener('toggle',function(){ S.sigOpen=dd.open; });
+    var cfd=$('cfd'); if(cfd) cfd.addEventListener('toggle',function(){ S.cfOpen=cfd.open; });
+    var tld=$('tld'); if(tld) tld.addEventListener('toggle',function(){ S.toolsOpen=tld.open; });
     if(LC) LC.mount($('lcPh'), {cur:cur, tab:tf}); else drawChart($('cv'), c, a, cur);
   }
 

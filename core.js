@@ -31,7 +31,7 @@
   // ---- parsers: [{t,o,h,l,c}] ascending, t = unix seconds ----
   function parseUDF(j){ // Nobitex UDF: BTCIRT already in TOMAN, BTCUSDT in USDT
     if(!j || j.s!=='ok' || !j.t) throw new Error('udf: '+(j&&j.s));
-    return j.t.map(function(t,i){return {t:+t,o:+j.o[i],h:+j.h[i],l:+j.l[i],c:+j.c[i]};});
+    return j.t.map(function(t,i){ var x={t:+t,o:+j.o[i],h:+j.h[i],l:+j.l[i],c:+j.c[i]}; if(j.v) x.v=+j.v[i]||0; return x; });
   }
   function parseNobitexStats(j){ // *-rls: rial -> toman (/10); btc-usdt: already in USDT
     if(!j || j.status!=='ok' || !j.stats) throw new Error('nobitex stats');
@@ -44,11 +44,11 @@
     offset = offset||0; var out=[], cur=null, step = c.length>1 ? c[1].t-c[0].t : period;
     c.forEach(function(x){
       var b = Math.floor((x.t+offset)/period)*period - offset;
-      if(!cur || cur.t!==b){ cur={t:b,o:x.o,h:x.h,l:x.l,c:x.c,n:1}; out.push(cur); }
-      else { cur.h=Math.max(cur.h,x.h); cur.l=Math.min(cur.l,x.l); cur.c=x.c; cur.n++; }
+      if(!cur || cur.t!==b){ cur={t:b,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v,n:1}; out.push(cur); }
+      else { cur.h=Math.max(cur.h,x.h); cur.l=Math.min(cur.l,x.l); cur.c=x.c; if(cur.v!=null && x.v!=null) cur.v+=x.v; else cur.v=undefined; cur.n++; }
     });
     if(dropFirstPartial && out.length && out[0].n < Math.round(period/step)) out.shift();
-    return out.map(function(x){return {t:x.t,o:x.o,h:x.h,l:x.l,c:x.c};});
+    return out.map(function(x){ var y={t:x.t,o:x.o,h:x.h,l:x.l,c:x.c}; if(x.v!=null) y.v=x.v; return y; });
   }
   // candles whose period has finished at time nowSec
   function closedOnly(c, periodSec, nowSec){
@@ -570,12 +570,244 @@
     return L.join('\n');
   }
 
+
+  // =====================================================================================================
+  // ---- trader confirmation tools (display-only; signal() rules and score are NOT affected) ----
+  // All functions are pure. Candles: [{t,o,h,l,c,v?}] ascending. Labels: Persian (fa) + English (en).
+  // =====================================================================================================
+  function pctRank(arr, x){ // % of values in arr that are <= x (0..100)
+    var a = arr.filter(function(v){ return v!=null && isFinite(v); }); if(!a.length || x==null) return null;
+    var k = 0; a.forEach(function(v){ if(v <= x) k++; }); return k/a.length*100;
+  }
+  // ---- 1) order book pressure ----
+  // book: {bids:[[price,qty]...] best first, asks:[[price,qty]...] best first} (numbers or strings)
+  function obNorm(rows, div){ return (rows||[]).map(function(r){ return [+r[0]/(div||1), +r[1]]; }).filter(function(r){ return r[0]>0 && r[1]>0; }); }
+  function parseNobitexBook(j, div){ if(!j || j.status!=='ok') throw new Error('nobitex book'); return {bids:obNorm(j.bids,div), asks:obNorm(j.asks,div), src:'nobitex'}; }
+  function obPressure(book, price){
+    if(!book) return null;
+    var bids = obNorm(book.bids).sort(function(a,b){ return b[0]-a[0]; }), asks = obNorm(book.asks).sort(function(a,b){ return a[0]-b[0]; });
+    if(!bids.length || !asks.length) return null;
+    var mid = (bids[0][0] + asks[0][0]) / 2, ref = price>0 ? price : mid;
+    function band(rows, side, pct){ var lim = side<0 ? ref*(1-pct/100) : ref*(1+pct/100), q = 0;
+      rows.forEach(function(r){ if(side<0 ? r[0] >= lim : r[0] <= lim) q += r[1]; }); return q; }
+    function wall(rows, side){ var w = null, lim = side<0 ? ref*0.99 : ref*1.01;
+      rows.forEach(function(r){ if((side<0 ? r[0] >= lim : r[0] <= lim) && (!w || r[1] > w.q)) w = {p:r[0], q:r[1]}; }); return w; }
+    var b05 = band(bids,-1,0.5), a05 = band(asks,1,0.5), b1 = band(bids,-1,1), a1 = band(asks,1,1);
+    var imb = function(b,a){ return (b+a) > 0 ? (b-a)/(b+a)*100 : null; };
+    var i05 = imb(b05,a05), i1 = imb(b1,a1);
+    // depth actually covered by the snapshot (Nobitex returns ~24 levels): % distance of the farthest level
+    var cover = Math.min((ref - bids[bids.length-1][0])/ref*100, (asks[asks.length-1][0] - ref)/ref*100);
+    var key = i1==null ? null : i1 >= 15 ? 'buy' : i1 <= -15 ? 'sell' : 'flat';
+    return {mid:mid, ref:ref, spreadPct:(asks[0][0]-bids[0][0])/mid*100, b05:b05, a05:a05, b1:b1, a1:a1, imb05:i05, imb1:i1,
+      bidWall:wall(bids,-1), askWall:wall(asks,1), cover:cover, key:key, vote: key==='buy'?1:key==='sell'?-1:0};
+  }
+  var OB_FA = {buy:'فشار خرید', sell:'فشار فروش', flat:'متعادل'}, OB_EN = {buy:'Buy pressure', sell:'Sell pressure', flat:'Balanced'};
+
+  // ---- 2) regular RSI / MACD divergence (pivot based) ----
+  // pivots of a numeric getter over [from, to] with k bars each side (only confirmed pivots)
+  function pivotIdx(c, from, k, get, isHigh){
+    var out = [];
+    for(var i=Math.max(from,k); i<c.length-k; i++){
+      var v = get(i), ok = v!=null;
+      for(var j=i-k; ok && j<=i+k; j++){ if(j===i) continue; var w = get(j); if(w==null){ ok=false; break; }
+        if(isHigh ? w > v : w < v) ok = false; }
+      if(ok) out.push(i);
+    }
+    return out;
+  }
+  // divergence(c, {lookback:40, k:3, minGap:5, maxAge:12}) -> {rsi:{type,...}|null, macd:{type,...}|null, type:'bull'|'bear'|null, age}
+  //  bull: price makes a lower low, indicator a higher low; bear: price higher high, indicator lower high.
+  //  The second pivot must be at most maxAge candles before the last candle (so the divergence is still "live").
+  function divergence(c, o){
+    o = o || {}; var lb = o.lookback || 40, k = o.k || 3, minGap = o.minGap || 5, maxAge = o.maxAge || 12;
+    if(!c || c.length < 60) return null;
+    var cl = c.map(function(x){ return x.c; }), R = rsi(cl,14), M = macd(cl,12,26,9).hist, n = c.length, from = n - lb;
+    function find(ind){
+      var res = null;
+      [['bull',false],['bear',true]].forEach(function(d){
+        var hi = d[1], P = pivotIdx(c, from, k, function(i){ return hi ? c[i].h : c[i].l; }, hi);
+        for(var a=P.length-1; a>=1; a--){ var i2 = P[a];
+          if(n-1-i2 > maxAge) break;
+          for(var b=a-1; b>=0; b--){ var i1 = P[b]; if(i2 - i1 < minGap) continue;
+            var p1 = hi ? c[i1].h : c[i1].l, p2 = hi ? c[i2].h : c[i2].l, v1 = ind[i1], v2 = ind[i2];
+            if(v1==null || v2==null) continue;
+            var ok = hi ? (p2 > p1 && v2 < v1) : (p2 < p1 && v2 > v1);
+            if(ok){ var r = {type:d[0], i1:i1, i2:i2, t1:c[i1].t, t2:c[i2].t, p1:p1, p2:p2, v1:v1, v2:v2, age:n-1-i2};
+              if(!res || r.i2 > res.i2) res = r; break; }
+          }
+          if(res && res.type===d[0]) break;
+        }
+      });
+      return res;
+    }
+    var r = find(R), m = find(M), type = null, age = null;
+    [r, m].forEach(function(x){ if(x && (age==null || x.age < age)){ type = x.type; age = x.age; } });
+    if(r && m && r.type !== m.type) type = r.age <= m.age ? r.type : m.type;
+    return {rsi:r, macd:m, type:type, age:age, vote: type==='bull'?1:type==='bear'?-1:0};
+  }
+  function divText(d, lang){
+    var EN = lang==='en';
+    if(!d) return EN ? 'not enough data' : 'داده کافی نیست';
+    if(!d.rsi && !d.macd) return EN ? 'No divergence in the last 40 candles' : 'واگرایی در ۴۰ کندل اخیر دیده نمی‌شود';
+    var parts = [];
+    [['RSI',d.rsi],['MACD',d.macd]].forEach(function(x){ var v = x[1]; if(!v) return;
+      parts.push(EN ? (v.type==='bull' ? 'Bullish '+x[0]+' divergence (price lower low, '+x[0]+' higher low; '+v.age+' candles ago)'
+                                        : 'Bearish '+x[0]+' divergence (price higher high, '+x[0]+' lower high; '+v.age+' candles ago)')
+        : (v.type==='bull' ? 'واگرایی مثبت '+x[0]+' (کف پایین‌تر قیمت، کف بالاتر '+x[0]+'؛ '+toFa(v.age)+' کندل پیش)'
+                           : 'واگرایی منفی '+x[0]+' (سقف بالاتر قیمت، سقف پایین‌تر '+x[0]+'؛ '+toFa(v.age)+' کندل پیش)'));
+    });
+    return parts.join(EN ? '; ' : '؛ ');
+  }
+
+  // ---- 3) volatility: Bollinger bandwidth percentile + ATR% percentile over 120 candles ----
+  function bbands(cl, n, k){ n=n||20; k=k||2; var m = sma(cl,n), up=[], lo=[], bw=[];
+    for(var i=0;i<cl.length;i++){ if(m[i]==null){ up.push(null); lo.push(null); bw.push(null); continue; }
+      var s=0; for(var j=i-n+1;j<=i;j++) s+=(cl[j]-m[i])*(cl[j]-m[i]); var sd=Math.sqrt(s/n);
+      up.push(m[i]+k*sd); lo.push(m[i]-k*sd); bw.push(m[i] ? 2*k*sd/m[i]*100 : null); }
+    return {mid:m, up:up, lo:lo, bw:bw}; }
+  function volatility(c, o){
+    o = o || {}; var win = o.window || 120;
+    if(!c || c.length < 40) return null;
+    var cl = c.map(function(x){ return x.c; }), bb = bbands(cl,20,2), at = atr(c,14), n = c.length;
+    var atrPct = at.map(function(a,i){ return a==null ? null : a/cl[i]*100; });
+    var bw = bb.bw[n-1], ap = atrPct[n-1];
+    var bwR = pctRank(bb.bw.slice(-win), bw), apR = pctRank(atrPct.slice(-win), ap);
+    var squeeze = bwR!=null && bwR <= 10;
+    var level = apR==null ? null : apR < 25 ? 'low' : apR > 75 ? 'high' : 'normal';
+    return {bw:bw, bwPctile:bwR, atrPct:ap, atrPctile:apR, squeeze:squeeze, level:level,
+      upper:bb.up[n-1], lower:bb.lo[n-1], mid:bb.mid[n-1]};
+  }
+  var VOL_FA = {low:'نوسان کم', normal:'نوسان عادی', high:'نوسان زیاد'}, VOL_EN = {low:'Low volatility', normal:'Normal volatility', high:'High volatility'};
+
+  // ---- 4) VWAP anchored to the start of the Tehran day + volume confirmation ----
+  var TEHRAN_OFF = 12600;
+  function dayStartTehran(sec){ return Math.floor((sec + TEHRAN_OFF)/86400)*86400 - TEHRAN_OFF; }
+  // vwap(candles, nowSec): from 00:00 Tehran of nowSec's day (includes the forming candle). Returns null without volume.
+  function vwap(c, nowSec, anchor){
+    if(!c || !c.length) return null;
+    nowSec = nowSec==null ? c[c.length-1].t : nowSec; anchor = anchor==null ? dayStartTehran(nowSec) : anchor;
+    var pv = 0, vv = 0, k = 0;
+    c.forEach(function(x){ if(x.t >= anchor && x.t <= nowSec && x.v > 0){ var tp = (x.h + x.l + x.c)/3; pv += tp*x.v; vv += x.v; k++; } });
+    if(!(vv > 0)) return null;
+    return {vwap:pv/vv, anchor:anchor, n:k, vol:vv};
+  }
+  // volume on the last CLOSED candle vs the SMA20 of the 20 candles before it; breakout = close beyond the prior 20-candle range
+  function volumeConfirm(c, periodSec, nowSec){
+    var cc = periodSec ? closedOnly(c, periodSec, nowSec==null ? Math.floor(Date.now()/1000) : nowSec) : c;
+    if(!cc || cc.length < 22) return null;
+    var n = cc.length, L = cc[n-1], prev = cc.slice(n-21, n-1);
+    if(!prev.every(function(x){ return x.v!=null; }) || L.v==null) return null;
+    var avg = prev.reduce(function(s,x){ return s + x.v; }, 0)/20; if(!(avg > 0)) return null;
+    var ratio = L.v/avg, hi = Math.max.apply(null, prev.map(function(x){ return x.h; })), lo = Math.min.apply(null, prev.map(function(x){ return x.l; }));
+    var brk = L.c > hi ? 'up' : L.c < lo ? 'down' : null, dir = L.c > L.o ? 1 : L.c < L.o ? -1 : 0;
+    var weak = !!brk && ratio < 1.2;
+    var vote = ratio >= 1.2 ? dir : 0;
+    return {ratio:ratio, vol:L.v, avg:avg, t:L.t, dir:dir, breakout:brk, weak:weak, vote:vote};
+  }
+
+  // ---- 5) derivatives sentiment ----
+  // d = {funding: fraction per 8h (0.0001 = 0.01%), oiChg24: %, lsr: long/short account ratio, priceChg24: %}
+  function derivRead(d){
+    if(!d) return null;
+    var f = d.funding, fk = null, fv = 0;
+    if(f!=null && isFinite(f)){
+      if(f >= 0.0005){ fk = 'hot'; fv = -1; } else if(f >= 0.0002){ fk = 'warm'; fv = 0; }
+      else if(f < -0.0001){ fk = 'neg'; fv = 1; } else if(f < 0){ fk = 'negsoft'; fv = 0; } else { fk = 'normal'; fv = 0; }
+    }
+    var oi = d.oiChg24, pc = d.priceChg24, ov = 0, ok = null;
+    if(oi!=null && isFinite(oi) && pc!=null && isFinite(pc)){
+      if(oi >= 2 && pc > 0.3){ ok = 'longsIn'; ov = 1; } else if(oi >= 2 && pc < -0.3){ ok = 'shortsIn'; ov = -1; }
+      else if(oi <= -2){ ok = 'unwind'; ov = 0; } else ok = 'flat';
+    }
+    var l = d.lsr, lk = null, lv = 0;
+    if(l!=null && isFinite(l)){ if(l >= 2.5){ lk = 'crowdLong'; lv = -1; } else if(l <= 0.9){ lk = 'crowdShort'; lv = 1; } else lk = 'normal'; }
+    return {fundKey:fk, fundVote:fv, oiKey:ok, oiVote:ov, lsrKey:lk, lsrVote:lv};
+  }
+  var FUND_FA = {hot:'فاندینگ مثبت شدید: لانگ‌ها شلوغ‌اند (احتیاط)', warm:'فاندینگ مثبت بالا: تمایل خرید اهرمی', normal:'فاندینگ عادی',
+    negsoft:'فاندینگ کمی منفی', neg:'فاندینگ منفی: شورت‌ها شلوغ‌اند (ریسک اسکوئیز صعودی)'};
+  var FUND_EN = {hot:'Extreme positive funding: crowded longs (caution)', warm:'Elevated funding: leveraged buying', normal:'Normal funding',
+    negsoft:'Slightly negative funding', neg:'Negative funding: crowded shorts (short-squeeze risk)'};
+  var OI_FA = {longsIn:'OI و قیمت هر دو بالا: پول تازهٔ خرید', shortsIn:'OI بالا و قیمت پایین: شورت‌های تازه', unwind:'OI در حال کاهش: بستن پوزیشن‌ها', flat:'تغییر OI ناچیز'};
+  var OI_EN = {longsIn:'OI and price up: fresh longs', shortsIn:'OI up, price down: fresh shorts', unwind:'OI falling: positions closing', flat:'Little OI change'};
+  var LSR_FA = {crowdLong:'اکثریت لانگ (خلاف جمع: منفی)', crowdShort:'اکثریت شورت (خلاف جمع: مثبت)', normal:'نسبت لانگ/شورت عادی'};
+  var LSR_EN = {crowdLong:'Crowd is long (contrarian bearish)', crowdShort:'Crowd is short (contrarian bullish)', normal:'Normal long/short ratio'};
+
+  // ---- 6) Tether premium of the toman BTC market (Iran) ----
+  // implied USDT rate = BTCIRT / BTCUSDT; premium = implied / USDTIRT - 1
+  function tetherPremium(btcIrt, btcUsdt, usdtIrt){
+    if(!(btcIrt > 0) || !(btcUsdt > 0) || !(usdtIrt > 0)) return null;
+    var implied = btcIrt/btcUsdt, prem = (implied/usdtIrt - 1)*100;
+    var key = prem >= 0.5 ? 'premium' : prem <= -0.5 ? 'discount' : 'flat';
+    return {implied:implied, usdt:usdtIrt, prem:prem, key:key, vote: key==='premium'?1:key==='discount'?-1:0};
+  }
+  var PREM_FA = {premium:'بیت‌کوین در بازار تومانی گران‌تر از معادل تتری است (تقاضای داخلی/فرصت آربیتراژ)',
+    discount:'بیت‌کوین در بازار تومانی ارزان‌تر از معادل تتری است (فشار فروش داخلی/فرصت آربیتراژ)', flat:'قیمت تومانی با معادل تتری هم‌خوان است'};
+
+  // ---- 7) confluence: each factor vs the current signal direction ----
+  // tools = {ob, div, vol (volumeConfirm), vw:{vwap, price}, deriv (derivRead), lsr}
+  function sigDir(s){ if(!s) return 0; if(s.action==='buy' || (s.action==='wait' && s.lean==='buy')) return 1;
+    if(s.action==='sell' || (s.action==='wait' && s.lean==='sell')) return -1; return s.score > 0 ? 1 : s.score < 0 ? -1 : 0; }
+  function confluence(s, T, lang){
+    var EN = lang==='en', d = sigDir(s), F = [];
+    function add(key, fa, en, vote, has, detailFa, detailEn){
+      F.push({key:key, label: EN ? en : fa, vote: has ? vote : null, detail: EN ? detailEn : detailFa,
+        mark: !has ? 'na' : (vote===0 || d===0) ? 'neutral' : vote*d > 0 ? 'ok' : 'bad'}); }
+    var ob = T.ob, dv = T.div, vc = T.vol, vw = T.vw, dr = T.deriv;
+    add('ob','دفتر سفارش','Order book', ob&&ob.vote, !!(ob && ob.imb1!=null),
+      ob ? OB_FA[ob.key]+' ('+fmtPctS(ob.imb1)+')' : 'نامشخص', ob ? OB_EN[ob.key]+' ('+fmtPctEnS(ob.imb1)+')' : 'n/a');
+    var rv = dv && dv.rsi ? (dv.rsi.type==='bull'?1:-1) : 0, mv = dv && dv.macd ? (dv.macd.type==='bull'?1:-1) : 0;
+    add('rsiDiv','واگرایی RSI','RSI divergence', rv, !!dv, !dv?'نامشخص': dv.rsi ? (dv.rsi.type==='bull'?'مثبت':'منفی') : 'ندارد',
+      !dv?'n/a': dv.rsi ? (dv.rsi.type==='bull'?'bullish':'bearish') : 'none');
+    add('macdDiv','واگرایی MACD','MACD divergence', mv, !!dv, !dv?'نامشخص': dv.macd ? (dv.macd.type==='bull'?'مثبت':'منفی') : 'ندارد',
+      !dv?'n/a': dv.macd ? (dv.macd.type==='bull'?'bullish':'bearish') : 'none');
+    add('vol','تأیید حجم','Volume', vc&&vc.vote, !!vc,
+      vc ? fmt(vc.ratio,2)+'× میانگین'+(vc.weak?' (شکست بدون حجم: ضعیف)':vc.ratio>=1.2?' (کندل '+(vc.dir>0?'سبز':'قرمز')+')':'') : 'نامشخص',
+      vc ? fmtEn(vc.ratio,2)+'× avg'+(vc.weak?' (breakout without volume: weak)':vc.ratio>=1.2?' ('+(vc.dir>0?'green':'red')+' candle)':'') : 'n/a');
+    var vv = 0; if(vw && vw.vwap){ var dd = (vw.price/vw.vwap - 1)*100; vv = dd > 0.1 ? 1 : dd < -0.1 ? -1 : 0; }
+    add('vwap','VWAP روزانه','Daily VWAP', vv, !!(vw && vw.vwap),
+      vw&&vw.vwap ? 'قیمت '+(vv>0?'بالای':vv<0?'زیر':'روی')+' VWAP' : 'نامشخص', vw&&vw.vwap ? 'Price '+(vv>0?'above':vv<0?'below':'at')+' VWAP' : 'n/a');
+    add('fund','فاندینگ','Funding', dr&&dr.fundVote, !!(dr && dr.fundKey), dr&&dr.fundKey ? FUND_FA[dr.fundKey].split(':')[0] : 'نامشخص', dr&&dr.fundKey ? FUND_EN[dr.fundKey].split(':')[0] : 'n/a');
+    add('oi','اپن اینترست','Open interest', dr&&dr.oiVote, !!(dr && dr.oiKey), dr&&dr.oiKey ? OI_FA[dr.oiKey].split(':')[0] : 'نامشخص', dr&&dr.oiKey ? OI_EN[dr.oiKey].split(':')[0] : 'n/a');
+    add('lsr','نسبت لانگ/شورت','Long/short ratio', dr&&dr.lsrVote, !!(dr && dr.lsrKey), dr&&dr.lsrKey ? LSR_FA[dr.lsrKey] : 'نامشخص', dr&&dr.lsrKey ? LSR_EN[dr.lsrKey] : 'n/a');
+    var ok = F.filter(function(f){ return f.mark==='ok'; }).length, bad = F.filter(function(f){ return f.mark==='bad'; }).length;
+    var dirFa = d>0 ? 'صعودی' : d<0 ? 'نزولی' : 'خنثی', dirEn = d>0 ? 'bullish' : d<0 ? 'bearish' : 'neutral';
+    var head = EN ? ok+' of '+F.length+' factors agree' : toFa(ok)+' از '+toFa(F.length)+' عامل موافق';
+    return {dir:d, factors:F, ok:ok, bad:bad, total:F.length, head:head, dirText: EN ? dirEn : dirFa};
+  }
+  function fmtPctS(p){ return p==null||!isFinite(p) ? '—' : (p>0?'+':p<0?'-':'')+fmt(Math.abs(p),0)+'٪'; }
+  function fmtPctEnS(p){ return p==null||!isFinite(p) ? '—' : (p>0?'+':p<0?'-':'')+fmtEn(Math.abs(p),0)+'%'; }
+  var CF_IC = {ok:'✅', bad:'⚠️', neutral:'➖', na:'➖'};
+  // one Telegram line: "🧩 تأیید چندگانه ۱ ساعته: ۵ از ۸ عامل موافق، ۲ مخالف (نسبت به تمایل صعودی)"
+  function confluenceTelegram(cf, tfName, full){
+    if(!cf) return '';
+    var L = ['🧩 <b>تأیید چندگانه '+escH(tfName)+'</b>: '+cf.head+(cf.bad?'، '+toFa(cf.bad)+' مخالف':'')+' (نسبت به جهت '+cf.dirText+')'];
+    if(full) cf.factors.forEach(function(f){ L.push(CF_IC[f.mark]+' '+escH(f.label)+': '+escH(f.detail)); });
+    else L.push(cf.factors.map(function(f){ return CF_IC[f.mark]+escH(f.label); }).join(' · '));
+    return L.join('\n');
+  }
+  // compute every candle-based tool for one market & timeframe
+  function tfTools(c, sec, nowSec){
+    var cc = closedOnly(c, sec, nowSec==null ? Math.floor(Date.now()/1000) : nowSec);
+    return {div: divergence(cc), vola: volatility(cc), vol: volumeConfirm(c, sec, nowSec)};
+  }
+  function obText(ob, cur, lang){
+    if(!ob) return lang==='en' ? 'n/a' : 'نامشخص';
+    var M = lang==='en' ? moneyEn : function(v){ return moneyText(v, cur); }, F2 = lang==='en' ? fmtEn : fmt;
+    return lang==='en'
+      ? OB_EN[ob.key]+' · ±0.5%: bids '+F2(ob.b05,2)+' / asks '+F2(ob.a05,2)+' BTC ('+fmtPctEnS(ob.imb05)+') · ±1%: '+F2(ob.b1,2)+' / '+F2(ob.a1,2)+' ('+fmtPctEnS(ob.imb1)+')'
+      : OB_FA[ob.key]+' · ±۰٫۵٪: خرید '+F2(ob.b05,3)+' / فروش '+F2(ob.a05,3)+' BTC ('+fmtPctS(ob.imb05)+') · ±۱٪: '+F2(ob.b1,3)+' / '+F2(ob.a1,3)+' ('+fmtPctS(ob.imb1)+')';
+  }
+
   var API={TF_SEC:TF_SEC,TF_NAME:TF_NAME,TR_FA:TR_FA,toFa:toFa,fmt:fmt,fmtPrice:fmtPrice,fmtPct:fmtPct,moneyText:moneyText,
     parseUDF:parseUDF,parseNobitexStats:parseNobitexStats,aggregate:aggregate,closedOnly:closedOnly,
     sma:sma,ema:ema,rsi:rsi,macd:macd,atr:atr,swings:swings,levels:levels,trendRule:trendRule,trend:trend,pctPerDay:pctPerDay,
     analyze:analyze,summary:summary,summary3d:summary3d,signals4h:signals4h,regimeScan:regimeScan,regime1h:regime1h,diffSignals:diffSignals,eventText:eventText,
     scanHistory:scanHistory,change24h:change24h,ageText:ageText,countdown:countdown,FNG_FA:FNG_FA,
     TR_EN:TR_EN,TF_EN:TF_EN,fmtEn:fmtEn,moneyEn:moneyEn,fmtPctEn:fmtPctEn,ageTextEn:ageTextEn,countdownEn:countdownEn,summaryEn:summaryEn,summary3dEn:summary3dEn,SIG_ACT_EN:ACT_EN,
-    signal:signal,backtestSignal:backtestSignal,hysteresisTh:hysteresisTh,SIG_TH:SIG_TH,SIG_TF:SIG_TF,signalTelegram:signalTelegram,SIG_DISC:SIG_DISC,SIG_ACT_FA:ACT_FA,tehranStr:tehranStr};
+    signal:signal,backtestSignal:backtestSignal,hysteresisTh:hysteresisTh,SIG_TH:SIG_TH,SIG_TF:SIG_TF,signalTelegram:signalTelegram,SIG_DISC:SIG_DISC,SIG_ACT_FA:ACT_FA,tehranStr:tehranStr,
+    pctRank:pctRank,parseNobitexBook:parseNobitexBook,obPressure:obPressure,OB_FA:OB_FA,OB_EN:OB_EN,pivotIdx:pivotIdx,divergence:divergence,divText:divText,
+    bbands:bbands,volatility:volatility,VOL_FA:VOL_FA,VOL_EN:VOL_EN,dayStartTehran:dayStartTehran,vwap:vwap,volumeConfirm:volumeConfirm,
+    derivRead:derivRead,FUND_FA:FUND_FA,FUND_EN:FUND_EN,OI_FA:OI_FA,OI_EN:OI_EN,LSR_FA:LSR_FA,LSR_EN:LSR_EN,tetherPremium:tetherPremium,PREM_FA:PREM_FA,
+    sigDir:sigDir,confluence:confluence,confluenceTelegram:confluenceTelegram,CF_IC:CF_IC,tfTools:tfTools,obText:obText,fmtPctS:fmtPctS,fmtPctEnS:fmtPctEnS};
   if(typeof module!=='undefined' && module.exports) module.exports=API; else root.CORE=API;
 })(typeof window!=='undefined'?window:this);

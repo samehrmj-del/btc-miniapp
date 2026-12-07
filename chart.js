@@ -11,8 +11,8 @@
   var SEC = {'15m':900,'1h':3600,'4h':14400,'1d':86400,'3d':259200};
   var COL = {up:'#22b07d', down:'#ef5350', e9:'#3d9bff', e21:'#f0a020', e50:'#b07cff'};
   var st = {cur:'usd', tf:'4h', tab:null, key:'', raw:[], bars:[], loading:0, timer:null, polling:false, lv:null, plan:null,
-            showLv: ls('btc_lc_lv','1')==='1', showSig: ls('btc_lc_sig','1')==='1', lines:[], hover:null, getOv:null};
-  var wrap, box, chart, sC, sV, sE = {}, ohlc, tfRow, credit, cache = {};
+            showLv: ls('btc_lc_lv','1')==='1', showSig: ls('btc_lc_sig','1')==='1', showVw: ls('btc_lc_vw','0')==='1', showDiv: ls('btc_lc_div','0')==='1', lines:[], hover:null, getOv:null};
+  var wrap, box, chart, sC, sV, sVw, sE = {}, ohlc, tfRow, credit, cache = {};
 
   function ls(k,d){ try{ var v=localStorage.getItem(k); return v==null?d:v; }catch(e){ return d; } }
   function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
@@ -87,7 +87,8 @@
     wrap = document.createElement('div'); wrap.className='lc'; wrap.dir='ltr';
     wrap.innerHTML =
       '<div class="lc-bar"><div class="lc-tfs"></div><div class="lc-ov">'+
-        '<button data-ov="lv" title="Support / resistance">S/R</button><button data-ov="sig" title="Signal entry / stop / targets">Signal</button></div></div>'+
+        '<button data-ov="lv" title="Support / resistance">S/R</button><button data-ov="sig" title="Signal entry / stop / targets">Signal</button>'+
+        '<button data-ov="vw" title="Daily VWAP (from 00:00 Tehran; 15m/1H)">VWAP</button><button data-ov="div" title="RSI/MACD divergence (last 40 closed candles)">Div</button></div></div>'+
       '<div class="lc-leg"><span class="lc-ema"><i style="background:'+COL.e9+'"></i>EMA 9<i style="background:'+COL.e21+'"></i>EMA 21<i style="background:'+COL.e50+'"></i>EMA 50</span><span class="lc-ohlc"></span></div>'+
       '<div class="lc-box"><div class="lc-load">…</div></div>'+
       '<div class="lc-cr"></div>';
@@ -95,9 +96,12 @@
     tfRow.innerHTML = TFS.map(function(t){ return '<button data-tf="'+t[0]+'">'+t[1]+'</button>'; }).join('');
     tfRow.addEventListener('click', function(e){ var b=e.target.closest('[data-tf]'); if(!b) return; setKey(st.cur, b.dataset.tf); });
     wrap.querySelector('.lc-ov').addEventListener('click', function(e){ var b=e.target.closest('[data-ov]'); if(!b) return;
-      if(b.dataset.ov==='lv'){ st.showLv=!st.showLv; lsSet('btc_lc_lv', st.showLv?'1':'0'); }
+      var k = b.dataset.ov;
+      if(k==='lv'){ st.showLv=!st.showLv; lsSet('btc_lc_lv', st.showLv?'1':'0'); }
+      else if(k==='vw'){ st.showVw=!st.showVw; lsSet('btc_lc_vw', st.showVw?'1':'0'); }
+      else if(k==='div'){ st.showDiv=!st.showDiv; lsSet('btc_lc_div', st.showDiv?'1':'0'); }
       else { st.showSig=!st.showSig; lsSet('btc_lc_sig', st.showSig?'1':'0'); }
-      overlays(); bar(); });
+      overlays(); studies(); bar(); });
 
     var narrow = (window.innerWidth||400) < 480;
     box.style.height = (narrow?360:410)+'px';
@@ -117,6 +121,7 @@
     [['e9',COL.e9],['e21',COL.e21],['e50',COL.e50]].forEach(function(x){
       sE[x[0]] = chart.addLineSeries({color:x[1], lineWidth:x[0]==='e50'?2:1.5, priceFormat:pf, lastValueVisible:false, priceLineVisible:false,
         crosshairMarkerVisible:false}); });
+    sVw = chart.addLineSeries({color:'#e0e0e0', lineWidth:1.5, lineStyle:LW.LineStyle.Dotted, priceFormat:pf, lastValueVisible:false, priceLineVisible:false, crosshairMarkerVisible:false});
     chart.subscribeCrosshairMove(function(p){
       var d = p && p.time!=null && p.seriesData ? p.seriesData.get(sC) : null;
       st.hover = d ? {o:d.open,h:d.high,l:d.low,c:d.close, v:(p.seriesData.get(sV)||{}).value} : null; readout(); });
@@ -135,12 +140,15 @@
     Array.prototype.forEach.call(tfRow.children, function(b){ b.classList.toggle('on', b.dataset.tf===st.tf); });
     wrap.querySelector('[data-ov="lv"]').classList.toggle('on', st.showLv);
     wrap.querySelector('[data-ov="sig"]').classList.toggle('on', st.showSig);
+    wrap.querySelector('[data-ov="vw"]').classList.toggle('on', st.showVw);
+    wrap.querySelector('[data-ov="div"]').classList.toggle('on', st.showDiv);
   }
   function setAll(fit){
     var b = st.bars;
     sC.setData(b.map(cPt)); sV.setData(b.map(vPt));
     sE.e9.setData(emaPts(b,9)); sE.e21.setData(emaPts(b,21)); sE.e50.setData(emaPts(b,50));
     st.lastT = b.length ? b[b.length-1].t : 0;
+    studies();
     if(fit){ var n=b.length; chart.timeScale().setVisibleLogicalRange({from:Math.max(0,n-(box.clientWidth<480?90:140)), to:n+4}); }
     readout();
   }
@@ -155,7 +163,27 @@
       if(e50[i]!=null) sE.e50.update({time:t, value:e50[i]});
     }
     st.lastT = b[n-1].t;
+    studies();
     readout();
+  }
+  // VWAP (resets at 00:00 Tehran; intraday TFs only) and divergence markers (closed candles only)
+  function studies(){
+    var b = st.bars, intraday = st.tf==='15m' || st.tf==='1h', vw = [];
+    if(st.showVw && intraday && b.length){
+      var day = null, pv = 0, vv = 0;
+      b.forEach(function(x){ var d = Math.floor((x.t+TZ)/86400); if(d!==day){ day=d; pv=0; vv=0; }
+        if(x.v>0){ pv += (x.h+x.l+x.c)/3*x.v; vv += x.v; } if(vv>0) vw.push({time:x.t+TZ, value:pv/vv}); });
+    }
+    try{ sVw.setData(vw); }catch(e){}
+    var mk = [];
+    if(st.showDiv && C && C.divergence && b.length > 60){
+      var sec = SEC[st.tf], closed = (b[b.length-1].t + sec > Date.now()/1000) ? b.slice(0, -1) : b, d = C.divergence(closed);
+      if(d) [['RSI', d.rsi], ['MACD', d.macd]].forEach(function(x){ var v = x[1]; if(!v) return; var bull = v.type==='bull';
+        [v.t1, v.t2].forEach(function(t, k){ mk.push({time:t+TZ, position: bull?'belowBar':'aboveBar', color: bull?COL.up:COL.down,
+          shape: bull?'arrowUp':'arrowDown', text: k ? (bull?'+':'−')+'Div '+x[0] : ''}); }); });
+      mk.sort(function(a,b){ return a.time-b.time; });
+    }
+    try{ sC.setMarkers(mk); }catch(e){}
   }
   function overlays(){
     st.lines.forEach(function(l){ try{ sC.removePriceLine(l); }catch(e){} }); st.lines=[];
