@@ -200,6 +200,22 @@
     var cl=c.map(function(x){return x.c;}), s=signalsAt(cl, cl.length-1); if(!s) return null;
     s.t=c[c.length-1].t; return s;
   }
+  // confirmed 1H regime: flips only when 2 consecutive CLOSED 1H candles agree (price vs EMA21/50 and EMA9 vs EMA21)
+  function regimeScan(candles){
+    var cl=candles.map(function(x){return x.c;}), e9=ema(cl,9), e21=ema(cl,21), e50=ema(cl,50), reg=null, out=[], prevSide=null;
+    for(var i=0;i<cl.length;i++){
+      if(e9[i]==null||e21[i]==null||e50[i]==null){ prevSide=null; continue; }
+      var tr=trendRule(cl[i],e21[i],e50[i]), side = (tr==='up'&&e9[i]>e21[i])?'up':(tr==='down'&&e9[i]<e21[i])?'down':null;
+      if(side && side===prevSide && side!==reg){ out.push({t:candles[i].t, from:reg, to:side, close:cl[i], ema21:e21[i], ema50:e50[i]}); reg=side; }
+      prevSide=side;
+    }
+    return {regime:reg, flips:out};
+  }
+  function regime1h(candles, nowSec){
+    var c=closedOnly(candles, 3600, nowSec==null?Math.floor(Date.now()/1000):nowSec); if(c.length<80) return null;
+    var r=regimeScan(c), last=r.flips[r.flips.length-1]||null;
+    return {t:c[c.length-1].t, regime:r.regime, close:c[c.length-1].c, last:last};
+  }
   // compare previous saved state with the new one -> list of events
   function diffSignals(prev, cur){
     if(!prev || !cur || cur.t < prev.t) return [];
@@ -472,7 +488,7 @@
   var API={TF_SEC:TF_SEC,TF_NAME:TF_NAME,TR_FA:TR_FA,toFa:toFa,fmt:fmt,fmtPrice:fmtPrice,fmtPct:fmtPct,moneyText:moneyText,
     parseUDF:parseUDF,parseNobitexStats:parseNobitexStats,aggregate:aggregate,closedOnly:closedOnly,
     sma:sma,ema:ema,rsi:rsi,macd:macd,atr:atr,swings:swings,levels:levels,trendRule:trendRule,trend:trend,pctPerDay:pctPerDay,
-    analyze:analyze,summary:summary,summary3d:summary3d,signals4h:signals4h,diffSignals:diffSignals,eventText:eventText,
+    analyze:analyze,summary:summary,summary3d:summary3d,signals4h:signals4h,regimeScan:regimeScan,regime1h:regime1h,diffSignals:diffSignals,eventText:eventText,
     scanHistory:scanHistory,change24h:change24h,ageText:ageText,countdown:countdown,FNG_FA:FNG_FA,
     signal:signal,backtestSignal:backtestSignal,hysteresisTh:hysteresisTh,SIG_TH:SIG_TH,SIG_TF:SIG_TF,signalTelegram:signalTelegram,SIG_DISC:SIG_DISC,SIG_ACT_FA:ACT_FA,tehranStr:tehranStr};
   if(typeof module!=='undefined' && module.exports) module.exports=API; else root.CORE=API;

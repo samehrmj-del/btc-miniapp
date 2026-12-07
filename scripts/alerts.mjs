@@ -120,6 +120,29 @@ for (const m of MARKETS) {
     state.markets[m.sym] = cur;
   }
 }
+// ---- confirmed 1H trend change (2 closed 1H candles agree on price vs EMA21/50 and EMA9 vs EMA21) ----
+state.regime1h = state.regime1h || {};
+const REG_FA = { up: 'صعودی', down: 'نزولی' };
+for (const m of MARKETS) {
+  let r;
+  try { r = C.regime1h(await candlesTF(m.sym, '60', 3600, 400), now); } catch (e) { console.warn('1h regime failed', m.sym, e.message); continue; }
+  if (!r || !r.regime) continue;
+  const prev = state.regime1h[m.sym];
+  console.log(m.sym, '1h regime', r.regime, 'prev', prev && prev.regime);
+  if (prev && prev.regime && prev.regime !== r.regime && r.last && r.last.t > (prev.flipT || 0)) {
+    const L = r.last, up = r.regime === 'up';
+    const text = [(up ? '🟢' : '🔴') + ' تغییر روند تأییدشده ۱ ساعته — ' + m.fa,
+      'از «' + REG_FA[prev.regime] + '» به «' + REG_FA[r.regime] + '» (دو کندل ۱ ساعته پشت سر هم تأیید کردند)',
+      'قیمت بسته‌شدن: ' + C.moneyText(L.close, m.cur),
+      'EMA21: ' + C.moneyText(L.ema21, m.cur) + ' · EMA50 (سطح ابطال تقریبی): ' + C.moneyText(L.ema50, m.cur),
+      'زمان: ' + tehran.format(new Date((L.t + 3600) * 1000)) + ' (تهران)',
+      '', DISC].join('\n');
+    if (chatId) { try { await send(chatId, text); } catch (e) { console.error(e.message); continue; } }
+    state.history.unshift({ at: new Date().toISOString(), candle: L.t, market: m.sym, kind: 'trend1h', text: 'تغییر روند تأییدشده ۱ ساعته ' + m.fa + ' از «' + REG_FA[prev.regime] + '» به «' + REG_FA[r.regime] + '»', from: prev.regime, to: r.regime, price: L.close, sent: !!chatId });
+    changed = true;
+  }
+  if (!prev || prev.regime !== r.regime) { state.regime1h[m.sym] = { regime: r.regime, flipT: r.last ? r.last.t : 0 }; changed = true; }
+}
 // ---- trade signal (rule-based box): notify only when the action changes on a newly closed 4H candle ----
 const fund = readJSON('fundamental.json'), mkt = readJSON('market.json');
 for (const m of MARKETS) {
