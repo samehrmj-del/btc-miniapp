@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:12:35.463Z",
+  "updatedAt": "2026-12-07T21:12:32.222Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+      "source": "Decrypt",
+      "time": "2026-12-07T20:33:41.000Z"
+    },
+    {
+      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+      "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-07T20:21:25.000Z"
+    },
     {
       "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
       "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
       "source": "Decrypt",
       "time": "2026-12-07T11:28:35.000Z"
-    },
-    {
-      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-      "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-      "source": "Decrypt",
-      "time": "2026-12-07T10:40:03.000Z"
-    },
-    {
-      "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-      "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-07T10:36:57.000Z"
     }
   ]
 }
