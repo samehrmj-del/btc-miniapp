@@ -623,8 +623,98 @@ async function route(cmd) {
   }
 }
 
+// ---- public market-data proxy for the mini app (Binance/Coinbase are unreachable from Iran) ----
+// GET /api/klines?symbol=BTCUSDT&interval=1h&limit=N  -> Binance kline array format
+// GET /api/ticker24h?symbol=BTCUSDT                    -> Binance 24hr ticker fields
+// Order: data-api.binance.vision -> api.exchange.coinbase.com -> OKX. Cached 30-60s in caches.default. CORS *.
+const PX_IV = { '15m': 900, '1h': 3600, '4h': 14400, '1d': 86400, '3d': 259200 };
+const PX_CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, OPTIONS', 'Access-Control-Expose-Headers': 'X-Source' };
+async function pxJ(url, ms = 6000) {
+  const r = await fetch(url, { signal: AbortSignal.timeout(ms), headers: { 'User-Agent': 'btc-miniapp-bot', 'Accept': 'application/json' } });
+  if (!r.ok) throw new Error(url.split('/')[2] + ' HTTP ' + r.status);
+  return r.json();
+}
+const pxK = (tSec, o, h, l, c, v, sec) => [tSec * 1000, String(o), String(h), String(l), String(c), String(v || 0), tSec * 1000 + sec * 1000 - 1, '0', 0, '0', '0', '0'];
+function pxAgg(rows, sec) { // rows: [{t,o,h,l,c,v}] ascending -> buckets of sec aligned to epoch (as Binance)
+  const out = []; let cur = null;
+  for (const x of rows) { const b = Math.floor(x.t / sec) * sec;
+    if (!cur || cur.t !== b) { cur = { t: b, o: x.o, h: x.h, l: x.l, c: x.c, v: x.v || 0 }; out.push(cur); }
+    else { cur.h = Math.max(cur.h, x.h); cur.l = Math.min(cur.l, x.l); cur.c = x.c; cur.v += x.v || 0; } }
+  return out;
+}
+async function pxBinanceK(iv, limit) {
+  const a = await pxJ(`https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=${iv}&limit=${limit}`);
+  if (!Array.isArray(a) || !a.length) throw new Error('binance empty'); return a;
+}
+async function pxCoinbaseK(iv, limit) { // granularities: 900, 3600, 86400 (4h/3d aggregated); 300 per page
+  const base = { '15m': 900, '1h': 3600, '4h': 3600, '1d': 86400, '3d': 86400 }[iv], sec = PX_IV[iv];
+  const need = Math.min(1500, Math.ceil(limit * sec / base) + sec / base), pages = Math.min(5, Math.ceil(need / 300));
+  const now = Math.floor(Date.now() / 1000), m = {};
+  const res = await Promise.all(Array.from({ length: pages }, (_, i) => { const end = now - i * base * 300, st = end - base * 300;
+    return pxJ(`https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=${base}&start=${new Date(st * 1000).toISOString()}&end=${new Date(end * 1000).toISOString()}`); }));
+  res.forEach(a => a.forEach(k => { m[k[0]] = { t: k[0], o: +k[3], h: +k[2], l: +k[1], c: +k[4], v: +k[5] }; }));
+  let rows = Object.values(m).sort((a, b) => a.t - b.t); if (!rows.length) throw new Error('coinbase empty');
+  if (sec !== base) { rows = pxAgg(rows, sec); rows.shift(); } // drop the leading partial bucket
+  return rows.slice(-limit).map(x => pxK(x.t, x.o, x.h, x.l, x.c, x.v, sec));
+}
+async function pxOkxK(iv, limit) { // newest first, 300 per page, paged with `after`
+  const bar = { '15m': '15m', '1h': '1H', '4h': '4H', '1d': '1Dutc', '3d': '3Dutc' }[iv], sec = PX_IV[iv], m = {};
+  let after = '';
+  for (let p = 0; p < 4 && Object.keys(m).length < limit; p++) {
+    const j = await pxJ(`https://www.okx.com/api/v5/market/candles?instId=BTC-USDT&bar=${bar}&limit=300${after ? '&after=' + after : ''}`);
+    if (!j || j.code !== '0' || !j.data || !j.data.length) break;
+    j.data.forEach(k => { m[k[0]] = pxK(Math.floor(+k[0] / 1000), k[1], k[2], k[3], k[4], k[5], sec); });
+    after = j.data[j.data.length - 1][0];
+  }
+  const rows = Object.values(m).sort((a, b) => a[0] - b[0]); if (!rows.length) throw new Error('okx empty');
+  return rows.slice(-limit);
+}
+async function pxTicker() {
+  const srcs = [
+    ['binance', async () => { const j = await pxJ('https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT');
+      if (!(+j.lastPrice > 0)) throw new Error('binance ticker'); return j; }],
+    ['coinbase', async () => { const j = await pxJ('https://api.exchange.coinbase.com/products/BTC-USD/stats'); const last = +j.last, open = +j.open;
+      if (!(last > 0)) throw new Error('coinbase ticker');
+      return { symbol: 'BTCUSDT', lastPrice: String(last), openPrice: String(open), highPrice: j.high, lowPrice: j.low, volume: j.volume,
+        priceChange: String(last - open), priceChangePercent: String(((last / open - 1) * 100).toFixed(3)) }; }],
+    ['okx', async () => { const j = await pxJ('https://www.okx.com/api/v5/market/ticker?instId=BTC-USDT'); const d = j && j.data && j.data[0];
+      if (!d || !(+d.last > 0)) throw new Error('okx ticker'); const last = +d.last, open = +d.open24h;
+      return { symbol: 'BTCUSDT', lastPrice: d.last, openPrice: d.open24h, highPrice: d.high24h, lowPrice: d.low24h, volume: d.vol24h,
+        priceChange: String(last - open), priceChangePercent: String(((last / open - 1) * 100).toFixed(3)) }; }]];
+  let err; for (const [n, f] of srcs) { try { return [n, await f()]; } catch (e) { err = e; } } throw err;
+}
+async function pxKlines(iv, limit) {
+  let err; for (const [n, f] of [['binance', pxBinanceK], ['coinbase', pxCoinbaseK], ['okx', pxOkxK]]) {
+    try { return [n, await f(iv, limit)]; } catch (e) { err = e; } } throw err;
+}
+async function proxyApi(req, url, ctx) {
+  if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...PX_CORS, 'Access-Control-Max-Age': '86400' } });
+  const bad = (msg, st = 400) => new Response(JSON.stringify({ error: msg }), { status: st, headers: { ...PX_CORS, 'content-type': 'application/json', 'cache-control': 'no-store' } });
+  const sym = (url.searchParams.get('symbol') || 'BTCUSDT').toUpperCase();
+  if (sym !== 'BTCUSDT') return bad('only symbol=BTCUSDT is supported');
+  let key, ttl, job;
+  if (url.pathname === '/api/klines') {
+    const iv = url.searchParams.get('interval') || '1h', limit = Math.max(1, Math.min(1000, parseInt(url.searchParams.get('limit') || '500', 10) || 500));
+    if (!PX_IV[iv]) return bad('interval must be one of ' + Object.keys(PX_IV).join(','));
+    key = `${url.origin}/api/klines?symbol=BTCUSDT&interval=${iv}&limit=${limit}`; ttl = PX_IV[iv] <= 3600 ? 30 : 60; job = () => pxKlines(iv, limit);
+  } else { key = `${url.origin}/api/ticker24h?symbol=BTCUSDT`; ttl = 30; job = pxTicker; }
+  const cache = caches.default, ck = new Request(key, { method: 'GET' });
+  const hit = await cache.match(ck);
+  if (hit) { const r = new Response(hit.body, hit); r.headers.set('X-Cache', 'HIT'); return r; }
+  try {
+    const [src, data] = await job();
+    const r = new Response(JSON.stringify(data), { headers: { ...PX_CORS, 'content-type': 'application/json', 'cache-control': 'public, max-age=' + ttl, 'X-Source': src, 'X-Cache': 'MISS' } });
+    ctx.waitUntil(cache.put(ck, r.clone()));
+    return r;
+  } catch (e) { return bad('all upstream sources failed: ' + (e && e.message), 502); }
+}
+
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
+    if (req.method === 'GET' || req.method === 'OPTIONS') {
+      const url = new URL(req.url);
+      if (url.pathname === '/api/klines' || url.pathname === '/api/ticker24h') return proxyApi(req, url, ctx);
+    }
     if (req.method !== 'POST') return new Response('ok');
     if (env.WEBHOOK_SECRET && req.headers.get('X-Telegram-Bot-Api-Secret-Token') !== env.WEBHOOK_SECRET) return new Response('forbidden', { status: 403 });
     const u = await req.json().catch(() => ({}));
