@@ -112,7 +112,7 @@ state.history = state.history.slice(0, 20);
 
 if (newlyLinked && chatId) {
   try {
-    await send(chatId, ['✅ هشدارهای بیت‌کوین فعال شد.', 'از این پس تغییر روند ۴ ساعته و تقاطع EMA9/EMA21 و EMA21/EMA50 (دلار و تومان) اینجا فرستاده می‌شود.', '', ...status, '', DISC].join('\n'));
+    await send(chatId, ['اتصال اعلان‌های بیت‌کوین برقرار شد ✅', 'از این پس تغییر روند ۴ ساعته و تقاطع EMA9/EMA21 و EMA21/EMA50 (دلار و تومان) اینجا فرستاده می‌شود.', '', ...status, '', DISC].join('\n'));
   } catch (e) { console.error(e.message); }
 }
 
