@@ -1,4 +1,4 @@
-// 4H trend-change + EMA-cross alerts -> Telegram. Runs in GitHub Actions (Node 20+, no npm deps).
+// 4H trend-change + EMA-cross alerts, 4H and 1H trade-signal changes -> Telegram. Runs in GitHub Actions (Node 20+, no npm deps).
 // State: data/alert-state.json (committed back by the workflow).
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -140,7 +140,39 @@ for (const m of MARKETS) {
     text: `سیگنال ۴ ساعته ${m.fa} از «${C.SIG_ACT_FA[prev.action]}» به «${C.SIG_ACT_FA[cur.action]}» تغییر کرد (اطمینان ${C.toFa(cur.confidence)}٪)`, price: cur.price, sent: !!chatId });
   state.signals[m.sym] = cur; changed = true;
 }
-state.history = state.history.slice(0, 20);
+// ---- 1H trade signal: notify when the 1H action changes on a newly closed 1H candle ----
+// Anti-spam: score hysteresis (a new lean needs |score| >= 35, an existing one holds while >= 25) and a 2h cooldown
+// per market (a change inside the cooldown is not stored, so it is sent later if it still holds).
+state.signals1h = state.signals1h || {};
+const COOLDOWN_1H = 2 * 3600;
+for (const m of MARKETS) {
+  let sig;
+  const prev = state.signals1h[m.sym];
+  try {
+    const [c1h, c4h, c15m] = await Promise.all([candlesTF(m.sym, '60', 3600, 499), candles4h(m.sym),
+      candlesTF(m.sym, '15', 900, 499).catch(e => { console.warn('15m failed', m.sym, e.message); return []; })]);
+    const hy = C.hysteresisTh(prev ? prev.lean : 'wait', 5);
+    sig = C.signal({ c1h, c4h, c15m, now, cur: m.cur, fng: mkt.fearGreed && mkt.fearGreed.value, biasKey: fund.biasKey, events: fund.events,
+      thBuy: hy.thBuy, thSell: hy.thSell }, { tf: '1h' });
+  } catch (e) { console.warn('1h signal failed', m.sym, e.message); continue; }
+  if (!sig) { console.warn('1h signal: not enough data', m.sym); continue; }
+  const cur = { t: sig.t, action: sig.action, lean: sig.lean, score: sig.score, confidence: sig.confidence, price: sig.price, alertAt: prev ? prev.alertAt || 0 : 0 };
+  console.log('signal1h', m.sym, JSON.stringify(cur), 'prev:', JSON.stringify(prev || null));
+  if (!prev) { state.signals1h[m.sym] = cur; changed = true; continue; }   // first run: remember silently
+  if (cur.t <= prev.t) continue;                                        // once per closed 1H candle
+  if (cur.action === prev.action) {                                     // no alert; keep the lean for the hysteresis
+    if (cur.lean !== prev.lean) { state.signals1h[m.sym] = cur; changed = true; }
+    continue;
+  }
+  if (now - (prev.alertAt || 0) < COOLDOWN_1H) { console.log('1h change inside cooldown, deferred', m.sym); continue; }
+  const head = `⏱ تغییر سیگنال ۱ ساعته ${m.fa}: ${C.SIG_ACT_FA[prev.action]} ← ${C.SIG_ACT_FA[cur.action]}`;
+  const text = `<b>${head}</b>\n\n${C.signalTelegram(sig, m.fa)}\n\n<i>${C.SIG_DISC}</i>`;
+  if (chatId) { try { await send(chatId, text, true); } catch (e) { console.error(e.message); continue; } } // keep old state -> retry next run
+  state.history.unshift({ at: new Date().toISOString(), candle: cur.t, market: m.sym, kind: 'signal1h', tf: '1h', from: prev.action, to: cur.action,
+    text: `سیگنال ۱ ساعته ${m.fa} از «${C.SIG_ACT_FA[prev.action]}» به «${C.SIG_ACT_FA[cur.action]}» تغییر کرد (اطمینان ${C.toFa(cur.confidence)}٪)`, price: cur.price, sent: !!chatId });
+  cur.alertAt = now; state.signals1h[m.sym] = cur; changed = true;
+}
+state.history = state.history.slice(0, 30);
 
 if (newlyLinked && chatId) {
   try {
