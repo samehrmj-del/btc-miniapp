@@ -1,0 +1,124 @@
+// 4H trend-change + EMA-cross alerts -> Telegram. Runs in GitHub Actions (Node 20+, no npm deps).
+// State: data/alert-state.json (committed back by the workflow).
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const C = createRequire(import.meta.url)(join(ROOT, 'core.js'));
+const STATE = join(ROOT, 'data', 'alert-state.json');
+const TOKEN = (process.env.TELEGRAM_BOT_TOKEN || '').trim();
+const ENV_CHAT = (process.env.TELEGRAM_CHAT_ID || '').trim();
+const DRY = process.env.DRY_RUN === '1';
+// GitHub runners are outside Iran: apiv2 answers foreign IPs, api.* is tried second.
+const HOSTS = ['https://apiv2.nobitex.ir', 'https://api.nobitex.ir'];
+const MARKETS = [
+  { sym: 'BTCUSDT', fa: 'بیت‌کوین/تتر (دلار)', cur: 'usd' },
+  { sym: 'BTCIRT', fa: 'بیت‌کوین/تومان', cur: 'irt' },
+];
+
+if (!TOKEN && !DRY) { console.log('TELEGRAM_BOT_TOKEN not set — skipping.'); process.exit(0); }
+
+async function getJSON(url, ms = 15000) {
+  const r = await fetch(url, { signal: AbortSignal.timeout(ms), headers: { 'User-Agent': 'btc-miniapp-alerts' } });
+  if (!r.ok) throw new Error(`HTTP ${r.status} ${url}`);
+  return r.json();
+}
+async function nbx(path) {
+  let err;
+  for (const h of HOSTS) { try { return await getJSON(h + path); } catch (e) { err = e; console.warn('nobitex fail', h, e.message); } }
+  throw err;
+}
+async function candles4h(sym) {
+  const to = Math.floor(Date.now() / 1000);
+  try {
+    const c = C.parseUDF(await nbx(`/market/udf/history?symbol=${sym}&resolution=240&from=${to - 14400 * 300}&to=${to}`));
+    if (c.length >= 60) return c;
+  } catch (e) { console.warn('4h native failed', sym, e.message); }
+  const h = C.parseUDF(await nbx(`/market/udf/history?symbol=${sym}&resolution=60&from=${to - 3600 * 500}&to=${to}`));
+  return C.aggregate(h, 14400, 12600, true); // Nobitex 4H buckets start at Tehran midnight
+}
+
+const tehran = new Intl.DateTimeFormat('fa-IR', { timeZone: 'Asia/Tehran', dateStyle: 'medium', timeStyle: 'short' });
+async function tg(method, body) {
+  const r = await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, {
+    method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body || {}), signal: AbortSignal.timeout(20000) });
+  const j = await r.json().catch(() => ({}));
+  if (!j.ok) throw new Error(`telegram ${method}: ${j.description || r.status}`);
+  return j.result;
+}
+async function send(chatId, text) {
+  if (DRY) { console.log('--- DRY message ---\n' + text); return; }
+  await tg('sendMessage', { chat_id: chatId, text, disable_web_page_preview: true });
+}
+async function findChat() {
+  try {
+    const ups = await tg('getUpdates', { limit: 100, allowed_updates: ['message'] });
+    const priv = ups.map(u => u.message).filter(m => m && m.chat && m.chat.type === 'private');
+    return priv.length ? String(priv[priv.length - 1].chat.id) : null;
+  } catch (e) { console.warn(e.message); return null; }
+}
+
+const DISC = 'صرفاً آموزشی؛ پیشنهاد خرید/فروش نیست.';
+function message(m, ev, s) {
+  return ['🔔 ' + C.eventText(ev, m.fa),
+    'بازار: ' + m.sym + ' (نوبیتکس)',
+    'قیمت بسته‌شدن کندل: ' + C.moneyText(s.close, m.cur),
+    'روند فعلی ۴ ساعته: ' + C.TR_FA[s.trend],
+    'زمان کندل بسته‌شده: ' + tehran.format(new Date((s.t + 14400) * 1000)) + ' (تهران)',
+    '', DISC].join('\n');
+}
+
+const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : {};
+state.markets = state.markets || {};
+state.history = state.history || [];
+let changed = false;
+
+let chatId = ENV_CHAT || state.chatId || null;
+let newlyLinked = false;
+if (!chatId && !DRY) {
+  chatId = await findChat();
+  if (chatId) { state.chatId = chatId; newlyLinked = true; changed = true; console.log('linked chat from getUpdates'); }
+  else console.log('No chat id yet: send /start to the bot.');
+}
+
+const now = Math.floor(Date.now() / 1000), status = [];
+for (const m of MARKETS) {
+  let s;
+  try { s = C.signals4h(await candles4h(m.sym), now); } catch (e) { console.warn('candles failed', m.sym, e.message); continue; }
+  if (!s) { console.warn('not enough candles', m.sym); continue; }
+  const cur = { t: s.t, trend: s.trend, x921: s.x921, x2150: s.x2150, close: s.close };
+  status.push(`${m.fa}: روند ${C.TR_FA[s.trend]}، EMA9 ${s.x921 > 0 ? 'بالای' : 'زیر'} EMA21، EMA21 ${s.x2150 > 0 ? 'بالای' : 'زیر'} EMA50`);
+  const prev = state.markets[m.sym];
+  const events = C.diffSignals(prev, cur);
+  console.log(m.sym, JSON.stringify(cur), 'events:', events.length);
+  let ok = true;
+  for (const ev of events) {
+    const text = message(m, ev, cur);
+    if (chatId) {
+      try { await send(chatId, text); } catch (e) { ok = false; console.error(e.message); break; }
+    }
+    state.history.unshift({ at: new Date().toISOString(), candle: cur.t, market: m.sym, kind: ev.kind, text: C.eventText(ev, m.fa), price: cur.close, sent: !!chatId });
+  }
+  if (!ok) continue; // keep old state so the next run retries the send
+  if (!prev || prev.t !== cur.t || events.length) {
+    // only rewrite state when the closed candle moved or something fired (avoids a commit every 15 min)
+    if (!prev || events.length || prev.trend !== cur.trend || prev.x921 !== cur.x921 || prev.x2150 !== cur.x2150) changed = true;
+    state.markets[m.sym] = cur;
+  }
+}
+state.history = state.history.slice(0, 20);
+
+if (newlyLinked && chatId) {
+  try {
+    await send(chatId, ['✅ هشدارهای بیت‌کوین فعال شد.', 'از این پس تغییر روند ۴ ساعته و تقاطع EMA9/EMA21 و EMA21/EMA50 (دلار و تومان) اینجا فرستاده می‌شود.', '', ...status, '', DISC].join('\n'));
+  } catch (e) { console.error(e.message); }
+}
+
+if (changed) {
+  state.updatedAt = new Date().toISOString();
+  mkdirSync(dirname(STATE), { recursive: true });
+  writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');
+  console.log('state written');
+} else console.log('no state change');
