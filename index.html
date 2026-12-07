@@ -129,6 +129,20 @@ canvas{display:block;width:100%;height:180px}
 .sig.mini{cursor:pointer;padding:10px 12px}
 .sig-tf{margin-top:4px} .sig-tf .tfx{font-size:11px;color:var(--hint);border:1px solid var(--line);border-radius:10px;padding:1px 8px}
 .sig.mini .why{margin-top:4px;color:var(--hint);font-size:12px}
+.sstrip{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px}
+.st{border-radius:10px;padding:7px 9px;background:var(--line);cursor:pointer;min-width:0;border:1.5px solid transparent}
+.st.on{border-color:var(--accent)}
+.st .r1{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;font-weight:700}
+.st .sig-b{font-size:12.5px;padding:1px 10px}
+.st .conf{margin:6px 0 0;font-size:11px}
+.sdet{padding:0;overflow:hidden}
+.sdet>summary{list-style:none;cursor:pointer;padding:11px 12px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.sdet>summary::-webkit-details-marker{display:none}
+.sdet>summary:after{content:'▾';color:var(--hint);transition:transform .2s}
+.sdet[open]>summary:after{transform:rotate(180deg)}
+.sdet .sig{margin:0;border:none;border-top:1px solid var(--line);border-radius:0}
+.sdet .sig .sig-h{display:none}
+.sdet details.more>summary{font-size:12px;font-weight:700;margin-top:10px;cursor:pointer;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -419,17 +433,32 @@ canvas{display:block;width:100%;height:180px}
         cell('هدف نزولی ۲',M(p.targets[1]),pctSpan((p.targets[1]/p.entry-1)*100))+
         cell('خرید جدید','<span class="down">پیشنهاد نمی‌شود</span>','روی نوبیتکس فروش استقراضی نداری',true)+'</div>';
     }
-    h+='<div class="sub2">دلایل (امتیاز <span class="num">'+(s.score>0?'+':'')+C.toFa(s.score)+'</span> از ±'+C.toFa(98)+')</div><ul class="rs">';
+    h+='<details class="more"><summary>دلایل و چک‌لیست</summary><div class="sub2">دلایل (امتیاز <span class="num">'+(s.score>0?'+':'')+C.toFa(s.score)+'</span> از ±'+C.toFa(98)+')</div><ul class="rs">';
     s.reasons.forEach(function(r){ h+='<li><b class="'+(r.w>0?'p':r.w<0?'n':'')+'">'+(r.w>0?'+':r.w<0?'−':'')+C.toFa(Math.abs(r.w))+'</b><span>'+esc(r.text)+'</span></li>'; });
     h+='</ul><div class="sub2">چک‌لیست قبل از معامله</div><ul class="ck">';
     s.gates.forEach(function(g){ h+='<li><span class="'+(g.ok===true?'up':g.ok===false?'down':'muted')+'">'+(g.ok===true?'✓':g.ok===false?'✗':'–')+'</span><span>'+esc(g.label)+'</span></li>'; });
-    h+='</ul><div class="meta" style="margin-top:8px"><span>محاسبه روی کندل '+TN+'ٔ بسته‌شده: '+tehranTime(s.closeAt*1000)+'</span><span>منبع: نوبیتکس '+(cur==='usd'?'BTCUSDT':'BTCIRT')+'</span></div>'+
+    h+='</ul></details><div class="meta" style="margin-top:8px"><span>محاسبه روی کندل '+TN+'ٔ بسته‌شده: '+tehranTime(s.closeAt*1000)+'</span><span>منبع: نوبیتکس '+(cur==='usd'?'BTCUSDT':'BTCIRT')+'</span></div>'+
       '<div class="dsc">'+SIG_DISC+'</div></div>';
     return h;
   }
 
+  function sigStrip(cur, tf){
+    var h='<div class="card sstrip">';
+    ['1h','4h'].forEach(function(t){
+      var s=sigCalc(cur,t), a=s?s.action:'';
+      h+='<div class="st'+(t===tf?' on':'')+'" data-sig="'+t+'"><div class="r1"><span>'+SIG_IC[t]+' '+SIG_TFN[t]+'</span>'+
+        (s?'<span class="sig-b '+a+'">'+(a==='sell'?'خروج':SIG_SHORT[a])+'</span>':'<span class="muted">…</span>')+'</div>'+
+        (s?'<div class="conf"><div class="bar"><i class="'+a+'" style="width:'+s.confidence+'%"></i></div><span class="num">'+C.toFa(s.confidence)+'٪</span></div>':'')+'</div>';
+    });
+    return h+'</div>';
+  }
+  function sigDetails(cur, tf){
+    var s=sigCalc(cur,tf); if(!s) return '';
+    var a=s.action, lbl=a==='sell'?'فروش / خروج':SIG_SHORT[a];
+    return '<details class="card sdet" id="sdet"'+(S.sigOpen?' open':'')+'><summary><span>'+SIG_IC[tf]+' جزئیات پیشنهاد '+SIG_TFN[tf]+' · <span class="'+(a==='buy'?'up':a==='sell'?'down':'muted')+'">'+lbl+'</span></span></summary>'+sigBox(cur,false,tf)+'</details>';
+  }
   function renderTf(tf){
-    var cur=S.cur, c=S.candles[cur][tf], a=an(cur,tf), h=(tf==='1h' ? sigBox(cur,false,'1h')+sigBox(cur,true,'4h') : tf==='4h' ? sigBox(cur,false,'4h')+sigBox(cur,true,'1h') : sigBox(cur,true,'1h')+sigBox(cur,true,'4h'))+alignRow(cur);
+    var cur=S.cur, c=S.candles[cur][tf], a=an(cur,tf), h=sigStrip(cur,tf);
     h+='<div class="card"><div class="head"><div class="price">'+(a?'<span class="num">'+C.fmtPrice(a.price,cur)+'</span><small>'+unit(cur)+'</small>':'<span class="na">در دسترس نیست</span>')+'</div>'+
        '<div class="seg"><button data-cur="usd" class="'+(cur==='usd'?'on':'')+'">دلار (تتر)</button><button data-cur="irt" class="'+(cur==='irt'?'on':'')+'">تومان</button></div></div>';
     if(!a){ $('view').innerHTML = h+'<div class="sub">نمودار '+unit(cur)+' در دسترس نیست</div></div>'; return; }
@@ -458,7 +487,9 @@ canvas{display:block;width:100%;height:180px}
       cell('نمایی ۲۰۰', a.ema200==null?na:money(a.ema200,cur), a.ema200!=null?(a.price>a.ema200?'قیمت بالای آن':'قیمت زیر آن'):'')+
       cell('تعداد کندل', '<span class="num">'+C.toFa(a.n)+'</span>', 'منبع: نوبیتکس'+(cur==='usd'?' (BTCUSDT)':' (BTCIRT)'), true)+
       '</div>';
+    h+=((tf==='1h'||tf==='4h')?sigDetails(cur,tf):'')+alignRow(cur);
     $('view').innerHTML=h;
+    var dd=$('sdet'); if(dd) dd.addEventListener('toggle',function(){ S.sigOpen=dd.open; });
     drawChart($('cv'), c, a, cur);
   }
 
@@ -593,6 +624,7 @@ canvas{display:block;width:100%;height:180px}
     var a=e.target.closest('a[data-ext]');
     if(a){ if(tg && tg.openLink){ e.preventDefault(); try{ tg.openLink(a.href); }catch(x){ window.open(a.href,'_blank'); } } return; }
     if(e.target.closest('#clrHist')){ LS.set('btc_alert_hist','[]'); render(); return; }
+    var sg=e.target.closest('[data-sig]'); if(sg){ var t=sg.dataset.sig; if(S.tab===t){ var d=$('sdet'); if(d){ d.open=true; S.sigOpen=true; d.scrollIntoView({behavior:'smooth',block:'start'}); } } else { S.tab=t; S.sigOpen=true; render(); var d2=$('sdet'); if(d2) d2.scrollIntoView({block:'start'}); else window.scrollTo(0,0); } return; }
     var g=e.target.closest('[data-go]'); if(g){ S.tab=g.dataset.go; render(); window.scrollTo(0,0); return; }
     var b=e.target.closest('[data-cur]'); if(!b) return; S.cur=b.dataset.cur; LS.set('btc_cur',S.cur); render(); });
   $('toast').addEventListener('click', function(){ $('toast').classList.remove('show'); S.tab='alerts'; loadFiles(false); render(); });
