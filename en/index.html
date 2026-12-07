@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <title>Bitcoin Monitor</title>
-<!-- Runtime hosts: data-api.binance.vision (fallback api.exchange.coinbase.com), s3.tradingview.com (chart widget), this github.io site. -->
+<!-- Runtime hosts: data-api.binance.vision, then btc-miniapp-bot.samehrmj.workers.dev/api (server-side proxy, for Iran), api.exchange.coinbase.com, api/apiv2.nobitex.ir (BTC/USDT, last resort); s3.tradingview.com (chart widget); this github.io site. -->
 <style>:root{
   --bg:#0f1419; --card:#1a2129; --text:#e8edf2; --hint:#8a96a3; --accent:#3d9bff; --accent-text:#ffffff;
   --line:rgba(255,255,255,.08); --up:#22b07d; --down:#ef5350; --warn:#f0a020;
@@ -160,7 +161,7 @@ canvas{display:block;width:100%;height:180px}
   <button class="auto" id="autoBtn" aria-label="Auto refresh"><span class="sw" id="sw"></span>Auto</button>
 </div>
 
-<div class="banner" id="banner">Could not load a fresh price</div>
+<div class="banner" id="banner"><span id="bannerMsg">Could not load a fresh price</span> <button class="btn" id="retryBtn" style="margin-left:6px;padding:4px 10px;font-size:12px">Retry</button></div>
 
 <div class="card sum">
   <div><div class="lbl">Bitcoin · USD (USDT)</div><div class="val" id="sUsd">—</div><div class="chg" id="sUsdChg"></div></div>
@@ -194,7 +195,7 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="disc">Algorithmic and educational, not financial advice.</div>
 
-<script src="../core.js?v=4"></script>
+<script src="../core.js?v=5"></script>
 <script>
 (function(){
   var C = window.CORE, $ = function(id){return document.getElementById(id);};
@@ -248,28 +249,49 @@ canvas{display:block;width:100%;height:180px}
             set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}},
             json:function(k,d){ try{ var v=localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }};
   var S = { tab:LS.get('btc_en_tab','4h'), auto:LS.get('btc_en_auto','1')==='1', candles:{}, tick:null, src:null,
-    lastOk:null, busy:false, priceFail:false, files:{}, filesAt:0, unread:+LS.get('btc_en_alert_unread','0')||0, sigOpen:false };
+    lastOk:null, busy:false, priceFail:false, failAll:false, files:{}, filesAt:0, unread:+LS.get('btc_en_alert_unread','0')||0, sigOpen:false };
   if(['1h','4h','1d','3d','mkt','news','alerts'].indexOf(S.tab)<0) S.tab='4h';
 
-  // ---------- fetching: Binance public market data, Coinbase fallback ----------
+  // ---------- fetching: direct Binance -> our Worker proxy -> Coinbase -> Nobitex (BTC/USDT) ----------
+  // Binance and Coinbase are unreachable from Iran; the Worker fetches them server-side; Nobitex answers Iranian IPs.
+  // Each source gets a short timeout; the last source that worked is tried first next time.
   var FETCH_MS = 8000;
-  function getJSON(url, ms){
+  function getJSON(url, ms, onResp){
     var ctl = window.AbortController ? new AbortController() : null, timer;
     var tout = new Promise(function(_,rej){ timer = setTimeout(function(){ if(ctl) ctl.abort(); rej(new Error('timeout '+url)); }, ms||FETCH_MS); });
     var req = fetch(url, {signal: ctl?ctl.signal:undefined, cache:'no-store'}).then(function(r){
-      if(!r.ok) throw new Error('HTTP '+r.status+' '+url); return r.json(); });
+      if(!r.ok) throw new Error('HTTP '+r.status+' '+url); if(onResp) onResp(r); return r.json(); });
     return Promise.race([req, tout]).then(function(j){ clearTimeout(timer); return j; }, function(e){ clearTimeout(timer); throw e; });
   }
-  var BN = 'https://data-api.binance.vision/api/v3', CB = 'https://api.exchange.coinbase.com/products/BTC-USD';
-  function bnKlines(iv, limit){
-    return getJSON(BN+'/klines?symbol=BTCUSDT&interval='+iv+'&limit='+limit).then(function(a){
-      if(!a || !a.length) throw new Error('binance empty '+iv);
-      return a.map(function(k){ return {t:Math.floor(k[0]/1000), o:+k[1], h:+k[2], l:+k[3], c:+k[4]}; });
+  function firstOk(fns){
+    var i=0; return new Promise(function(res,rej){
+      (function next(err){ if(i>=fns.length) return rej(err||new Error('all failed'));
+        var f=fns[i++]; var p; try{ p=f(); }catch(e){ return next(e); } p.then(res, next); })();
     });
   }
+  var BN = 'https://data-api.binance.vision/api/v3', PX = 'https://btc-miniapp-bot.samehrmj.workers.dev/api',
+      CB = 'https://api.exchange.coinbase.com/products/BTC-USD', NBX = ['https://api.nobitex.ir','https://apiv2.nobitex.ir'];
+  var T_DIRECT = 4000, T_PROXY = 6000, T_NBX = 5000;
+  function parseKlines(a, what){
+    if(!a || !a.length || !Array.isArray(a[0])) throw new Error('empty '+what);
+    return a.map(function(k){ return {t:Math.floor(k[0]/1000), o:+k[1], h:+k[2], l:+k[3], c:+k[4]}; });
+  }
+  function bnTicker(j){ if(!j || !(+j.lastPrice>0)) throw new Error('bad ticker'); return {price:+j.lastPrice, change:+j.priceChangePercent, high:+j.highPrice, low:+j.lowPrice}; }
+  // Binance-format source (direct Binance or the Worker proxy, which returns the same arrays)
+  function binanceLike(base, ms, name){
+    var up = null, PXN = {binance:'Binance', coinbase:'Coinbase', okx:'OKX', bitstamp:'Bitstamp'};
+    var kl = function(iv, limit){ return getJSON(base+'/klines?symbol=BTCUSDT&interval='+iv+'&limit='+limit, ms,
+      iv==='1h' ? function(r){ var x=r.headers.get('X-Source'); if(x) up=PXN[x]||x; } : null).then(function(a){ return parseKlines(a, name+' '+iv); }); };
+    var p = {'15m':kl('15m',500), '1h':kl('1h',1000), '4h':kl('4h',1000), '1d':kl('1d',1000), '3d':kl('3d',500)};
+    var tk = getJSON(base+(name==='Binance'?'/ticker/24hr':'/ticker24h')+'?symbol=BTCUSDT', ms).then(bnTicker);
+    for(var k in p) p[k].catch(noop); tk.catch(noop); // a failed source must not raise unhandled rejections
+    return Promise.all([p['1h'],p['4h'],p['1d']]).then(function(){ return {p:p, tk:tk, src: name==='proxy' ? (up||'exchange')+' via proxy' : name}; });
+  }
+  function loadBinance(){ return binanceLike(BN, T_DIRECT, 'Binance'); }
+  function loadProxy(){ return binanceLike(PX, T_PROXY, 'proxy'); }
   function cbPage(gran, end){ // Coinbase: max 300 candles per call, newest first: [time, low, high, open, close, volume]
     var start = end - gran*300;
-    return getJSON(CB+'/candles?granularity='+gran+'&start='+new Date(start*1000).toISOString()+'&end='+new Date(end*1000).toISOString())
+    return getJSON(CB+'/candles?granularity='+gran+'&start='+new Date(start*1000).toISOString()+'&end='+new Date(end*1000).toISOString(), T_DIRECT)
       .then(function(a){ return a.map(function(k){ return {t:k[0], o:+k[3], h:+k[2], l:+k[1], c:+k[4]}; }); });
   }
   function cbCandles(gran, pages){
@@ -281,18 +303,45 @@ canvas{display:block;width:100%;height:180px}
       if(!out.length) throw new Error('coinbase empty'); return out;
     });
   }
-  function loadBinance(){
-    var p = {'15m':bnKlines('15m',500), '1h':bnKlines('1h',1000), '4h':bnKlines('4h',1000), '1d':bnKlines('1d',1000), '3d':bnKlines('3d',500)};
-    var tk = getJSON(BN+'/ticker/24hr?symbol=BTCUSDT').then(function(j){ return {price:+j.lastPrice, change:+j.priceChangePercent, high:+j.highPrice, low:+j.lowPrice}; });
-    return Promise.all([p['1h'],p['4h'],p['1d']]).then(function(){ return {p:p, tk:tk, src:'Binance'}; });
-  }
   function loadCoinbase(){
     var h1 = cbCandles(3600, 4), d1 = cbCandles(86400, 3);
     var p = {'15m':cbCandles(900, 2), '1h':h1, '4h':h1.then(function(c){ return C.aggregate(c,14400,0,true); }), '1d':d1,
       '3d':d1.then(function(c){ return C.aggregate(c,259200,0,true); })};
-    var tk = getJSON(CB+'/stats').then(function(j){ return {price:+j.last, change:(+j.last/+j.open-1)*100, high:+j.high, low:+j.low}; });
+    var tk = getJSON(CB+'/stats', T_DIRECT).then(function(j){ return {price:+j.last, change:(+j.last/+j.open-1)*100, high:+j.high, low:+j.low}; });
+    for(var k in p) p[k].catch(noop); tk.catch(noop); // a failed source must not raise unhandled rejections
     return Promise.all([p['1h'],p['1d']]).then(function(){ return {p:p, tk:tk, src:'Coinbase'}; });
   }
+  // Nobitex public BTC/USDT market (same endpoints as the Persian app). api.* answers Iranian IPs, apiv2.* is the fallback.
+  var nbxPref = +LS.get('btc_nbx','0') || 0;
+  function nbxGet(path){
+    var order = nbxPref ? [1,0] : [0,1];
+    return firstOk(order.map(function(i){ return function(){
+      return getJSON(NBX[i]+path, T_NBX).then(function(j){ if(nbxPref!==i){ nbxPref=i; LS.set('btc_nbx',String(i)); } return j; });
+    };}));
+  }
+  var NBX_TZ = 12600; // Nobitex daily/4h candles start at Tehran midnight (UTC+3:30)
+  function udf(res, sec, from, to){
+    to = to || Math.floor(Date.now()/1000); from = from || to - sec*500;
+    return nbxGet('/market/udf/history?symbol=BTCUSDT&resolution='+res+'&from='+from+'&to='+to).then(C.parseUDF)
+      .then(function(c){ if(!c.length) throw new Error('udf empty '+res); return c; });
+  }
+  function loadNobitex(){
+    var p1h = udf('60',3600);
+    var p4h = udf('240',14400).catch(function(){ return p1h.then(function(c){ return C.aggregate(c,14400,NBX_TZ,true); }); });
+    var pD = udf('D',86400).then(function(c){ // API caps at 500 candles: one older page so 3D has enough data
+      var t2=c[0].t-1; return udf('D',86400,t2-86400*500,t2).then(function(o){ return o.concat(c); }, function(){ return c; }); });
+    var p = {'15m':udf('15',900), '1h':p1h, '4h':p4h, '1d':pD, '3d':pD.then(function(c){ return C.aggregate(c,259200,NBX_TZ,true); })};
+    var tk = nbxGet('/market/stats?srcCurrency=btc&dstCurrency=usdt').then(C.parseNobitexStats).then(function(n){
+      if(!n.btcUsdt) throw new Error('nobitex stats empty'); return n.btcUsdt; });
+    for(var k in p) p[k].catch(noop); tk.catch(noop); // a failed source must not raise unhandled rejections
+    return Promise.all([p['1h'],p['4h'],p['1d']]).then(function(){ return {p:p, tk:tk, src:'Nobitex'}; });
+  }
+  function noop(){}
+  var SOURCES = [['b',loadBinance],['p',loadProxy],['c',loadCoinbase],['n',loadNobitex]];
+  function pairOf(src){ return /^(Coinbase|Bitstamp)/.test(src) ? 'BTC/USD' : 'BTC/USDT'; }
+  function srcLbl(){ return S.src ? S.src+' '+pairOf(S.src) : '—'; }
+  var FAIL_MSG='Could not reach any price source (Binance, proxy, Coinbase, Nobitex). Check your connection or VPN.';
+  function failCard(){ return '<div class="card"><div class="empty">'+FAIL_MSG+'<div style="margin-top:8px"><button class="btn" data-retry="1">Retry</button></div></div></div>'; }
 
   // data files published to this site by GitHub Actions / Hark
   var FILES = {market:'../data/market.json', news:'../data/news-en.json', fund:'../data/fundamental.json', alerts:'../data/alert-state.json'};
@@ -305,18 +354,22 @@ canvas{display:block;width:100%;height:180px}
     })).then(function(){ filesBusy=false; S.filesAt=Date.now(); render(); });
   }
 
+  var retryTimer=null;
   function refresh(){
-    if(S.busy) return; S.busy=true; $('refresh').disabled=true; $('refresh').textContent='…';
+    if(S.busy) return; S.busy=true; S.failAll=false; clearTimeout(retryTimer); $('refresh').disabled=true; $('refresh').textContent='…'; render();
     function done(ok){
       S.busy=false; $('refresh').disabled=false; $('refresh').textContent='Refresh';
       S.priceFail=!ok; if(ok) S.lastOk=Date.now();
+      S.failAll = !ok && !S.candles['1h'];
+      if(!ok) retryTimer=setTimeout(function(){ if(!document.hidden) refresh(); }, 30000); // quiet auto-retry
       if(ok) checkAlerts();
       render(); tick(); loadFiles(false);
     }
-    var order = LS.get('btc_en_src','b')==='c' ? [loadCoinbase, loadBinance] : [loadBinance, loadCoinbase];
-    order[0]().catch(function(e){ if(window.console) console.warn('primary source failed:', e && e.message); return order[1](); })
+    var pref=LS.get('btc_en_src2','b'), order=SOURCES.filter(function(s){ return s[0]===pref; }).concat(SOURCES.filter(function(s){ return s[0]!==pref; }));
+    firstOk(order.map(function(s){ return function(){ return s[1]().then(function(r){ r.key=s[0]; return r; }, function(e){
+        if(window.console) console.warn('source failed ['+s[0]+']:', e && e.message); throw e; }); }; }))
       .then(function(r){
-        S.src=r.src; LS.set('btc_en_src', r.src==='Coinbase'?'c':'b');
+        S.src=r.src; LS.set('btc_en_src2', r.key);
         var tfs=['15m','1h','4h','1d','3d'], jobs=tfs.map(function(tf){ return r.p[tf].then(function(c){ S.candles[tf]=c; }, function(){}); });
         jobs.push(r.tk.then(function(t){ S.tick=t; }, function(){ S.tick=null; }));
         return Promise.all(jobs).then(function(){ done(true); });
@@ -386,7 +439,8 @@ canvas{display:block;width:100%;height:180px}
     $('sUsd').innerHTML = pu==null ? '<span class="na">n/a</span>' : '<span class="num">'+C.moneyEn(pu)+'</span>';
     $('sUsdChg').innerHTML = pctSpan(chg24())+' <span class="muted">24h</span>';
     $('sRange').innerHTML = S.tick ? '<span class="num">'+C.moneyEn(S.tick.low)+' – '+C.moneyEn(S.tick.high)+'</span>' : '<span class="na">—</span>';
-    $('sSrc').textContent = S.src ? 'Data: '+S.src : '';
+    $('sSrc').textContent = S.src ? 'Data: '+srcLbl() : (S.busy ? 'Connecting…' : '');
+    $('bannerMsg').textContent = S.failAll ? FAIL_MSG : 'Could not load a fresh price'+(S.lastOk?' (showing data from '+C.ageTextEn(Math.floor((Date.now()-S.lastOk)/1000))+')':'');
     $('banner').classList.toggle('show', S.priceFail);
     $('sw').classList.toggle('on', S.auto);
     Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(b){ b.classList.toggle('on', b.dataset.tab===S.tab); });
@@ -417,7 +471,7 @@ canvas{display:block;width:100%;height:180px}
   }
   function sigBox(tf){
     var s=sigCalc(tf), TN=SIG_TFN[tf];
-    if(!s) return '<div class="card sig"><div class="empty">'+(S.candles[tf]?'Not enough data for a signal':'Loading…')+'</div></div>';
+    if(!s) return '<div class="card sig"><div class="empty">'+(S.candles[tf]?'Not enough data for a signal':S.failAll?'Unavailable: no price source reachable':'Loading…')+'</div></div>';
     var a=s.action, p=s.plan, M=money;
     var h='<div class="card sig '+a+'"><div class="sig-tf"><span class="tfx">'+(tf==='1h'?'Trade timeframe · trend filter: 4H':'Trend filter: daily')+'</span></div>'+
       '<div class="conf"><span>Confidence</span><div class="bar"><i class="'+a+'" style="width:'+s.confidence+'%"></i></div><span class="num">'+s.confidence+'%</span></div>'+
@@ -443,7 +497,7 @@ canvas{display:block;width:100%;height:180px}
     s.reasons.forEach(function(r){ h+='<li><b class="'+(r.w>0?'p':r.w<0?'n':'')+'">'+(r.w>0?'+':r.w<0?'−':'')+Math.abs(r.w)+'</b><span>'+esc(r.text)+'</span></li>'; });
     h+='</ul><div class="sub2">Pre-trade checklist</div><ul class="ck">';
     s.gates.forEach(function(g){ h+='<li><span class="'+(g.ok===true?'up':g.ok===false?'down':'muted')+'">'+(g.ok===true?'✓':g.ok===false?'✗':'–')+'</span><span>'+esc(g.label)+'</span></li>'; });
-    h+='</ul></details><div class="meta" style="margin-top:8px"><span>Based on the closed '+TN+' candle: '+utcTime(s.closeAt*1000)+'</span><span>Source: '+(S.src||'—')+' BTC/USD</span></div>'+
+    h+='</ul></details><div class="meta" style="margin-top:8px"><span>Based on the closed '+TN+' candle: '+utcTime(s.closeAt*1000)+'</span><span>Source: '+srcLbl()+'</span></div>'+
       '<div class="dsc">'+SIG_DISC+'</div></div>';
     return h;
   }
@@ -452,7 +506,7 @@ canvas{display:block;width:100%;height:180px}
     ['1h','4h'].forEach(function(t){
       var s=sigCalc(t), a=s?s.action:'';
       h+='<div class="st'+(t===tf?' on':'')+'" data-sig="'+t+'"><div class="r1"><span>'+SIG_IC[t]+' '+SIG_TFN[t]+' signal</span>'+
-        (s?'<span class="sig-b '+a+'">'+(a==='sell'?'Exit':SIG_SHORT[a])+'</span>':'<span class="muted">…</span>')+'</div>'+
+        (s?'<span class="sig-b '+a+'">'+(a==='sell'?'Exit':SIG_SHORT[a])+'</span>':'<span class="muted">'+(S.failAll?'Unavailable':S.candles[t]?'n/a':'…')+'</span>')+'</div>'+
         (s?'<div class="conf"><div class="bar"><i class="'+a+'" style="width:'+s.confidence+'%"></i></div><span class="num">'+s.confidence+'%</span></div>':'')+'</div>';
     });
     return h+'</div>';
@@ -502,11 +556,11 @@ canvas{display:block;width:100%;height:180px}
     var c=S.candles[tf], a=an(tf);
     $('strip').innerHTML=sigStrip(tf);
     mountTv(tf);
-    $('pPrice').innerHTML = a ? '<span class="num">'+C.moneyEn(a.price)+'</span><small>USD</small>' : '<span class="na">'+(S.busy||!S.lastOk?'Loading…':'n/a')+'</span>';
+    $('pPrice').innerHTML = a ? '<span class="num">'+C.moneyEn(a.price)+'</span><small>USD</small>' : '<span class="na">'+(S.failAll?'n/a':S.busy||!S.lastOk?'Loading…':'n/a')+'</span>';
     $('pCandle').innerHTML = a ? 'Current '+TF_LBL[tf]+' candle: '+pctSpan(a.candleChg) : '';
     renderCredit();
     var fb=$('fbWrap'); fb.style.display = tvState.failed ? '' : 'none';
-    if(!a){ $('pSum').innerHTML=''; $('tfRest').innerHTML=''; return; }
+    if(!a){ $('pSum').innerHTML=''; $('tfRest').innerHTML = S.failAll ? failCard() : (S.busy||!S.lastOk ? '<div class="card"><div class="empty">Loading indicators…</div></div>' : ''); return; }
     var ppd = tf==='3d' ? C.pctPerDay(S.candles['1d'], 30) : null, text;
     if(tf==='3d') text=C.summary3dEn(a, ppd);
     else { var o=CMP[tf], oa=o?an(o):null; text=C.summaryEn(a, tf, oa?{tf:o, trend:oa.trend}:null); }
@@ -527,7 +581,7 @@ canvas{display:block;width:100%;height:180px}
       cell('Signal line', mc?money(mc.signal):na)+
       cell('Histogram', mc?'<span class="num '+(mc.hist>=0?'up':'down')+'">'+C.moneyEn(mc.hist)+'</span>':na, mc&&mc.rising!=null?(mc.rising?'Rising ↑':'Falling ↓'):'')+
       cell('EMA 200', a.ema200==null?na:money(a.ema200), a.ema200!=null?(a.price>a.ema200?'Price above':'Price below'):'')+
-      cell('Candles', '<span class="num">'+a.n+'</span>', 'Source: '+(S.src||'—')+' BTC/USD', true)+'</div>';
+      cell('Candles', '<span class="num">'+a.n+'</span>', 'Source: '+srcLbl(), true)+'</div>';
     h+=((tf==='1h'||tf==='4h')?sigDetails(tf):'')+alignRow();
     $('tfRest').innerHTML=h;
     var dd=$('sdet'); if(dd) dd.addEventListener('toggle',function(){ S.sigOpen=dd.open; });
@@ -547,8 +601,8 @@ canvas{display:block;width:100%;height:180px}
     h+='</div>';
     var t=S.tick, pu=livePrice(), a1=an('1d');
     h+='<div class="card grid">'+
-      cell('BTC price', money(pu), 'USD ('+(S.src||'—')+')')+
-      cell('24h change', pctSpan(chg24()), 'BTC/USD')+
+      cell('BTC price', money(pu), 'USD ('+srcLbl()+')')+
+      cell('24h change', pctSpan(chg24()), S.src?pairOf(S.src):'BTC/USD')+
       cell('24h high', t?money(t.high):'<span class="na">—</span>')+
       cell('24h low', t?money(t.low):'<span class="na">—</span>')+
       cell('Daily RSI 14', a1&&a1.rsi!=null?'<span class="num">'+C.fmtEn(a1.rsi,1)+'</span>':'<span class="na">—</span>', a1&&a1.rsiState?RSI_EN[a1.rsiState]:'')+
@@ -663,7 +717,7 @@ canvas{display:block;width:100%;height:180px}
   function tick(){
     Array.prototype.forEach.call(document.querySelectorAll('.cd[data-at]'), function(el){
       el.textContent=C.countdownEn(Math.floor((+el.dataset.at-Date.now())/1000)); });
-    if(!S.lastOk){ $('stamp').textContent='Updated: —'; return; }
+    if(!S.lastOk){ $('stamp').textContent='Updated: —'; $('age').textContent = S.failAll ? 'No data' : 'Loading…'; return; }
     $('stamp').textContent='Updated: '+tf24.format(new Date(S.lastOk))+' UTC';
     $('age').textContent=C.ageTextEn(Math.floor((Date.now()-S.lastOk)/1000));
   }
@@ -674,6 +728,7 @@ canvas{display:block;width:100%;height:180px}
   function onClick(e){
     var a=e.target.closest('a[data-ext]');
     if(a){ if(tg && tg.openLink){ e.preventDefault(); try{ tg.openLink(a.href); }catch(x){ window.open(a.href,'_blank'); } } return; }
+    if(e.target.closest('[data-retry]')){ haptic('light'); loadFiles(true); refresh(); return; }
     if(e.target.closest('#clrHist')){ LS.set('btc_en_alert_hist','[]'); render(); return; }
     var sg=e.target.closest('[data-sig]'); if(sg){ var t=sg.dataset.sig;
       if(S.tab!==t){ S.tab=t; LS.set('btc_en_tab',t); }
@@ -682,6 +737,7 @@ canvas{display:block;width:100%;height:180px}
   $('view').addEventListener('click', onClick); $('tfView').addEventListener('click', onClick);
   $('toast').addEventListener('click', function(){ $('toast').classList.remove('show'); S.tab='alerts'; loadFiles(false); render(); });
   $('refresh').addEventListener('click', function(){ haptic('light'); loadFiles(true); refresh(); });
+  $('retryBtn').addEventListener('click', function(){ haptic('light'); loadFiles(true); refresh(); });
   $('autoBtn').addEventListener('click', function(){ S.auto=!S.auto; LS.set('btc_en_auto',S.auto?'1':'0'); render(); });
   var lastW=window.innerWidth; window.addEventListener('resize', function(){ if(window.innerWidth!==lastW){ lastW=window.innerWidth; render(); } });
   setInterval(function(){ if(S.auto && !document.hidden) refresh(); }, 60000);
