@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>پایش بیت‌کوین</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1419; --card:#1a2129; --text:#e8edf2; --hint:#8a96a3; --accent:#3d9bff; --accent-text:#ffffff;
+  --line:rgba(255,255,255,.08); --up:#22b07d; --down:#ef5350; --warn:#f0a020;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--text)}
+body{font-family:Vazirmatn,Tahoma,"Segoe UI",sans-serif;font-size:14px;line-height:1.55;
+  padding:10px 12px calc(16px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;-webkit-tap-highlight-color:transparent}
+button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}
+.muted{color:var(--hint)}
+.up{color:var(--up)} .down{color:var(--down)}
+.card{background:var(--card);border-radius:14px;padding:12px;margin-bottom:10px}
+
+/* top bar */
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.stamp{flex:1 1 auto;min-width:0;font-size:13px}
+.stamp b{font-weight:600}
+.stamp .age{display:block;font-size:12px;color:var(--hint)}
+.btn{background:var(--accent);color:var(--accent-text);border-radius:10px;padding:7px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+.btn:disabled{opacity:.6}
+.auto{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--hint);white-space:nowrap}
+.sw{width:36px;height:20px;border-radius:20px;background:var(--line);position:relative;transition:.2s;flex:none}
+.sw::after{content:"";position:absolute;top:2px;right:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.sw.on{background:var(--up)}
+.sw.on::after{right:18px}
+
+.banner{display:none;background:rgba(239,83,80,.15);color:var(--down);border-radius:10px;padding:7px 10px;font-size:13px;margin-bottom:10px}
+.banner.show{display:block}
+
+/* summary */
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sum .lbl{font-size:12px;color:var(--hint)}
+.sum .val{font-size:18px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sum .chg{font-size:12px}
+
+/* tabs */
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--card);border-radius:12px;padding:4px;margin-bottom:10px}
+.tab{padding:7px 2px;border-radius:9px;font-size:13px;color:var(--hint);white-space:nowrap}
+.tab.on{background:var(--accent);color:var(--accent-text);font-weight:600}
+.seg{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--line);border-radius:9px;padding:3px;gap:3px}
+.seg button{padding:4px 14px;border-radius:7px;font-size:12px;color:var(--hint)}
+.seg button.on{background:var(--card);color:var(--text);font-weight:600}
+
+.head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.price{font-size:24px;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.price small{font-size:13px;font-weight:400;color:var(--hint);margin-inline-start:4px}
+.sub{font-size:12px;color:var(--hint)}
+
+.align{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px}
+.chip{font-size:12px;padding:2px 8px;border-radius:20px;background:var(--line);white-space:nowrap}
+.chip.up{background:rgba(34,176,125,.16)} .chip.down{background:rgba(239,83,80,.16)}
+
+canvas{display:block;width:100%;height:180px}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--hint);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:3px;border-radius:2px;vertical-align:middle;margin-inline-end:4px}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cell{background:var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+.cell .lbl{font-size:12px;color:var(--hint);white-space:nowrap}
+.cell .val{font-size:15px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cell .note{font-size:11px;color:var(--hint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.na{color:var(--hint);font-size:13px;font-weight:400}
+
+.fng-bar{height:8px;border-radius:8px;margin:8px 0 4px;position:relative;
+  background:linear-gradient(to left,#ef5350,#f0a020 35%,#c9c94a 50%,#7cc15a 65%,#22b07d)}
+.fng-dot{position:absolute;top:-4px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--card);transform:translateX(50%)}
+.src{font-size:11px;color:var(--hint);margin-top:8px}
+.disc{font-size:11px;color:var(--hint);text-align:center;margin-top:12px}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="stamp"><b id="stamp">به‌روز: —</b><span class="age" id="age">در حال دریافت…</span></div>
+  <button class="btn" id="refresh">به‌روزرسانی</button>
+  <button class="auto" id="autoBtn" aria-label="به‌روزرسانی خودکار"><span class="sw" id="sw"></span>خودکار</button>
+</div>
+
+<div class="banner" id="banner">قیمت تازه خوانده نشد</div>
+
+<div class="card sum">
+  <div><div class="lbl">بیت‌کوین (دلار)</div><div class="val" id="sUsd">—</div><div class="chg" id="sUsdChg"></div></div>
+  <div><div class="lbl">بیت‌کوین (تومان)</div><div class="val" id="sIrt">—</div><div class="chg" id="sIrtChg"></div></div>
+</div>
+
+<div class="tabs" id="tabs">
+  <button class="tab" data-tab="1h">۱ ساعته</button>
+  <button class="tab" data-tab="4h">۴ ساعته</button>
+  <button class="tab" data-tab="1d">روزانه</button>
+  <button class="tab" data-tab="3d">۳ روزه</button>
+  <button class="tab" data-tab="mkt">بازار</button>
+</div>
+
+<div id="view"></div>
+
+<div class="disc">صرفاً آموزشی؛ پیشنهاد خرید/فروش نیست</div>
+
+<script>
+// ===================== CORE-START (pure logic, tested in node) =====================
+var CORE = (function(){
+  var TF_SEC = {'1h':3600,'4h':14400,'1d':86400,'3d':259200};
+
+  function toFa(s){ return String(s).replace(/[0-9]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d];}); }
+  function fmt(n, dec){
+    if(n==null || !isFinite(n)) return '—';
+    dec = dec==null ? 0 : dec;
+    var s = Number(n).toFixed(dec);
+    var parts = s.split('.'); var neg = parts[0][0]==='-'; var ip = neg?parts[0].slice(1):parts[0];
+    ip = ip.replace(/\B(?=(\d{3})+(?!\d))/g, '٬');
+    return toFa((neg?'-':'') + ip + (parts[1] ? '٫'+parts[1] : ''));
+  }
+  // price formatting: USD integer for >=1000, toman always integer
+  function fmtPrice(n, cur){ return fmt(n, cur==='usd' && n<1000 ? 2 : 0); }
+  function fmtPct(p){
+    if(p==null || !isFinite(p)) return '—';
+    return (p>0?'▲ ':p<0?'▼ ':'') + fmt(Math.abs(p),2) + '٪';
+  }
+
+  // ---- parsers: all return [{t,o,h,l,c}] ascending, t = unix seconds ----
+  function parseKrakenOHLC(j){
+    if(!j || (j.error && j.error.length)) throw new Error('kraken: '+(j&&j.error));
+    var k = Object.keys(j.result).filter(function(x){return x!=='last';})[0];
+    return j.result[k].map(function(r){return {t:+r[0],o:+r[1],h:+r[2],l:+r[3],c:+r[4]};});
+  }
+  function parseKrakenTicker(j){
+    if(!j || (j.error && j.error.length)) throw new Error('kraken: '+(j&&j.error));
+    var k = Object.keys(j.result)[0]; var r = j.result[k];
+    return {price:+r.c[0], open:+r.o, high:+r.h[1], low:+r.l[1]};
+  }
+  function parseCoinbase(j){ // [time, low, high, open, close, volume] newest first
+    if(!Array.isArray(j)) throw new Error('coinbase: bad shape');
+    return j.map(function(r){return {t:+r[0],l:+r[1],h:+r[2],o:+r[3],c:+r[4]};}).sort(function(a,b){return a.t-b.t;});
+  }
+  function parseBinance(j){ // [openTime(ms), o,h,l,c,...]
+    if(!Array.isArray(j)) throw new Error('binance: bad shape');
+    return j.map(function(r){return {t:Math.floor(r[0]/1000),o:+r[1],h:+r[2],l:+r[3],c:+r[4]};});
+  }
+  function parseUDF(j){ // Nobitex UDF: {s:'ok',t:[],o:[],h:[],l:[],c:[]} — prices already in TOMAN (IRT)
+    if(!j || j.s!=='ok' || !j.t) throw new Error('udf: '+(j&&j.s));
+    return j.t.map(function(t,i){return {t:+t,o:+j.o[i],h:+j.h[i],l:+j.l[i],c:+j.c[i]};});
+  }
+  function parseNobitexStats(j){ // rial -> toman (/10)
+    if(!j || j.status!=='ok' || !j.stats) throw new Error('nobitex stats');
+    function g(key){ var s=j.stats[key]; if(!s || s.isClosed) return null;
+      return {price:+s.latest/10, change:+s.dayChange, high:+s.dayHigh/10, low:+s.dayLow/10}; }
+    return {btc:g('btc-rls'), usdt:g('usdt-rls')};
+  }
+  function parseFng(j){
+    var d = j && j.data && j.data[0]; if(!d) throw new Error('fng');
+    return {value:+d.value, cls:d.value_classification, t:+d.timestamp};
+  }
+
+  // aggregate candles into bigger buckets. offset shifts bucket boundaries (seconds).
+  function aggregate(c, period, offset, dropFirstPartial){
+    offset = offset||0; var out=[], cur=null, step = c.length>1 ? c[1].t-c[0].t : period;
+    c.forEach(function(x){
+      var b = Math.floor((x.t+offset)/period)*period - offset;
+      if(!cur || cur.t!==b){ cur={t:b,o:x.o,h:x.h,l:x.l,c:x.c,n:1}; out.push(cur); }
+      else { cur.h=Math.max(cur.h,x.h); cur.l=Math.min(cur.l,x.l); cur.c=x.c; cur.n++; }
+    });
+    if(dropFirstPartial && out.length && out[0].n < Math.round(period/step)) out.shift();
+    return out.map(function(x){return {t:x.t,o:x.o,h:x.h,l:x.l,c:x.c};});
+  }
+
+  // ---- indicators ----
+  function sma(v,n){ var out=new Array(v.length).fill(null), s=0;
+    for(var i=0;i<v.length;i++){ s+=v[i]; if(i>=n) s-=v[i-n]; if(i>=n-1) out[i]=s/n; } return out; }
+  function ema(v,n){ var out=new Array(v.length).fill(null); if(v.length<n) return out;
+    var k=2/(n+1), s=0; for(var i=0;i<n;i++) s+=v[i]; var e=s/n; out[n-1]=e;
+    for(i=n;i<v.length;i++){ e=v[i]*k+e*(1-k); out[i]=e; } return out; }
+  function rsi(v,n){ n=n||14; var out=new Array(v.length).fill(null); if(v.length<=n) return out;
+    var g=0,l=0; for(var i=1;i<=n;i++){ var d=v[i]-v[i-1]; if(d>0) g+=d; else l-=d; }
+    g/=n; l/=n; out[n]= l===0 ? 100 : 100-100/(1+g/l);
+    for(i=n+1;i<v.length;i++){ d=v[i]-v[i-1];
+      g=(g*(n-1)+(d>0?d:0))/n; l=(l*(n-1)+(d<0?-d:0))/n;
+      out[i]= l===0 ? 100 : 100-100/(1+g/l); }
+    return out; }
+  function last(a){ for(var i=a.length-1;i>=0;i--) if(a[i]!=null) return a[i]; return null; }
+
+  function swings(c, k, lookback){
+    k=k||3; lookback=lookback||120; var s=Math.max(0,c.length-lookback), hi=[], lo=[];
+    for(var i=s+k;i<c.length-k;i++){
+      var isH=true,isL=true;
+      for(var j=i-k;j<=i+k;j++){ if(j===i) continue; if(c[j].h>c[i].h) isH=false; if(c[j].l<c[i].l) isL=false; }
+      if(isH) hi.push(c[i].h); if(isL) lo.push(c[i].l);
+    }
+    return {highs:hi, lows:lo};
+  }
+  function levels(c, price){
+    var sw=swings(c,3,120), sup=null, res=null;
+    sw.lows.forEach(function(x){ if(x<price && (sup==null||x>sup)) sup=x; });
+    sw.highs.forEach(function(x){ if(x>price && (res==null||x<res)) res=x; });
+    // fallback when price broke out of all swings: recent extreme (last 120 candles)
+    var rec=c.slice(-120), supRecent=false, resRecent=false;
+    if(sup==null){ var mn=Math.min.apply(null,rec.map(function(x){return x.l;})); if(mn<price){ sup=mn; supRecent=true; } }
+    if(res==null){ var mx=Math.max.apply(null,rec.map(function(x){return x.h;})); if(mx>price){ res=mx; resRecent=true; } }
+    return {support:sup, resistance:res, supRecent:supRecent, resRecent:resRecent};
+  }
+
+  // trend: price vs SMA20/SMA50 + SMA20 slope over 5 candles
+  function trend(closes, price){
+    var s20=sma(closes,20), s50=sma(closes,50), n=closes.length;
+    var a=s20[n-1], b=s50[n-1], prev=s20[n-6];
+    if(a==null || prev==null) return null;
+    var slope=a-prev; price = price==null ? closes[n-1] : price;
+    if(b!=null){
+      if(price>a && a>b && slope>0) return 'up';
+      if(price<a && a<b && slope<0) return 'down';
+      return 'flat';
+    }
+    if(price>a && slope>0) return 'up';
+    if(price<a && slope<0) return 'down';
+    return 'flat';
+  }
+
+  function analyze(c, livePrice){
+    if(!c || c.length<2) return null;
+    var cl=c.map(function(x){return x.c;});
+    var price = livePrice!=null ? livePrice : cl[cl.length-1];
+    var r=rsi(cl,14), s20=sma(cl,20), s50=sma(cl,50), e200=ema(cl,200);
+    var rv=last(r), lv=levels(c,price);
+    return {
+      price:price, n:c.length,
+      candleChg: c.length>1 ? (price/c[c.length-2].c-1)*100 : null,
+      rsi:rv, rsiState: rv==null?null : rv>=70?'ob' : rv<=30?'os' : 'mid',
+      sma20:s20[s20.length-1], sma50:s50[s50.length-1], ema200:e200[e200.length-1],
+      trend:trend(cl,price), support:lv.support, resistance:lv.resistance, supRecent:lv.supRecent, resRecent:lv.resRecent,
+      series:{sma20:s20, sma50:s50, ema200:e200}
+    };
+  }
+  function change24h(c1h, price){ // c1h hourly candles ascending
+    if(!c1h || c1h.length<25) return null;
+    var base=c1h[c1h.length-25].c; price = price==null ? c1h[c1h.length-1].c : price;
+    return (price/base-1)*100;
+  }
+  function ageText(sec){
+    if(sec<60) return 'همین الان';
+    var m=Math.floor(sec/60); if(m<60) return toFa(m)+' دقیقه پیش';
+    var h=Math.floor(m/60); return toFa(h)+' ساعت پیش';
+  }
+  var FNG_FA={'Extreme Fear':'ترس شدید','Fear':'ترس','Neutral':'خنثی','Greed':'طمع','Extreme Greed':'طمع شدید'};
+
+  return {TF_SEC:TF_SEC,toFa:toFa,fmt:fmt,fmtPrice:fmtPrice,fmtPct:fmtPct,parseKrakenOHLC:parseKrakenOHLC,
+    parseKrakenTicker:parseKrakenTicker,parseCoinbase:parseCoinbase,parseBinance:parseBinance,parseUDF:parseUDF,
+    parseNobitexStats:parseNobitexStats,parseFng:parseFng,aggregate:aggregate,sma:sma,ema:ema,rsi:rsi,
+    swings:swings,levels:levels,trend:trend,analyze:analyze,change24h:change24h,ageText:ageText,FNG_FA:FNG_FA};
+})();
+if(typeof module!=='undefined') module.exports=CORE;
+// ===================== CORE-END =====================
+</script>
+
+<script>
+(function(){
+  var C = CORE, $ = function(id){return document.getElementById(id);};
+  var tg = (window.Telegram && window.Telegram.WebApp) ? window.Telegram.WebApp : null;
+
+  // ---------- Telegram + theme ----------
+  function applyTheme(){
+    var p = (tg && tg.themeParams) || {}, r = document.documentElement.style;
+    if(p.bg_color){
+      r.setProperty('--bg', p.bg_color);
+      r.setProperty('--card', p.secondary_bg_color || p.section_bg_color || p.bg_color);
+      if(p.text_color) r.setProperty('--text', p.text_color);
+      if(p.hint_color) r.setProperty('--hint', p.hint_color);
+      if(p.button_color) r.setProperty('--accent', p.button_color);
+      if(p.button_text_color) r.setProperty('--accent-text', p.button_text_color);
+      var light = tg.colorScheme === 'light';
+      r.setProperty('--line', light ? 'rgba(0,0,0,.07)' : 'rgba(255,255,255,.08)');
+    }
+  }
+  if(tg){
+    try{ tg.ready(); tg.expand(); }catch(e){}
+    try{ if(tg.isVersionAtLeast && tg.isVersionAtLeast('7.7')) tg.disableVerticalSwipes(); }catch(e){}
+    applyTheme();
+    try{ tg.onEvent('themeChanged', function(){ applyTheme(); render(); }); }catch(e){}
+  }
+  function cssVar(n){ return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+
+  // ---------- state ----------
+  var LS = {get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:v;}catch(e){return d;}},
+            set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
+  var S = {
+    tab:'1h', cur:LS.get('btc_cur','usd'), auto:LS.get('btc_auto','1')==='1',
+    candles:{usd:{},irt:{}}, src:{usd:{},irt:{}},
+    usdPrice:null, nbx:null, fng:null, lastOk:null, busy:false, priceFail:false
+  };
+
+  // ---------- fetching ----------
+  function getJSON(url, ms){
+    var ctl = window.AbortController ? new AbortController() : null;
+    var to = setTimeout(function(){ if(ctl) ctl.abort(); }, ms||12000);
+    return fetch(url, {signal: ctl?ctl.signal:undefined, cache:'no-store'}).then(function(r){
+      clearTimeout(to); if(!r.ok) throw new Error('HTTP '+r.status); return r.json();
+    }, function(e){ clearTimeout(to); throw e; });
+  }
+  function firstOk(fns){ // try providers in order
+    var i=0; return new Promise(function(res,rej){
+      (function next(err){ if(i>=fns.length) return rej(err||new Error('all failed'));
+        var f=fns[i++]; f().then(res, next); })();
+    });
+  }
+  var KR='https://api.kraken.com/0/public/', CB='https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=',
+      BN='https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=500&interval=';
+  var NBX=['https://api.nobitex.ir','https://apiv2.nobitex.ir']; // api.* blocks non-Iran IPs; apiv2 as fallback
+  var nbxPref = +LS.get('btc_nbx','0') || 0;
+  function nbxGet(path){
+    var order = nbxPref ? [1,0] : [0,1];
+    return firstOk(order.map(function(i){ return function(){
+      return getJSON(NBX[i]+path).then(function(j){ if(nbxPref!==i){ nbxPref=i; LS.set('btc_nbx',String(i)); } return j; });
+    };}));
+  }
+  function tag(src, fn){ return function(){ return fn().then(function(c){ return {c:c, src:src}; }); }; }
+
+  function usdSeries(tf){
+    var k = {'1h':60,'4h':240,'1d':1440,'3d':1440}[tf];
+    var krak = tag('Kraken', function(){ return getJSON(KR+'OHLC?pair=XBTUSD&interval='+k).then(C.parseKrakenOHLC)
+      .then(function(c){ return tf==='3d' ? C.aggregate(c,259200,0,true) : c; }); });
+    var cb = tag('Coinbase', function(){
+      var g = (tf==='1h'||tf==='4h') ? 3600 : 86400;
+      return getJSON(CB+g).then(C.parseCoinbase).then(function(c){
+        if(tf==='4h') return C.aggregate(c,14400,0,true);
+        if(tf==='3d') return C.aggregate(c,259200,0,true);
+        return c; }); });
+    var bn = tag('Binance (USDT)', function(){ return getJSON(BN+tf).then(C.parseBinance); });
+    return firstOk([krak, cb, bn]);
+  }
+  function irtSeries(tf){
+    var res = {'1h':'60','4h':'240','1d':'D','3d':'D'}[tf], sec = {'1h':3600,'4h':14400,'1d':86400,'3d':86400}[tf];
+    var to = Math.floor(Date.now()/1000), from = to - sec*500;
+    function page(f,t){ return nbxGet('/market/udf/history?symbol=BTCIRT&resolution='+res+'&from='+f+'&to='+t).then(C.parseUDF); }
+    var p = page(from,to);
+    if(tf==='3d') p = p.then(function(c){ // API caps at 500 candles: fetch one older page so EMA200 on 3D has data
+      var t2=c[0].t-1; return page(t2-sec*500,t2).then(function(o){ return o.concat(c); }, function(){ return c; }); });
+    return p.then(function(c){ return {c: tf==='3d' ? C.aggregate(c,259200,12600,true) : c, src:'نوبیتکس'}; });
+  }
+  function usdTicker(){
+    return firstOk([
+      function(){ return getJSON(KR+'Ticker?pair=XBTUSD').then(C.parseKrakenTicker).then(function(t){return t.price;}); },
+      function(){ return getJSON('https://api.exchange.coinbase.com/products/BTC-USD/ticker').then(function(j){ var p=+j.price; if(!p) throw 0; return p; }); }
+    ]);
+  }
+
+  function refresh(){
+    if(S.busy) return; S.busy=true; $('refresh').disabled=true; $('refresh').textContent='…';
+    var tfs=['1h','4h','1d','3d'], jobs=[];
+    jobs.push(usdTicker().then(function(p){ S.usdPrice=p; return true; }));
+    jobs.push(nbxGet('/market/stats?srcCurrency=btc,usdt&dstCurrency=rls').then(C.parseNobitexStats).then(function(n){ S.nbx=n; return !!(n.btc); }));
+    jobs.push(getJSON('https://api.alternative.me/fng/').then(C.parseFng).then(function(f){ S.fng=f; }));
+    tfs.forEach(function(tf){
+      jobs.push(usdSeries(tf).then(function(r){ S.candles.usd[tf]=r.c; S.src.usd[tf]=r.src; return true; }));
+      jobs.push(irtSeries(tf).then(function(r){ S.candles.irt[tf]=r.c; S.src.irt[tf]=r.src; return true; }));
+    });
+    Promise.allSettled(jobs).then(function(rs){
+      var okTicker = rs[0].status==='fulfilled', ok1h = rs[3].status==='fulfilled',
+          okNbx = rs[1].status==='fulfilled', okIrt1h = rs[4].status==='fulfilled';
+      // fresh price = at least one USD source and one toman source
+      var fresh = (okTicker||ok1h) && (okNbx||okIrt1h), any = okTicker||ok1h||okNbx||okIrt1h;
+      if(any && fresh) S.lastOk = Date.now();
+      else if(any && !S.lastOk) S.lastOk = Date.now();
+      S.priceFail = !fresh;
+      if(window.console) rs.forEach(function(r){ if(r.status==='rejected') console.warn('fetch failed:', r.reason && r.reason.message || r.reason); });
+      S.busy=false; $('refresh').disabled=false; $('refresh').textContent='به‌روزرسانی';
+      render(); tick();
+    });
+  }
+
+  // ---------- derived ----------
+  function livePrice(cur){
+    if(cur==='usd') return S.usdPrice!=null ? S.usdPrice : lastClose(S.candles.usd['1h']);
+    return (S.nbx && S.nbx.btc) ? S.nbx.btc.price : lastClose(S.candles.irt['1h']);
+  }
+  function lastClose(c){ return c && c.length ? c[c.length-1].c : null; }
+  function chg24(cur){
+    if(cur==='irt' && S.nbx && S.nbx.btc) return S.nbx.btc.change;
+    return C.change24h(S.candles[cur]['1h'], livePrice(cur));
+  }
+
+  // ---------- render ----------
+  var TF_FA={'1h':'ساعتی','4h':'۴ساعته','1d':'روزانه','3d':'۳روزه'};
+  var TR_FA={up:'صعودی',down:'نزولی',flat:'خنثی'};
+  var RSI_FA={ob:'اشباع خرید',os:'اشباع فروش',mid:'عادی'};
+  function unit(cur){ return cur==='usd' ? 'دلار' : 'تومان'; }
+  function pctSpan(p){ if(p==null||!isFinite(p)) return '<span class="muted">—</span>';
+    return '<span class="num '+(p>0?'up':p<0?'down':'')+'">'+C.fmtPct(p)+'</span>'; }
+  function money(v,cur){ return v==null ? '<span class="na">در دسترس نیست</span>' : '<span class="num">'+C.fmtPrice(v,cur)+'</span>'; }
+  function cell(lbl,val,note){ return '<div class="cell"><div class="lbl">'+lbl+'</div><div class="val">'+val+'</div>'+(note?'<div class="note">'+note+'</div>':'')+'</div>'; }
+
+  function render(){
+    // summary
+    var pu=livePrice('usd'), pi=livePrice('irt');
+    $('sUsd').innerHTML = pu==null ? '<span class="na">در دسترس نیست</span>' : '<span class="num">'+C.fmtPrice(pu,'usd')+'</span>';
+    $('sIrt').innerHTML = pi==null ? '<span class="na">در دسترس نیست</span>' : '<span class="num">'+C.fmtPrice(pi,'irt')+'</span>';
+    $('sUsdChg').innerHTML = pctSpan(chg24('usd'))+' <span class="muted">۲۴ ساعت</span>';
+    $('sIrtChg').innerHTML = pctSpan(chg24('irt'))+' <span class="muted">۲۴ ساعت</span>';
+    $('banner').classList.toggle('show', S.priceFail);
+    $('sw').classList.toggle('on', S.auto);
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(b){ b.classList.toggle('on', b.dataset.tab===S.tab); });
+    if(S.tab==='mkt') renderMarket(); else renderTf(S.tab);
+  }
+
+  function renderTf(tf){
+    var cur=S.cur, c=S.candles[cur][tf], a=C.analyze(c, livePrice(cur)), h='';
+    if(tf==='1h'){
+      var cnt=0, have=0, chips='';
+      ['1h','4h','1d','3d'].forEach(function(t){
+        var x=C.analyze(S.candles[cur][t], livePrice(cur)), tr=x&&x.trend;
+        if(tr){ have++; if(tr==='up') cnt++; }
+        chips+='<span class="chip '+(tr||'')+'">'+TF_FA[t]+' '+(tr?(tr==='up'?'↑':tr==='down'?'↓':'–'):'؟')+'</span>';
+      });
+      h+='<div class="card align"><span>هم‌راستایی: <b>'+C.toFa(cnt)+' از '+C.toFa(have||4)+'</b> صعودی</span>'+chips+'</div>';
+    }
+    h+='<div class="card"><div class="head"><div class="price">'+(a?'<span class="num">'+C.fmtPrice(a.price,cur)+'</span><small>'+unit(cur)+'</small>':'<span class="na">در دسترس نیست</span>')+'</div>'+
+       '<div class="seg"><button data-cur="usd" class="'+(cur==='usd'?'on':'')+'">دلار</button><button data-cur="irt" class="'+(cur==='irt'?'on':'')+'">تومان</button></div></div>';
+    if(a){
+      h+='<div class="sub">کندل جاری: '+pctSpan(a.candleChg)+'</div>';
+      h+='<canvas id="cv"></canvas><div class="legend"><span><i style="background:#3d9bff"></i>میانگین ۲۰</span><span><i style="background:#f0a020"></i>میانگین ۵۰</span><span><i style="background:#b07cff"></i>نمایی ۲۰۰</span></div></div>';
+      var na='<span class="na">داده کافی نیست</span>';
+      var rsiCls = a.rsiState==='ob'?'down':a.rsiState==='os'?'up':'';
+      h+='<div class="card grid">'+
+        cell('RSI ۱۴', a.rsi==null?na:'<span class="num">'+C.fmt(a.rsi,1)+'</span>', a.rsiState?'<span class="'+rsiCls+'">'+RSI_FA[a.rsiState]+'</span>':'')+
+        cell('روند', a.trend?'<span class="'+(a.trend==='up'?'up':a.trend==='down'?'down':'')+'">'+TR_FA[a.trend]+'</span>':na, 'قیمت و میانگین‌ها')+
+        cell(a.supRecent?'حمایت (کف اخیر)':'حمایت', a.support==null?'<span class="na">—</span>':money(a.support,cur), a.support?pctSpan((a.support/a.price-1)*100):'')+
+        cell(a.resRecent?'مقاومت (سقف اخیر)':'مقاومت', a.resistance==null?'<span class="na">—</span>':money(a.resistance,cur), a.resistance?pctSpan((a.resistance/a.price-1)*100):'')+
+        cell('میانگین ۲۰', a.sma20==null?na:money(a.sma20,cur))+
+        cell('میانگین ۵۰', a.sma50==null?na:money(a.sma50,cur))+
+        cell('نمایی ۲۰۰', a.ema200==null?na:money(a.ema200,cur), a.ema200!=null?(a.price>a.ema200?'قیمت بالای آن':'قیمت زیر آن'):'')+
+        cell('تعداد کندل', '<span class="num">'+C.toFa(a.n)+'</span>', 'منبع: '+(S.src[cur][tf]||'—'))+
+        '</div>';
+    } else {
+      h+='<div class="sub">نمودار '+unit(cur)+' در دسترس نیست</div></div>';
+    }
+    $('view').innerHTML=h;
+    if(a) drawChart($('cv'), c, a, cur);
+  }
+
+  function renderMarket(){
+    var f=S.fng, n=S.nbx, pu=livePrice('usd'), pi=livePrice('irt'), h='';
+    h+='<div class="card"><div class="lbl muted" style="font-size:12px">شاخص ترس و طمع</div>';
+    if(f){
+      var col = f.value<25?'down':f.value>55?'up':'';
+      h+='<div class="price"><span class="num '+col+'">'+C.toFa(f.value)+'</span><small>'+(C.FNG_FA[f.cls]||f.cls)+'</small></div>'+
+         '<div class="fng-bar"><span class="fng-dot" style="right:calc('+f.value+'% - 8px)"></span></div>'+
+         '<div class="legend" style="justify-content:space-between"><span>ترس</span><span>طمع</span></div>';
+    } else h+='<div class="na">در دسترس نیست</div>';
+    h+='</div>';
+    var implied = (pu && pi) ? pi/pu : null, usdt = n&&n.usdt ? n.usdt.price : null;
+    h+='<div class="card grid">'+
+      cell('تتر (تومان)', usdt==null?'<span class="na">در دسترس نیست</span>':money(usdt,'irt'), n&&n.usdt?pctSpan(n.usdt.change)+' ۲۴ ساعت':'')+
+      cell('دلار ضمنی', implied==null?'<span class="na">در دسترس نیست</span>':money(implied,'irt'), 'بیت‌کوین تومانی ÷ دلاری')+
+      cell('بیت‌کوین ۲۴ ساعت', pctSpan(chg24('usd')), 'دلاری')+
+      cell('بیت‌کوین ۲۴ ساعت', pctSpan(chg24('irt')), 'تومانی (نوبیتکس)')+
+      cell('اختلاف با تتر', (implied&&usdt)?pctSpan((implied/usdt-1)*100):'<span class="na">—</span>', 'دلار ضمنی نسبت به تتر')+
+      cell('بازه ۲۴ ساعت', n&&n.btc?'<span class="num" style="font-size:12px">'+C.fmt(n.btc.low/1e6,0)+' – '+C.fmt(n.btc.high/1e6,0)+'</span>':'<span class="na">—</span>', 'میلیون تومان')+
+      '</div><div class="src">منابع: Kraken، Coinbase، نوبیتکس، alternative.me</div>';
+    $('view').innerHTML=h;
+  }
+
+  function drawChart(cv, c, a, cur){
+    var dpr=window.devicePixelRatio||1, W=cv.clientWidth||340, H=cv.clientHeight||180;
+    cv.width=W*dpr; cv.height=H*dpr; var g=cv.getContext('2d'); g.scale(dpr,dpr);
+    var N=Math.min(60,c.length), off=c.length-N, d=c.slice(off);
+    var lines=[['sma20','#3d9bff'],['sma50','#f0a020'],['ema200','#b07cff']];
+    var hi=-Infinity, lo=Infinity;
+    d.forEach(function(x){ hi=Math.max(hi,x.h); lo=Math.min(lo,x.l); });
+    lines.forEach(function(L){ a.series[L[0]].slice(off).forEach(function(v){ if(v!=null){ hi=Math.max(hi,v); lo=Math.min(lo,v);} }); });
+    var padL=4, padR=4, padT=8, padB=8, labW=0;
+    g.font='10px Vazirmatn, Tahoma, sans-serif';
+    var lab=function(v){ return cur==='irt' ? C.fmt(v/1e6,0)+' م' : C.fmtPrice(v,cur); }; var tHi=lab(hi), tLo=lab(lo);
+    labW=Math.max(g.measureText(tHi).width,g.measureText(tLo).width)+8;
+    var cw=W-padL-padR-labW, ch=H-padT-padB, step=cw/N, bw=Math.max(1.5,step*0.65);
+    function y(v){ return padT+(hi-v)/(hi-lo||1)*ch; }
+    function x(i){ return padL+labW+i*step+step/2; }
+    var line=cssVar('--line')||'rgba(255,255,255,.08)', hint=cssVar('--hint')||'#8a96a3';
+    g.strokeStyle=line; g.lineWidth=1;
+    for(var k=0;k<=3;k++){ var yy=padT+ch*k/3; g.beginPath(); g.moveTo(padL+labW,yy); g.lineTo(W-padR,yy); g.stroke(); }
+    g.fillStyle=hint; g.textBaseline='middle'; g.textAlign='left';
+    g.fillText(tHi,padL,padT+5); g.fillText(tLo,padL,H-padB-5);
+    var up=cssVar('--up')||'#22b07d', dn=cssVar('--down')||'#ef5350';
+    d.forEach(function(q,i){
+      var col=q.c>=q.o?up:dn, X=x(i); g.strokeStyle=col; g.fillStyle=col;
+      g.beginPath(); g.moveTo(X,y(q.h)); g.lineTo(X,y(q.l)); g.stroke();
+      var t=y(Math.max(q.o,q.c)), b=y(Math.min(q.o,q.c)); g.fillRect(X-bw/2,t,bw,Math.max(1,b-t));
+    });
+    lines.forEach(function(L){ var s=a.series[L[0]].slice(off); g.strokeStyle=L[1]; g.lineWidth=1.4; g.beginPath(); var st=false;
+      s.forEach(function(v,i){ if(v==null) return; if(!st){ g.moveTo(x(i),y(v)); st=true; } else g.lineTo(x(i),y(v)); }); g.stroke(); });
+    // live price line
+    g.setLineDash([3,3]); g.strokeStyle=hint; g.lineWidth=1; g.beginPath(); g.moveTo(padL+labW,y(a.price)); g.lineTo(W-padR,y(a.price)); g.stroke(); g.setLineDash([]);
+  }
+
+  // ---------- timestamp / age ----------
+  var tf24 = new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tehran',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  function tick(){
+    if(!S.lastOk){ $('stamp').textContent='به‌روز: —'; return; }
+    $('stamp').textContent='به‌روز: '+C.toFa(tf24.format(new Date(S.lastOk)))+' تهران';
+    $('age').textContent=C.ageText(Math.floor((Date.now()-S.lastOk)/1000));
+  }
+
+  // ---------- events ----------
+  $('tabs').addEventListener('click', function(e){ var b=e.target.closest('.tab'); if(!b) return; S.tab=b.dataset.tab; render(); });
+  $('view').addEventListener('click', function(e){ var b=e.target.closest('[data-cur]'); if(!b) return; S.cur=b.dataset.cur; LS.set('btc_cur',S.cur); render(); });
+  $('refresh').addEventListener('click', function(){ try{ tg && tg.HapticFeedback && tg.HapticFeedback.impactOccurred('light'); }catch(e){} refresh(); });
+  $('autoBtn').addEventListener('click', function(){ S.auto=!S.auto; LS.set('btc_auto',S.auto?'1':'0'); render(); });
+  var lastW=window.innerWidth; window.addEventListener('resize', function(){ if(window.innerWidth!==lastW){ lastW=window.innerWidth; render(); } });
+  setInterval(function(){ if(S.auto && !document.hidden) refresh(); }, 60000);
+  setInterval(tick, 5000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden && S.auto && S.lastOk && Date.now()-S.lastOk>60000) refresh(); });
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ render(); });
+
+  render(); refresh();
+})();
+</script>
+</body>
+</html>
