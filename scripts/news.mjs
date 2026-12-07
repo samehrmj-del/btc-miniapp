@@ -68,3 +68,7 @@ try {
     writeFileSync(marketPath, JSON.stringify(out, null, 2) + '\n'); console.log('market.json written', d[0]);
   } else console.log('fng unchanged');
 } catch (e) { console.warn('fng failed', e.message); }
+
+// English headlines for /en/ (isolated: never breaks the Persian news above)
+try { const { buildEnglishNews } = await import('./news-en.mjs'); await buildEnglishNews(); }
+catch (e) { console.warn('English news failed', e.message); }

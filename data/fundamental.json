@@ -22,5 +22,12 @@
       "when": "سه‌شنبه ۲۴ آذر ۱۷:۰۰",
       "title": "PPI آمریکا"
     }
-  ]
+  ],
+  "en": {
+    "updatedAt": "2026-12-07T13:00:00+03:30",
+    "biasLine": "Despite the recent bounce, heavy ETF outflows, expectations of a rate hike and a strong dollar keep up the pressure.",
+    "etf": "US spot bitcoin ETFs saw $535.7M of net outflows in the last full session (Friday, Dec 4), $528.4M of it from BlackRock's IBIT. December outflows so far total $1.38B (Farside).",
+    "macro": "Per CME FedWatch, markets price a 90–96% chance the Fed raises rates by 0.25% on Dec 9. November CPI is out Dec 10; the dollar index is around 105 and the 10-year yield about 5.02%.",
+    "onchain": "39 Satoshi-era addresses woke up and two wallets dormant for 9+ years moved 3,955 BTC; open interest fell by $3.65B (CryptoQuant)."
+  }
 }
