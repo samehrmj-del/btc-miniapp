@@ -40,6 +40,12 @@ async function candles4h(sym) {
   return C.aggregate(h, 14400, 12600, true); // Nobitex 4H buckets start at Tehran midnight
 }
 
+async function candlesTF(sym, res, sec, n) {
+  const to = Math.floor(Date.now() / 1000);
+  return C.parseUDF(await nbx(`/market/udf/history?symbol=${sym}&resolution=${res}&from=${to - sec * n}&to=${to}`));
+}
+const readJSON = f => { try { return JSON.parse(readFileSync(join(ROOT, 'data', f), 'utf8')); } catch { return {}; } };
+
 const tehran = new Intl.DateTimeFormat('fa-IR', { timeZone: 'Asia/Tehran', dateStyle: 'medium', timeStyle: 'short' });
 async function tg(method, body) {
   const r = await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, {
@@ -48,9 +54,9 @@ async function tg(method, body) {
   if (!j.ok) throw new Error(`telegram ${method}: ${j.description || r.status}`);
   return j.result;
 }
-async function send(chatId, text) {
+async function send(chatId, text, html) {
   if (DRY) { console.log('--- DRY message ---\n' + text); return; }
-  await tg('sendMessage', { chat_id: chatId, text, disable_web_page_preview: true });
+  await tg('sendMessage', { chat_id: chatId, text, disable_web_page_preview: true, ...(html ? { parse_mode: 'HTML' } : {}) });
 }
 async function findChat() {
   try {
@@ -78,6 +84,7 @@ function message(m, ev, s) {
 const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : {};
 state.markets = state.markets || {};
 state.history = state.history || [];
+state.signals = state.signals || {};
 let changed = false;
 
 let chatId = ENV_CHAT || state.chatId || null;
@@ -90,8 +97,8 @@ if (!chatId && !DRY) {
 
 const now = Math.floor(Date.now() / 1000), status = [];
 for (const m of MARKETS) {
-  let s;
-  try { s = C.signals4h(await candles4h(m.sym), now); } catch (e) { console.warn('candles failed', m.sym, e.message); continue; }
+  let s, c4;
+  try { c4 = await candles4h(m.sym); s = C.signals4h(c4, now); } catch (e) { console.warn('candles failed', m.sym, e.message); continue; }
   if (!s) { console.warn('not enough candles', m.sym); continue; }
   const cur = { t: s.t, trend: s.trend, x921: s.x921, x2150: s.x2150, close: s.close };
   status.push(`${m.fa}: روند ${C.TR_FA[s.trend]}، EMA9 ${s.x921 > 0 ? 'بالای' : 'زیر'} EMA21، EMA21 ${s.x2150 > 0 ? 'بالای' : 'زیر'} EMA50`);
@@ -113,6 +120,26 @@ for (const m of MARKETS) {
     state.markets[m.sym] = cur;
   }
 }
+// ---- trade signal (rule-based box): notify only when the action changes on a newly closed 4H candle ----
+const fund = readJSON('fundamental.json'), mkt = readJSON('market.json');
+for (const m of MARKETS) {
+  let sig;
+  try {
+    const [c4h, c1d, c1h] = await Promise.all([candles4h(m.sym), candlesTF(m.sym, 'D', 86400, 400), candlesTF(m.sym, '60', 3600, 400)]);
+    sig = C.signal({ c4h, c1d, c1h, now, cur: m.cur, fng: mkt.fearGreed && mkt.fearGreed.value, biasKey: fund.biasKey, events: fund.events });
+  } catch (e) { console.warn('signal failed', m.sym, e.message); continue; }
+  if (!sig) { console.warn('signal: not enough data', m.sym); continue; }
+  const prev = state.signals[m.sym], cur = { t: sig.t, action: sig.action, score: sig.score, confidence: sig.confidence, price: sig.price };
+  console.log('signal', m.sym, JSON.stringify(cur), 'prev:', JSON.stringify(prev || null));
+  if (!prev) { state.signals[m.sym] = cur; changed = true; continue; } // first run: remember silently
+  if (cur.t <= prev.t || cur.action === prev.action) continue;      // once per closed candle, only on change
+  const head = `🎯 تغییر سیگنال ۴ ساعته ${m.fa}: ${C.SIG_ACT_FA[prev.action]} ← ${C.SIG_ACT_FA[cur.action]}`;
+  const text = `<b>${head}</b>\n\n${C.signalTelegram(sig, m.fa)}\n\n<i>${C.SIG_DISC}</i>`;
+  if (chatId) { try { await send(chatId, text, true); } catch (e) { console.error(e.message); continue; } } // keep old state -> retry next run
+  state.history.unshift({ at: new Date().toISOString(), candle: cur.t, market: m.sym, kind: 'signal', from: prev.action, to: cur.action,
+    text: `سیگنال ۴ ساعته ${m.fa} از «${C.SIG_ACT_FA[prev.action]}» به «${C.SIG_ACT_FA[cur.action]}» تغییر کرد (اطمینان ${C.toFa(cur.confidence)}٪)`, price: cur.price, sent: !!chatId });
+  state.signals[m.sym] = cur; changed = true;
+}
 state.history = state.history.slice(0, 20);
 
 if (newlyLinked && chatId) {
@@ -121,7 +148,8 @@ if (newlyLinked && chatId) {
   } catch (e) { console.error(e.message); }
 }
 
-if (changed) {
+if (changed && DRY) console.log('DRY_RUN: state not written');
+else if (changed) {
   state.updatedAt = new Date().toISOString();
   mkdirSync(dirname(STATE), { recursive: true });
   writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');

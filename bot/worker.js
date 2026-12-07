@@ -247,11 +247,198 @@ var module = { exports: {} };
   }
   var FNG_FA={'Extreme Fear':'ترس شدید','Fear':'ترس','Neutral':'خنثی','Greed':'طمع','Extreme Greed':'طمع شدید'};
 
+
+  // ---- rule-based trade signal (closed candles only; deterministic & backtestable) ----
+  // ctx: {c4h, c1d, c1h: candle arrays, now: unix sec, cur:'usd'|'irt', fng: number|null, biasKey:'up'|'down'|'flat'|null,
+  //       events:[{at, title}] (at = ISO string or ms), riskPct (default 1)}
+  // Regime (spot trader): buy only when 1D and 4H are both up; sell (= exit / avoid long, no shorting) only when 4H is down
+  // and 1D is not up; anything else is "mixed" -> wait. Gates (discipline): 1D alignment, R:R>=2, no Fed/CPI within 24h, stop defined.
+  var SIG_W = {d1:25, h4:15, x921:10, macd:10, hist:5, rsi:10, rsi50:5, sr:8, h1:5, fng:5, fund:5};
+  var SIG_MAX = 25+15+10+10+5+10+8+5+5+5; // 98 (rsi zone and rsi50 are exclusive)
+  var SIG_TH = 30, ACT_FA = {buy:'خرید', sell:'فروش / خروج از پوزیشن', wait:'صبر'};
+  var EVENT_RX = /فدرال|نرخ بهره|FOMC|Fed\b|CPI|تورم/i;
+  function sliceClosed(c, sec, now){ return c && c.length ? closedOnly(c, sec, now) : []; }
+  function signal(ctx){
+    var now = ctx.now==null ? Math.floor(Date.now()/1000) : ctx.now, cur = ctx.cur || 'usd';
+    var c4 = sliceClosed(ctx.c4h, 14400, now), cD = sliceClosed(ctx.c1d, 86400, now), cH = sliceClosed(ctx.c1h, 3600, now);
+    if(c4.length < 60) return null;
+    var a4 = analyze(c4), aD = cD.length >= 50 ? analyze(cD) : null, aH = cH.length >= 50 ? analyze(cH) : null;
+    var M = function(v){ return moneyText(v, cur); };
+    var px = a4.price, at = a4.atr, R = [], score = 0;
+    function add(w, text){ score += w; R.push({w:w, text:text}); }
+    // 1) higher-timeframe trend
+    var tD = aD && aD.trend, t4 = a4.trend, tH = aH && aH.trend;
+    if(tD) add(tD==='up'?SIG_W.d1:tD==='down'?-SIG_W.d1:0, 'روند روزانه '+TR_FA[tD]+' است (بستهٔ روزانه '+M(aD.price)+'، EMA21 '+M(aD.ema21)+'، EMA50 '+M(aD.ema50)+')');
+    add(t4==='up'?SIG_W.h4:t4==='down'?-SIG_W.h4:0, 'روند ۴ ساعته '+TR_FA[t4]+' است (قیمت '+M(px)+'، EMA21 '+M(a4.ema21)+'، EMA50 '+M(a4.ema50)+')');
+    // 2) EMA9/21 cross state (+ how fresh)
+    var cl = c4.map(function(x){return x.c;}), e9 = a4.series.ema9, e21 = a4.series.ema21, n = cl.length, age = 0;
+    var side = e9[n-1] >= e21[n-1] ? 1 : -1;
+    while(age < 30 && n-2-age >= 0 && e9[n-2-age]!=null && e21[n-2-age]!=null && (e9[n-2-age] >= e21[n-2-age] ? 1 : -1) === side) age++;
+    add(side*SIG_W.x921, 'EMA9 '+(side>0?'بالای':'زیر')+' EMA21 است'+(age < 3 ? ' (تقاطع '+(side>0?'صعودی':'نزولی')+' تازه، '+toFa(age+1)+' کندل پیش)' : ''));
+    // 3) MACD
+    var mc = a4.macd;
+    if(mc){
+      var above = mc.line >= mc.signal;
+      add(above?SIG_W.macd:-SIG_W.macd, 'MACD '+(above?'بالای':'زیر')+' خط سیگنال است (MACD '+fmt(mc.line,0)+'، سیگنال '+fmt(mc.signal,0)+')');
+      if(mc.rising!=null) add(mc.rising?SIG_W.hist:-SIG_W.hist, 'هیستوگرام MACD رو به '+(mc.rising?'افزایش':'کاهش')+' است ('+fmt(mc.prev,0)+' ← '+fmt(mc.hist,0)+')');
+    }
+    // 4) RSI
+    var rv = a4.rsi;
+    if(rv!=null){
+      if(rv < 30) add(SIG_W.rsi, 'RSI ۴ ساعته '+fmt(rv,1)+' در اشباع فروش (زیر ۳۰) است؛ احتمال برگشت');
+      else if(rv > 70) add(-SIG_W.rsi, 'RSI ۴ ساعته '+fmt(rv,1)+' در اشباع خرید (بالای ۷۰) است؛ ریسک اصلاح');
+      else add(rv>=50?SIG_W.rsi50:-SIG_W.rsi50, 'RSI ۴ ساعته '+fmt(rv,1)+' '+(rv>=50?'بالای':'زیر')+' خط ۵۰ است');
+    }
+    // 5) location vs support / resistance (ATR units)
+    var dS = (a4.support!=null && at) ? (px - a4.support)/at : null, dR = (a4.resistance!=null && at) ? (a4.resistance - px)/at : null;
+    if(dS!=null && dS <= 1) add(SIG_W.sr, 'قیمت نزدیک حمایت '+M(a4.support)+' است ('+fmt(dS,1)+' برابر ATR)');
+    else if(dR!=null && dR <= 1) add(-SIG_W.sr, 'قیمت نزدیک مقاومت '+M(a4.resistance)+' است ('+fmt(dR,1)+' برابر ATR)');
+    // 6) 1H timing
+    if(tH) add(tH==='up'?SIG_W.h1:tH==='down'?-SIG_W.h1:0, 'روند ۱ ساعته (زمان‌بندی) '+TR_FA[tH]+' است');
+    // 7) sentiment & fundamentals (small weights)
+    if(ctx.fng!=null && isFinite(ctx.fng)){
+      if(ctx.fng <= 20) add(SIG_W.fng, 'شاخص ترس و طمع '+toFa(ctx.fng)+' (ترس شدید)؛ نگاه خلاف جمع، وزن کم');
+      else if(ctx.fng >= 80) add(-SIG_W.fng, 'شاخص ترس و طمع '+toFa(ctx.fng)+' (طمع شدید)؛ نگاه خلاف جمع، وزن کم');
+    }
+    if(ctx.biasKey==='up' || ctx.biasKey==='down') add(ctx.biasKey==='up'?SIG_W.fund:-SIG_W.fund, 'جهت کلی تحلیل بنیادی '+TR_FA[ctx.biasKey]+' است (وزن کم)');
+    R = R.filter(function(r){ return r.w!==0 || /روند/.test(r.text); }).sort(function(x,y){ return Math.abs(y.w)-Math.abs(x.w); });
+
+    // lean & regime
+    var lean = score >= SIG_TH ? 'buy' : score <= -SIG_TH ? 'sell' : 'wait';
+    var regime = (tD==='up' && t4==='up') ? 'up' : (t4==='down' && tD!=='up') ? 'down' : 'mixed';
+    // levels (long-side plan for buy, protective plan for sell)
+    var plan = null;
+    // structural targets: nearest swing level at least 1 ATR away (a level hugging price is not a target)
+    var sw = swings(c4, 3, 120), rec = c4.slice(-120);
+    function farLevel(dir){
+      var best = null, minD = at || 0;
+      (dir>0 ? sw.highs : sw.lows).forEach(function(x){ var d = (x - px)*dir; if(d >= minD && (best==null || (x - px)*dir < (best - px)*dir)) best = x; });
+      if(best==null){ var ext = dir>0 ? Math.max.apply(null, rec.map(function(x){return x.h;})) : Math.min.apply(null, rec.map(function(x){return x.l;}));
+        if((ext - px)*dir >= minD) best = ext; }
+      return best;
+    }
+    if(at){
+      if(lean !== 'sell'){
+        var st = (a4.support!=null && px - a4.support <= 3*at) ? a4.support - 0.5*at : px - 1.5*at;
+        st = Math.min(st, px - at);
+        var risk = px - st, structT = farLevel(1), t2R = px + 2*risk;
+        var tg = [t2R, structT!=null ? structT : px + 3*risk]; tg.sort(function(x,y){return x-y;});
+        plan = {side:'long', entryLo:px - 0.5*at, entryHi:px, entry:px, stop:st, targets:tg, structTarget:structT,
+          rr: structT!=null ? (structT - px)/risk : 2, openSky: structT==null, stopPct: risk/px*100};
+      } else {
+        var inv = (a4.resistance!=null && a4.resistance - px <= 3*at) ? a4.resistance + 0.5*at : px + 1.5*at;
+        inv = Math.max(inv, px + at);
+        var rk = inv - px, sT = farLevel(-1), d2R = px - 2*rk;
+        var tg2 = [d2R, sT!=null ? sT : px - 3*rk]; tg2.sort(function(x,y){return y-x;});
+        plan = {side:'exit', entryLo:px, entryHi:px + 0.5*at, entry:px, stop:inv, targets:tg2, structTarget:sT,
+          rr: sT!=null ? (px - sT)/rk : 2, openSky: sT==null, stopPct: rk/px*100};
+      }
+      var riskPct = ctx.riskPct || 1;
+      plan.sizePct = plan.side==='long' ? Math.min(100, riskPct/plan.stopPct*100) : 0;
+    }
+    // events within the next 24h (and the hour after)
+    var evs = (ctx.events||[]).map(function(e){ var t = typeof e.at==='number' ? e.at/1000 : Date.parse(e.at)/1000; return {t:t, title:e.title}; })
+      .filter(function(e){ return isFinite(e.t) && EVENT_RX.test(e.title||'') && e.t > now - 3600 && e.t <= now + 86400; });
+    // discipline gates
+    var G = [];
+    if(lean==='buy'){
+      G.push({key:'trend', ok: tD==='up' && t4==='up', label:'هم‌جهتی با روند روزانه (روزانه و ۴ ساعته هر دو صعودی)'});
+      G.push({key:'rr', ok: !!plan && plan.rr!=null && plan.rr >= 2, label:'نسبت سود به ضرر تا مقاومت دست‌کم ۲'+(!plan ? '' : plan.openSky ? ' (مقاومتی بالای قیمت نیست؛ هدف ۲R)' : ' (الان '+fmt(plan.rr,1)+')')});
+      G.push({key:'event', ok: !evs.length, label: evs.length ? 'رویداد مهم در ۲۴ ساعت آینده: '+evs.map(function(e){return e.title;}).join('، ') : 'رویداد مهم (فدرال رزرو/CPI) در ۲۴ ساعت آینده نیست'});
+      G.push({key:'stop', ok: !!plan && plan.stop > 0 && plan.stop < px, label:'حد ضرر مشخص است'});
+    } else if(lean==='sell'){
+      G.push({key:'trend', ok: t4==='down' && tD!=='up', label:'هم‌جهتی با روند روزانه (۴ ساعته نزولی و روزانه صعودی نیست)'});
+      G.push({key:'rr', ok:null, label:'نسبت سود به ضرر: برای خروج از پوزیشن لازم نیست'});
+      G.push({key:'event', ok:null, label: evs.length ? 'رویداد مهم پیش رو ('+evs.map(function(e){return e.title;}).join('، ')+')؛ دلیل بیشتر برای کم کردن ریسک' : 'رویداد مهم: برای خروج مانع نیست'});
+      G.push({key:'stop', ok: !!plan, label:'سطح ابطال (برگشت به بالای آن یعنی سیگنال باطل) مشخص است'});
+    } else {
+      G.push({key:'trend', ok: regime!=='mixed' ? true : false, label: regime==='mixed' ? 'روند روزانه و ۴ ساعته هم‌جهت نیستند (بازار مختلط)' : 'روندها هم‌جهت‌اند ولی هم‌گرایی کافی نیست'});
+      G.push({key:'event', ok: !evs.length, label: evs.length ? 'رویداد مهم در ۲۴ ساعت آینده: '+evs.map(function(e){return e.title;}).join('، ') : 'رویداد مهم (فدرال رزرو/CPI) در ۲۴ ساعت آینده نیست'});
+    }
+    var failed = G.filter(function(g){ return g.ok===false; });
+    var action = lean;
+    if(lean!=='wait' && failed.length) action = 'wait';
+    var conf = Math.max(0, Math.min(100, Math.round(Math.abs(score)/SIG_MAX*100)));
+    var why;
+    if(action==='buy') why = 'هم‌گرایی صعودی با روند روزانه هم‌جهت است و همهٔ شرط‌های ورود برقرارند.';
+    else if(action==='sell') why = 'هم‌گرایی نزولی است؛ برای معامله‌گر اسپات یعنی خروج از پوزیشن خرید یا خرید نکردن (فروش استقراضی در نظر نیست).';
+    else if(lean!=='wait') why = 'تمایل '+ACT_FA[lean]+' است ولی شرط '+failed.map(function(g){return '«'+g.label+'»';}).join(' و ')+' برقرار نیست؛ پس صبر.';
+    else why = regime==='mixed' ? 'روند روزانه و ۴ ساعته هم‌جهت نیستند و امتیاز هم‌گرایی ('+toFa(score)+') به آستانهٔ ±'+toFa(SIG_TH)+' نرسیده؛ صبر.'
+      : 'امتیاز هم‌گرایی ('+toFa(score)+') به آستانهٔ ±'+toFa(SIG_TH)+' نرسیده؛ صبر.';
+    return {action:action, lean:lean, actionFa:ACT_FA[action], score:score, confidence:conf, regime:regime,
+      t:c4[c4.length-1].t, closeAt:c4[c4.length-1].t+14400, price:px, atr:at, cur:cur,
+      trends:{d1:tD||null, h4:t4||null, h1:tH||null}, plan:plan, reasons:R, gates:G, failed:failed.map(function(g){return g.key;}),
+      events:evs, why:why};
+  }
+
+  // replay signal() on every closed 4H candle of the window; count new buy/sell signals (action changes)
+  // and whether target1 was hit before the stop (same-candle touch of both counts as a loss).
+  function backtestSignal(c4h, c1d, c1h, opts){
+    opts = opts || {}; var win = opts.window || 300, maxHold = opts.maxHold || 60, out = [], prev = null;
+    var start = Math.max(60, c4h.length - win);
+    for(var i=start;i<c4h.length;i++){
+      var tEnd = c4h[i].t + 14400;
+      var d = c1d ? c1d.filter(function(x){ return x.t + 86400 <= tEnd; }) : [];
+      var h = c1h ? c1h.filter(function(x){ return x.t + 3600 <= tEnd && x.t > tEnd - 3600*400; }) : [];
+      var s = signal({c4h:c4h.slice(0,i+1), c1d:d, c1h:h, now:tEnd, cur:opts.cur});
+      if(!s) continue;
+      if(s.action!=='wait' && s.action!==prev && s.plan){
+        var t1 = s.plan.targets[0], st = s.plan.stop, res = 'open', bars = 0;
+        for(var j=i+1;j<c4h.length && j<=i+maxHold;j++){
+          bars++; var k = c4h[j];
+          var hitStop = s.action==='buy' ? k.l <= st : k.h >= st, hitT = s.action==='buy' ? k.h >= t1 : k.l <= t1;
+          if(hitStop){ res = 'loss'; break; } if(hitT){ res = 'win'; break; }
+        }
+        out.push({t:s.t, action:s.action, price:s.price, stop:st, t1:t1, rr:s.plan.rr, result:res, bars:bars, score:s.score});
+      }
+      prev = s.action;
+    }
+    function agg(act){ var x = out.filter(function(o){return o.action===act;}), w = x.filter(function(o){return o.result==='win';}).length,
+      l = x.filter(function(o){return o.result==='loss';}).length; return {count:x.length, win:w, loss:l, open:x.length-w-l, hitRate: (w+l) ? w/(w+l) : null}; }
+    return {signals:out, buy:agg('buy'), sell:agg('sell'), from: c4h[start] && c4h[start].t, to: c4h[c4h.length-1].t};
+  }
+
+  // Telegram-HTML signal box (bot /signal + GitHub Actions alerts)
+  var tehranFmt = null;
+  function tehranStr(sec){
+    try{ if(!tehranFmt) tehranFmt = new Intl.DateTimeFormat('fa-IR',{timeZone:'Asia/Tehran',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+      return tehranFmt.format(new Date(sec*1000)); }catch(e){ return new Date(sec*1000).toISOString(); }
+  }
+  var SIG_DISC = 'سیگنال الگوریتمی و آموزشی است، نه توصیهٔ مالی شخصی؛ تصمیم و مسئولیت با خودت است.';
+  var SIG_ICON = {buy:'🟢', sell:'🔴', wait:'⚪️'};
+  function escH(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function signalTelegram(s, marketFa, opts){
+    opts = opts || {}; if(!s) return '<b>'+escH(marketFa)+'</b>: داده برای سیگنال کافی نیست.';
+    var M = function(v){ return moneyText(v, s.cur); }, p = s.plan, L = [];
+    L.push(SIG_ICON[s.action]+' <b>'+escH(marketFa)+': '+s.actionFa+'</b>  ·  اطمینان '+toFa(s.confidence)+'٪'+(s.action==='wait' && s.lean!=='wait' ? ' (تمایل: '+ACT_FA[s.lean]+')' : ''));
+    L.push('<i>'+escH(s.why)+'</i>');
+    if(p && (s.action!=='wait' || s.lean!=='wait')){
+      if(p.side==='long'){
+        L.push('ناحیهٔ ورود: '+M(p.entryLo)+' تا '+M(p.entryHi));
+        L.push('حد ضرر: '+M(p.stop)+' ('+fmt(p.stopPct,1)+'٪)');
+        L.push('هدف‌ها: '+p.targets.map(M).join(' / '));
+        L.push('سود به ضرر: '+(p.rr!=null?fmt(p.rr,1):'—')+'  ·  حجم پیشنهادی: '+fmt(p.sizePct,0)+'٪ سرمایه (ریسک ۱٪)');
+      } else {
+        L.push('خروج/فروش در ناحیهٔ '+M(p.entryLo)+' تا '+M(p.entryHi)+' (فقط خروج از پوزیشن خرید؛ فروش استقراضی نه)');
+        L.push('سطح ابطال: '+M(p.stop)+'  ·  هدف‌های نزولی: '+p.targets.map(M).join(' / '));
+        L.push('خرید جدید: پیشنهاد نمی‌شود');
+      }
+    }
+    var top = s.reasons.slice(0, opts.maxReasons || 6);
+    L.push('<b>دلایل</b> (امتیاز '+(s.score>0?'+':'')+toFa(s.score)+'):');
+    top.forEach(function(r){ L.push((r.w>0?'➕':r.w<0?'➖':'▫️')+' '+escH(r.text)); });
+    L.push('<b>چک‌لیست</b>:');
+    s.gates.forEach(function(g){ L.push((g.ok===true?'✅':g.ok===false?'❌':'➖')+' '+escH(g.label)); });
+    L.push('کندل ۴ ساعته بسته‌شده: '+tehranStr(s.closeAt)+' (تهران)');
+    return L.join('\n');
+  }
+
   var API={TF_SEC:TF_SEC,TF_NAME:TF_NAME,TR_FA:TR_FA,toFa:toFa,fmt:fmt,fmtPrice:fmtPrice,fmtPct:fmtPct,moneyText:moneyText,
     parseUDF:parseUDF,parseNobitexStats:parseNobitexStats,aggregate:aggregate,closedOnly:closedOnly,
     sma:sma,ema:ema,rsi:rsi,macd:macd,atr:atr,swings:swings,levels:levels,trendRule:trendRule,trend:trend,pctPerDay:pctPerDay,
     analyze:analyze,summary:summary,summary3d:summary3d,signals4h:signals4h,diffSignals:diffSignals,eventText:eventText,
-    scanHistory:scanHistory,change24h:change24h,ageText:ageText,countdown:countdown,FNG_FA:FNG_FA};
+    scanHistory:scanHistory,change24h:change24h,ageText:ageText,countdown:countdown,FNG_FA:FNG_FA,
+    signal:signal,backtestSignal:backtestSignal,signalTelegram:signalTelegram,SIG_DISC:SIG_DISC,SIG_ACT_FA:ACT_FA,tehranStr:tehranStr};
   if(typeof module!=='undefined' && module.exports) module.exports=API; else root.CORE=API;
 })(typeof window!=='undefined'?window:this);
 const C = module.exports;
@@ -282,7 +469,7 @@ const kb = (extra) => ({ inline_keyboard: [[{ text: '📊 باز کردن مین
   { text: '💰 قیمت', callback_data: '/price' }, { text: '🧭 روند', callback_data: '/trend' }],
   [{ text: '۱ ساعته', callback_data: '/1h' }, { text: '۴ ساعته', callback_data: '/4h' }, { text: 'روزانه', callback_data: '/1d' }],
   [{ text: '📰 اخبار', callback_data: '/news' }, { text: '🏛 بنیادی', callback_data: '/fundamental' }, { text: '😨 ترس و طمع', callback_data: '/fear' }],
-  [{ text: '🔔 اعلان‌ها', callback_data: '/alerts' }]])] });
+  [{ text: '🎯 سیگنال', callback_data: '/signal' }, { text: '🔔 اعلان‌ها', callback_data: '/alerts' }]])] });
 
 async function cmdPrice() {
   const s = await stats(); const L = [];
@@ -316,6 +503,20 @@ async function cmdTF(tf) {
   }
   return L.join('\n') + DISC;
 }
+async function cmdSignal() {
+  const [mk, fd] = await Promise.all([j(RAW + 'market.json').catch(() => ({})), j(RAW + 'fundamental.json').catch(() => ({}))]);
+  const fng = mk.fearGreed && mk.fearGreed.value, now = Math.floor(Date.now() / 1000);
+  const L = ['🎯 <b>پیشنهاد معاملاتی ۴ ساعته (الگوریتمی)</b>'];
+  for (const m of MK) {
+    try {
+      const [c4h, c1d, c1h] = await Promise.all([candles(m.sym, '4h'), candles(m.sym, '1d'), candles(m.sym, '1h')]);
+      const s = C.signal({ c4h, c1d, c1h, now, cur: m.cur, fng, biasKey: fd.biasKey, events: fd.events });
+      L.push('\n' + C.signalTelegram(s, 'بیت‌کوین/' + m.fa));
+    } catch (e) { L.push(`\n<b>${m.fa}</b>: داده در دسترس نیست.`); }
+  }
+  L.push('\nروی نوبیتکس معمولاً فروش استقراضی نداری؛ «فروش» یعنی خروج از پوزیشن خرید یا خرید نکردن.');
+  return L.join('\n') + '\n\n<i>' + C.SIG_DISC + '</i>';
+}
 async function cmdNews() {
   const d = await j(RAW + 'news.json'); const it = (d.items || []).slice(0, 7);
   return '📰 <b>تازه‌ترین اخبار</b>\n\n' + it.map((x, i) => `${C.toFa(i + 1)}. <a href="${esc(x.link)}">${esc(x.title)}</a>${x.source ? ' — ' + esc(x.source) : ''}`).join('\n');
@@ -335,10 +536,10 @@ async function cmdAlerts() {
   for (const m of MK) { const s = (d.markets || {})[m.sym]; if (s) L.push(`${m.fa}: روند فعلی ${ICON[s.trend] || ''} ${C.TR_FA[s.trend] || '—'}`); }
   const h = (d.history || []).slice(0, 5);
   L.push('', h.length ? '<b>آخرین اعلان‌ها:</b>\n' + h.map(x => '• ' + esc(x.text)).join('\n') : 'هنوز اعلانی ثبت نشده.');
-  L.push('', 'وقتی روند ۴ ساعته عوض شود یا EMA9×21 یا EMA21×50 تقاطع بدهند، خودکار همین‌جا پیام می‌آید (هر ۱۵ دقیقه بررسی می‌شود).');
+  L.push('', 'وقتی روند ۴ ساعته عوض شود، EMA9×21 یا EMA21×50 تقاطع بدهند، یا سیگنال معاملاتی تغییر کند (مثلاً صبر→خرید)، خودکار همین‌جا پیام می‌آید (هر ۱۵ دقیقه بررسی می‌شود).');
   return L.join('\n');
 }
-const HELP = '👋 <b>سلام! ربات تحلیل بیت‌کوین</b>\n\nداده‌ها از نوبیتکس (تتر و تومان).\n\n/price قیمت لحظه‌ای\n/trend روند همهٔ تایم‌فریم‌ها\n/1h /4h /1d تحلیل کامل هر تایم\n/news اخبار\n/fundamental تحلیل بنیادی و رویدادها\n/fear شاخص ترس و طمع\n/alerts وضعیت و آخرین اعلان‌ها\n/app باز کردن مینی‌اپ\n\nیا از دکمه‌های زیر استفاده کن.';
+const HELP = '👋 <b>سلام! ربات تحلیل بیت‌کوین</b>\n\nداده‌ها از نوبیتکس (تتر و تومان).\n\n/price قیمت لحظه‌ای\n/trend روند همهٔ تایم‌فریم‌ها\n/1h /4h /1d تحلیل کامل هر تایم\n/news اخبار\n/fundamental تحلیل بنیادی و رویدادها\n/fear شاخص ترس و طمع\n/signal پیشنهاد معاملاتی (سیگنال الگوریتمی)\n/alerts وضعیت و آخرین اعلان‌ها\n/app باز کردن مینی‌اپ\n\nیا از دکمه‌های زیر استفاده کن.';
 
 async function route(cmd) {
   cmd = (cmd || '').trim().split(/\s|@/)[0].toLowerCase();
@@ -352,6 +553,7 @@ async function route(cmd) {
     case '/fundamental': case '/fund': return cmdFund();
     case '/fear': return cmdFear();
     case '/alerts': return cmdAlerts();
+    case '/signal': case '/signals': return cmdSignal();
     default: return 'دستور ناشناخته است.\n\n' + HELP;
   }
 }

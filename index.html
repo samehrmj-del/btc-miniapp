@@ -104,6 +104,30 @@ canvas{display:block;width:100%;height:180px}
   border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.7;box-shadow:0 6px 24px rgba(0,0,0,.35)}
 .toast.show{transform:translate(-50%,0)}
 .toast b{color:var(--warn)}
+/* trade-signal box */
+.sig{border:1px solid var(--line)}
+.sig.buy{border-color:rgba(34,176,125,.55)} .sig.sell{border-color:rgba(239,83,80,.55)}
+.sig-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.sig-t{font-size:13px;font-weight:700}
+.sig-b{font-size:15px;font-weight:800;padding:3px 14px;border-radius:20px;background:var(--line);color:var(--text);white-space:nowrap}
+.sig-b.buy{background:var(--up);color:#fff} .sig-b.sell{background:var(--down);color:#fff}
+.conf{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--hint);margin:8px 0 2px}
+.conf .bar{flex:1;height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.conf .bar i{display:block;height:100%;border-radius:6px;background:var(--hint)}
+.conf .bar i.buy{background:var(--up)} .conf .bar i.sell{background:var(--down)}
+.sig .why{font-size:12.5px;line-height:1.8;margin-top:6px}
+.sig .grid{margin-top:8px}
+.rs{list-style:none;margin-top:4px}
+.rs li{font-size:12.5px;line-height:1.75;padding:3px 0;display:flex;gap:6px;align-items:flex-start}
+.rs li b{flex:none;width:30px;text-align:center;font-size:11px;border-radius:6px;background:var(--line);direction:ltr}
+.rs li b.p{color:var(--up)} .rs li b.n{color:var(--down)}
+.ck{list-style:none;margin-top:4px}
+.ck li{font-size:12.5px;line-height:1.75;padding:2px 0;display:flex;gap:6px}
+.ck li span:first-child{flex:none;width:16px;font-weight:700}
+.sig .sub2{font-size:12px;font-weight:700;margin-top:10px}
+.sig .dsc{font-size:11px;color:var(--warn);margin-top:8px;line-height:1.7}
+.sig.mini{cursor:pointer;padding:10px 12px}
+.sig.mini .why{margin-top:4px;color:var(--hint);font-size:12px}
 </style>
 </head>
 <body>
@@ -137,7 +161,7 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="disc">صرفاً آموزشی؛ پیشنهاد خرید/فروش نیست</div>
 
-<script src="core.js?v=2"></script>
+<script src="core.js?v=3"></script>
 <script>
 (function(){
   var C = window.CORE, $ = function(id){return document.getElementById(id);};
@@ -246,7 +270,7 @@ canvas{display:block;width:100%;height:180px}
     Promise.all(Object.keys(FILES).map(function(k){
       return getJSON(FILES[k]+bust).then(function(j){ S.files[k]=j; }, function(e){ if(!S.files[k]) S.files[k]=false;
         if(window.console) console.warn('file failed ['+k+']:', e && e.message || e); });
-    })).then(function(){ filesBusy=false; S.filesAt=Date.now(); if(S.tab==='mkt'||S.tab==='news'||S.tab==='alerts') render(); });
+    })).then(function(){ filesBusy=false; S.filesAt=Date.now(); render(); });
   }
 
   function refresh(){
@@ -356,8 +380,51 @@ canvas{display:block;width:100%;height:180px}
     return '<div class="card align"><span>هم‌راستایی: <b>'+C.toFa(cnt)+' از '+C.toFa(have||4)+'</b> صعودی</span>'+chips+'</div>';
   }
 
+
+  // ---------- trade signal box ----------
+  var SIG_DISC='سیگنال الگوریتمی و آموزشی است، نه توصیهٔ مالی شخصی؛ تصمیم و مسئولیت با خودت است.';
+  var SIG_SHORT={buy:'خرید',sell:'فروش',wait:'صبر'};
+  function sigCalc(cur){
+    var c=S.candles[cur]; if(!c['4h']) return null;
+    var fd=S.files.fund||{}, mk=S.files.market||{};
+    try{ return C.signal({c4h:c['4h'], c1d:c['1d'], c1h:c['1h'], now:Math.floor(Date.now()/1000), cur:cur,
+      fng: mk.fearGreed ? mk.fearGreed.value : null, biasKey: fd.biasKey||null, events: fd.events||[]}); }catch(e){ return null; }
+  }
+  function sigBox(cur, mini){
+    var s=sigCalc(cur);
+    if(!s) return '<div class="card sig"><div class="sig-h"><span class="sig-t">🎯 پیشنهاد معاملاتی ۴ ساعته</span></div><div class="empty">'+(S.candles[cur]['4h']?'داده برای سیگنال کافی نیست':'در حال دریافت…')+'</div></div>';
+    var a=s.action, p=s.plan, M=function(v){ return money(v,cur); };
+    var head='<div class="sig-h"><span class="sig-t">🎯 پیشنهاد معاملاتی ۴ ساعته · '+unit(cur)+'</span><span class="sig-b '+a+'">'+(a==='sell'?'فروش / خروج':SIG_SHORT[a])+'</span></div>'+
+      '<div class="conf"><span>اطمینان</span><div class="bar"><i class="'+a+'" style="width:'+s.confidence+'%"></i></div><span class="num">'+C.toFa(s.confidence)+'٪</span></div>';
+    if(mini) return '<div class="card sig mini '+a+'" data-go="4h">'+head+'<div class="why">'+esc(s.why)+' <span style="color:var(--accent)">جزئیات در تب ۴ ساعته ←</span></div></div>';
+    var h='<div class="card sig '+a+'">'+head+'<div class="why">'+esc(s.why)+'</div>';
+    if(p && (a!=='wait' || s.lean!=='wait')){
+      var pre = a==='wait' ? '<div class="sub2">طرح '+(s.lean==='buy'?'خرید':'خروج')+' (فعلاً اجرا نشود)</div>' : '';
+      if(p.side==='long') h+=pre+'<div class="grid">'+
+        cell('ناحیهٔ ورود','<span class="num" style="font-size:13px">'+C.fmtPrice(p.entryLo,cur)+' – '+C.fmtPrice(p.entryHi,cur)+'</span>')+
+        cell('حد ضرر',M(p.stop),'<span class="down">'+C.fmt(p.stopPct,1)+'٪ پایین‌تر</span>')+
+        cell('هدف ۱',M(p.targets[0]),pctSpan((p.targets[0]/p.entry-1)*100))+
+        cell('هدف ۲',M(p.targets[1]),pctSpan((p.targets[1]/p.entry-1)*100))+
+        cell('سود به ضرر','<span class="num">'+C.fmt(p.rr,1)+'</span>',p.openSky?'هدف ۲R (مقاومتی بالا نیست)':'تا نزدیک‌ترین مقاومت')+
+        cell('حجم پیشنهادی','<span class="num">'+C.fmt(p.sizePct,0)+'٪</span>','از سرمایه، با ریسک ۱٪')+'</div>';
+      else h+=pre+'<div class="grid">'+
+        cell('ناحیهٔ خروج/فروش','<span class="num" style="font-size:13px">'+C.fmtPrice(p.entryLo,cur)+' – '+C.fmtPrice(p.entryHi,cur)+'</span>','فقط خروج از پوزیشن خرید')+
+        cell('سطح ابطال',M(p.stop),'برگشت بالای آن = سیگنال باطل')+
+        cell('هدف نزولی ۱',M(p.targets[0]),pctSpan((p.targets[0]/p.entry-1)*100))+
+        cell('هدف نزولی ۲',M(p.targets[1]),pctSpan((p.targets[1]/p.entry-1)*100))+
+        cell('خرید جدید','<span class="down">پیشنهاد نمی‌شود</span>','روی نوبیتکس فروش استقراضی نداری',true)+'</div>';
+    }
+    h+='<div class="sub2">دلایل (امتیاز <span class="num">'+(s.score>0?'+':'')+C.toFa(s.score)+'</span> از ±'+C.toFa(98)+')</div><ul class="rs">';
+    s.reasons.forEach(function(r){ h+='<li><b class="'+(r.w>0?'p':r.w<0?'n':'')+'">'+(r.w>0?'+':r.w<0?'−':'')+C.toFa(Math.abs(r.w))+'</b><span>'+esc(r.text)+'</span></li>'; });
+    h+='</ul><div class="sub2">چک‌لیست قبل از معامله</div><ul class="ck">';
+    s.gates.forEach(function(g){ h+='<li><span class="'+(g.ok===true?'up':g.ok===false?'down':'muted')+'">'+(g.ok===true?'✓':g.ok===false?'✗':'–')+'</span><span>'+esc(g.label)+'</span></li>'; });
+    h+='</ul><div class="meta" style="margin-top:8px"><span>محاسبه روی کندل ۴ ساعتهٔ بسته‌شده: '+tehranTime(s.closeAt*1000)+'</span><span>منبع: نوبیتکس '+(cur==='usd'?'BTCUSDT':'BTCIRT')+'</span></div>'+
+      '<div class="dsc">'+SIG_DISC+'</div></div>';
+    return h;
+  }
+
   function renderTf(tf){
-    var cur=S.cur, c=S.candles[cur][tf], a=an(cur,tf), h=alignRow(cur);
+    var cur=S.cur, c=S.candles[cur][tf], a=an(cur,tf), h=sigBox(cur, tf!=='4h')+alignRow(cur);
     h+='<div class="card"><div class="head"><div class="price">'+(a?'<span class="num">'+C.fmtPrice(a.price,cur)+'</span><small>'+unit(cur)+'</small>':'<span class="na">در دسترس نیست</span>')+'</div>'+
        '<div class="seg"><button data-cur="usd" class="'+(cur==='usd'?'on':'')+'">دلار (تتر)</button><button data-cur="irt" class="'+(cur==='irt'?'on':'')+'">تومان</button></div></div>';
     if(!a){ $('view').innerHTML = h+'<div class="sub">نمودار '+unit(cur)+' در دسترس نیست</div></div>'; return; }
@@ -454,7 +521,7 @@ canvas{display:block;width:100%;height:180px}
     MK.forEach(function(m){ var s=st[m.sym];
       h+='<div class="sec"><div class="para"><b>'+m.fa+'</b></div><div class="para">'+sigLine(s)+'</div>'+
         (s?'<div class="meta">بسته‌شدن کندل: '+tehranTime((s.t+14400)*1000)+' · '+money(s.close,m.cur)+'</div>':'')+'</div>'; });
-    h+='<div class="src">هشدار وقتی می‌آید که روند ۴ ساعته عوض شود یا EMA9 و EMA21، یا EMA21 و EMA50، همدیگر را قطع کنند. فقط کندل‌های بسته‌شده بررسی می‌شوند تا هشدار الکی نیاید.</div></div>';
+    h+='<div class="src">هشدار وقتی می‌آید که روند ۴ ساعته عوض شود یا EMA9 و EMA21، یا EMA21 و EMA50، همدیگر را قطع کنند. تغییر «پیشنهاد معاملاتی» (مثلاً صبر ← خرید) هم از طریق ربات تلگرام اعلام می‌شود. فقط کندل‌های بسته‌شده بررسی می‌شوند تا هشدار الکی نیاید.</div></div>';
     h+='<div class="card"><div class="ttl"><span>اعلان‌های این دستگاه</span>'+(hist.length?'<button class="btn ghost" id="clrHist">پاک کردن</button>':'')+'</div>';
     if(hist.length){ h+='<ul class="list">'; hist.slice(0,20).forEach(function(x){
       h+='<li><div class="para">'+esc(x.text)+'</div><div class="meta"><span>'+tehranTime(x.at)+'</span><span>قیمت: '+money(x.price,x.cur)+'</span></div></li>'; }); h+='</ul>'; }
@@ -521,6 +588,7 @@ canvas{display:block;width:100%;height:180px}
     var a=e.target.closest('a[data-ext]');
     if(a){ if(tg && tg.openLink){ e.preventDefault(); try{ tg.openLink(a.href); }catch(x){ window.open(a.href,'_blank'); } } return; }
     if(e.target.closest('#clrHist')){ LS.set('btc_alert_hist','[]'); render(); return; }
+    var g=e.target.closest('[data-go]'); if(g){ S.tab=g.dataset.go; render(); window.scrollTo(0,0); return; }
     var b=e.target.closest('[data-cur]'); if(!b) return; S.cur=b.dataset.cur; LS.set('btc_cur',S.cur); render(); });
   $('toast').addEventListener('click', function(){ $('toast').classList.remove('show'); S.tab='alerts'; loadFiles(false); render(); });
   $('refresh').addEventListener('click', function(){ haptic('light'); loadFiles(true); refresh(); });
