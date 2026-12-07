@@ -187,7 +187,7 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="top">
   <div class="stamp"><b id="stamp">به‌روز: —</b><span class="age" id="age">در حال دریافت…</span></div>
-  <a class="lang" href="en/?v=6" lang="en" hreflang="en">English</a>
+  <a class="lang" href="en/?v=7" lang="en" hreflang="en">English</a>
   <button class="btn" id="refresh">به‌روزرسانی</button>
   <button class="auto" id="autoBtn" aria-label="به‌روزرسانی خودکار"><span class="sw" id="sw"></span>خودکار</button>
 </div>
@@ -213,7 +213,7 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="disc">صرفاً آموزشی؛ پیشنهاد خرید/فروش نیست</div>
 
-<script src="core.js?v=6"></script>
+<script src="core.js?v=7"></script>
 <script src="vendor/lightweight-charts.standalone.production.js?v=4.2.3"></script>
 <script src="chart.js?v=2"></script>
 <script>
@@ -515,7 +515,7 @@ canvas{display:block;width:100%;height:180px}
   function toolsCalc(cur){
     var now=Math.floor(Date.now()/1000), px=livePrice(cur), c=S.candles[cur], T={tf:{}};
     T.ob = S.ob[cur] ? C.obPressure(S.ob[cur], px) : null;
-    T.dr = S.deriv ? C.derivRead(S.deriv) : null;
+    T.dr = S.deriv ? C.derivRead(S.deriv.priceChg24!=null ? S.deriv : Object.assign({}, S.deriv, {priceChg24: chg24('usd')})) : null;
     var vw = C.vwap(c['15m'], now) || C.vwap(c['1h'], now); T.vw = vw ? {vwap:vw.vwap, n:vw.n, price:px} : null;
     ['1h','4h'].forEach(function(t){ T.tf[t] = c[t] ? C.tfTools(c[t], C.TF_SEC[t], now) : null; });
     if(cur==='irt' && S.nbx && S.nbx.btc && S.nbx.btcUsdt && S.nbx.usdt) T.prem = C.tetherPremium(S.nbx.btc.price, S.nbx.btcUsdt.price, S.nbx.usdt.price);

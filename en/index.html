@@ -216,7 +216,7 @@ canvas{display:block;width:100%;height:180px}
 
 <div class="disc">Algorithmic and educational, not financial advice.</div>
 
-<script src="../core.js?v=6"></script>
+<script src="../core.js?v=7"></script>
 <script>
 (function(){
   var C = window.CORE, $ = function(id){return document.getElementById(id);};
@@ -586,7 +586,7 @@ canvas{display:block;width:100%;height:180px}
   function toolsCalc(){
     var now=Math.floor(Date.now()/1000), px=livePrice(), c=S.candles, T={tf:{}};
     T.ob = S.book ? C.obPressure(S.book, px) : null;
-    T.dr = S.deriv ? C.derivRead(S.deriv) : null;
+    T.dr = S.deriv ? C.derivRead(S.deriv.priceChg24!=null ? S.deriv : Object.assign({}, S.deriv, {priceChg24: chg24()})) : null;
     var vw = C.vwap(c['15m'], now) || C.vwap(c['1h'], now); T.vw = vw ? {vwap:vw.vwap, n:vw.n, price:px} : null;
     ['1h','4h'].forEach(function(t){ T.tf[t] = c[t] ? C.tfTools(c[t], C.TF_SEC[t], now) : null; });
     return T;

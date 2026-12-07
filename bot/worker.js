@@ -933,7 +933,7 @@ async function toolsFor(m, d, tfs) { // -> {ob, dr, vw, tf:{'1h':{div,vola,vol},
   const now = d.now, st = d.stats || {};
   const [book, c15] = await Promise.all([nbxBook(m).catch(() => null), candles(m.sym, '15m').catch(() => [])]);
   const price = live(st, m) || (c15.length ? c15[c15.length - 1].c : null);
-  const out = { price, ob: book ? C.obPressure(book, price) : null, dr: d.deriv ? C.derivRead(d.deriv) : null, deriv: d.deriv, tf: {} };
+  const out = { price, ob: book ? C.obPressure(book, price) : null, dr: d.deriv ? C.derivRead(d.deriv.priceChg24 != null ? d.deriv : { ...d.deriv, priceChg24: st.btcUsdt && st.btcUsdt.change }) : null, deriv: d.deriv, tf: {} };
   let vw = C.vwap(c15, now); if (!vw) { const c1 = await candles(m.sym, '1h').catch(() => []); vw = C.vwap(c1, now); }
   out.vw = vw ? { ...vw, price } : null;
   for (const tf of tfs) { try { out.tf[tf] = C.tfTools(await candles(m.sym, tf), SEC[tf], now); } catch (e) { out.tf[tf] = null; } }
@@ -964,7 +964,7 @@ async function cmdTools() {
     }
   });
   if (deriv) {
-    const r = C.derivRead(deriv);
+    const r = C.derivRead(deriv.priceChg24 != null ? deriv : { ...deriv, priceChg24: st.btcUsdt && st.btcUsdt.change });
     L.push('\n<b>مشتقات (پرپچوال BTC، ' + esc(deriv.src) + ')</b>');
     L.push(`💸 فاندینگ: ${deriv.funding != null ? pctS(deriv.funding * 100, 4) : '—'} — ${r.fundKey ? C.FUND_FA[r.fundKey] : '—'}`);
     L.push(`📊 اپن اینترست: ${deriv.oiUsd ? C.fmt(deriv.oiUsd / 1e9, 2) + ' میلیارد دلار' : '—'} · تغییر ۲۴س: ${pctS(deriv.oiChg24)} — ${r.oiKey ? C.OI_FA[r.oiKey] : '—'}`);
@@ -1104,7 +1104,7 @@ async function derivOkx() {
     pxJ(O + '/public/funding-rate?instId=BTC-USDT-SWAP'),
     pxJ(O + '/rubik/stat/contracts/open-interest-volume?ccy=BTC&period=1H'),
     pxJ(O + '/rubik/stat/contracts/long-short-account-ratio?ccy=BTC&period=1H').catch(() => null),
-    pxJ(O + '/market/ticker?instId=BTC-USDT-SWAP').catch(() => null),
+    pxJ(O + '/market/ticker?instId=BTC-USDT-SWAP').catch(() => pxJ(O + '/market/ticker?instId=BTC-USDT')).catch(() => null),
     pxJ(O + '/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP').catch(() => null)]);
   const f = fr && fr.data && fr.data[0]; if (!f || f.fundingRate == null) throw new Error('okx funding');
   const h = (oiH && oiH.data) || []; // newest first: [ts, oiUsd, volUsd], all BTC contracts on OKX
@@ -1152,8 +1152,11 @@ async function depthData() {
     bids = bids.map(r => [+r[0], +r[1]]).filter(r => r[1] > 0).sort((a, b) => b[0] - a[0]);
     asks = asks.map(r => [+r[0], +r[1]]).filter(r => r[1] > 0).sort((a, b) => a[0] - b[0]);
     if (!bids.length || !asks.length) throw new Error(src + ' empty book');
-    const mid = (bids[0][0] + asks[0][0]) / 2;
-    return { src, mid, bids: bids.filter(r => r[0] >= mid * 0.985), asks: asks.filter(r => r[0] <= mid * 1.015), at: Date.now() };
+    const mid = (bids[0][0] + asks[0][0]) / 2, step = Math.max(0.01, +(mid * 0.0001).toPrecision(1)); // ~0.01% price buckets keep the payload small
+    const grp = (rows, side) => { const m = new Map();
+      for (const [p, q] of rows) { const k = side < 0 ? Math.floor(p / step) * step : Math.ceil(p / step) * step; m.set(k, (m.get(k) || 0) + q); }
+      return [...m].map(([p, q]) => [+p.toFixed(2), +q.toFixed(6)]); };
+    return { src, mid, step, bids: grp(bids.filter(r => r[0] >= mid * 0.985), -1), asks: grp(asks.filter(r => r[0] <= mid * 1.015), 1), at: Date.now() };
   };
   const errs = [];
   for (const [n, f] of [
