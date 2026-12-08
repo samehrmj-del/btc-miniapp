@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:12:34.382Z",
+  "updatedAt": "2026-12-08T09:12:36.171Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T08:31:57.000Z"
+    },
     {
       "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
       "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-07T16:52:29.000Z"
-    },
-    {
-      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-      "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
-      "source": "Decrypt",
-      "time": "2026-12-07T16:46:02.000Z"
     }
   ]
 }
