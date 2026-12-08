@@ -347,7 +347,7 @@ var module={exports:{}};
     '4h': {tf:'4h', sec:14400, key:'c4h', name:'۴ ساعته', hKey:'c1d', hSec:86400, hName:'روزانه', hTf:'1d', lKey:'c1h', lSec:3600, lName:'۱ ساعته', lTf:'1h',
            evBefore:86400, evAfter:3600, evIn:'در ۲۴ ساعت آینده', tk:{h:'d1', p:'h4', l:'h1'}},
     '1h': {tf:'1h', sec:3600, key:'c1h', name:'۱ ساعته', hKey:'c4h', hSec:14400, hName:'۴ ساعته', hTf:'4h', lKey:'c15m', lSec:900, lName:'۱۵ دقیقه‌ای', lTf:'15m',
-           evBefore:7200, evAfter:3600, evIn:'در ۲ ساعت آینده یا ۱ ساعت گذشته', tk:{h:'h4', p:'h1', l:'m15'}}
+           evBefore:7200, evAfter:3600, evIn:'در ۲ ساعت آینده یا ۱ ساعت گذشته', tk:{h:'h4', p:'h1', l:'m15'}, minBuy:50}
   };
   function sliceClosed(c, sec, now){ return c && c.length ? closedOnly(c, sec, now) : []; }
   function signal(ctx, opts){
@@ -455,6 +455,8 @@ var module={exports:{}};
         'Reward:risk to resistance at least 2'+(!plan ? '' : plan.openSky ? ' (no resistance above; 2R target)' : ' (now '+fE(plan.rr,1)+')'))});
       G.push({key:'event', ok: !evs.length, label: evs.length ? evBad : evOk});
       G.push({key:'stop', ok: !!plan && plan.stop > 0 && plan.stop < px, label:T('حد ضرر مشخص است', 'Stop-loss is defined')});
+      // 1H: buy only on strong confluence (backtest 2026-12-08: score >= 50 lifted toman win rate 50% -> 59%)
+      if(F.minBuy) G.push({key:'strength', ok: score >= F.minBuy, label:T('امتیاز هم‌گرایی دست‌کم '+toFa(F.minBuy)+' (الان '+toFa(score)+')', 'Confluence score at least '+F.minBuy+' (now '+score+')')});
     } else if(lean==='sell'){
       G.push({key:'trend', ok: t4==='down' && hNotUp, label:T('هم‌جهتی با روند '+HN+' ('+P+' نزولی و '+HN+' صعودی نیست)', 'Aligned with the '+HE+' trend ('+PE+' down and '+HE+' not up)')});
       G.push({key:'rr', ok:null, label:T('نسبت سود به ضرر: برای خروج از پوزیشن لازم نیست', 'Reward:risk: not required to exit a position')});
