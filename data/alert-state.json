@@ -17,6 +17,17 @@
   },
   "history": [
     {
+      "at": "2026-12-08T17:34:17.530Z",
+      "candle": 1796747400,
+      "market": "BTCIRT",
+      "kind": "trend1h",
+      "text": "تغییر روند تأییدشده ۱ ساعته بیت‌کوین/تومان از «صعودی» به «نزولی»",
+      "from": "up",
+      "to": "down",
+      "price": 14018800000,
+      "sent": true
+    },
+    {
       "at": "2026-12-08T16:34:20.435Z",
       "candle": 1796743800,
       "market": "BTCIRT",
@@ -87,7 +98,7 @@
       "sent": true
     }
   ],
-  "updatedAt": "2026-12-08T16:34:20.435Z",
+  "updatedAt": "2026-12-08T17:34:19.494Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -131,8 +142,8 @@
       "flipT": 1796625000
     },
     "BTCIRT": {
-      "regime": "up",
-      "flipT": 1796628600
+      "regime": "down",
+      "flipT": 1796747400
     }
   }
 }
