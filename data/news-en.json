@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:12:36.018Z",
+  "updatedAt": "2026-12-08T14:12:35.604Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Zcash poll sees near-unanimous support for quantum security measures",
+      "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T13:43:40.000Z"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T13:30:22.000Z"
+    },
+    {
+      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T13:30:00.000Z"
+    },
+    {
+      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+      "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+      "source": "Decrypt",
+      "time": "2026-12-08T13:18:00.000Z"
+    },
     {
       "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
       "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -82,12 +106,6 @@
       "time": "2026-12-08T07:43:49.000Z"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T06:00:00.000Z"
-    },
-    {
       "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
       "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-07T22:18:21.000Z"
-    },
-    {
-      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-07T22:05:31.000Z"
-    },
-    {
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-07T21:21:48.000Z"
-    },
-    {
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "source": "Decrypt",
-      "time": "2026-12-07T20:33:41.000Z"
     }
   ]
 }
