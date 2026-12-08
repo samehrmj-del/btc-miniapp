@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:12:32.760Z",
+  "updatedAt": "2026-12-08T12:12:33.504Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+      "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+      "source": "Decrypt",
+      "time": "2026-12-08T11:59:29.000Z"
+    },
     {
       "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
       "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-07T19:56:18.000Z"
-    },
-    {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "source": "Decrypt",
-      "time": "2026-12-07T19:33:43.000Z"
     }
   ]
 }
