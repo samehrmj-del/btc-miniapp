@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:12:32.510Z",
+  "updatedAt": "2026-12-08T05:12:34.224Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T04:57:35.000Z"
+    },
     {
       "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
       "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-07T14:10:09.000Z"
-    },
-    {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-      "source": "Decrypt",
-      "time": "2026-12-07T13:51:41.000Z"
     }
   ]
 }
