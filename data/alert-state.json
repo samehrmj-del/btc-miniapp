@@ -17,6 +17,18 @@
   },
   "history": [
     {
+      "at": "2026-12-08T22:34:15.373Z",
+      "candle": 1796765400,
+      "market": "BTCIRT",
+      "kind": "signal1h",
+      "tf": "1h",
+      "from": "wait",
+      "to": "sell",
+      "text": "سیگنال ۱ ساعته بیت‌کوین/تومان از «صبر» به «فروش / خروج از پوزیشن» تغییر کرد (اطمینان ۶۳٪)",
+      "price": 14091792484,
+      "sent": true
+    },
+    {
       "at": "2026-12-08T20:34:15.209Z",
       "candle": 1796747400,
       "market": "BTCUSDT",
@@ -130,7 +142,7 @@
       "sent": true
     }
   ],
-  "updatedAt": "2026-12-08T21:34:15.168Z",
+  "updatedAt": "2026-12-08T22:34:15.373Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -150,22 +162,22 @@
   },
   "signals1h": {
     "BTCUSDT": {
-      "t": 1796761800,
+      "t": 1796765400,
       "action": "wait",
-      "lean": "buy",
-      "score": 38,
-      "confidence": 39,
-      "price": 47524.01,
+      "lean": "wait",
+      "score": 8,
+      "confidence": 8,
+      "price": 47340,
       "alertAt": 0
     },
     "BTCIRT": {
-      "t": 1796758200,
-      "action": "wait",
-      "lean": "wait",
-      "score": -22,
-      "confidence": 22,
-      "price": 14198000000,
-      "alertAt": 1796755752
+      "t": 1796765400,
+      "action": "sell",
+      "lean": "sell",
+      "score": -62,
+      "confidence": 63,
+      "price": 14091792484,
+      "alertAt": 1796769251
     }
   },
   "regime1h": {
