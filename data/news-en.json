@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:12:34.544Z",
+  "updatedAt": "2026-12-08T04:12:32.510Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+      "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T03:22:43.000Z"
+    },
     {
       "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
       "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
       "source": "Decrypt",
       "time": "2026-12-07T13:51:41.000Z"
-    },
-    {
-      "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-      "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-07T13:51:07.000Z"
     }
   ]
 }
