@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:12:35.059Z",
+  "updatedAt": "2026-12-08T06:04:46.788Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 3
     }
   ],
   "items": [
+    {
+      "title": "رعایت الزامات ابلاغی بانک مرکزی شرط دسترسی سکوهای تبادل رمز ارز به درگاه پرداخت غیرحضوری",
+      "link": "https://tejaratnews.com/%d8%b1%d8%b9%d8%a7%db%8c%d8%aa-%d8%a7%d9%84%d8%b2%d8%a7%d9%85%d8%a7%d8%aa-%d8%a7%d8%a8%d9%84%d8%a7%d8%ba%db%8c-%d8%a8%d8%a7%d9%86%da%a9-%d9%85%d8%b1%da%a9%d8%b2%db%8c-%d8%b4%d8%b1%d8%b7-%d8%af%d8%b3",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-08T05:25:15.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ بیت‌ کوین ۴۷ هزار دلاری و چتر امنیتی آژانس امنیت ملی آمریکا روی کریپتو!",
       "link": "https://ramzarz.news/news/crypto-tonight-btc-47k-nsa/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/binance-bitcoin-cold-wallet-transfers/",
       "source": "رمزارز نیوز",
       "time": "2026-12-07T09:07:33.000Z"
-    },
-    {
-      "title": "خروج سرمایه از اپلیکیشن‌های اتریوم؛ چرا کاربران Tornado Cash دارایی‌هایشان را خارج کردند؟",
-      "link": "https://ramzarz.news/news/tornado-cash-outflows-bn254-warning/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-07T08:25:00.000Z"
     }
   ]
 }
