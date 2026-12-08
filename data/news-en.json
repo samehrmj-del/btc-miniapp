@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:12:35.143Z",
+  "updatedAt": "2026-12-08T16:12:54.900Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -16,11 +16,23 @@
     {
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
-      "ok": true,
-      "items": 30
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   ],
   "items": [
+    {
+      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+      "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T15:43:28.000Z"
+    },
+    {
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T15:29:27.000Z"
+    },
     {
       "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
       "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -46,12 +58,6 @@
       "time": "2026-12-08T13:30:00.000Z"
     },
     {
-      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-      "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
-      "source": "Decrypt",
-      "time": "2026-12-08T13:18:00.000Z"
-    },
-    {
       "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
       "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -64,34 +70,16 @@
       "time": "2026-12-08T12:11:06.000Z"
     },
     {
-      "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
-      "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
-      "source": "Decrypt",
-      "time": "2026-12-08T11:59:29.000Z"
-    },
-    {
       "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
       "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T11:00:47.000Z"
     },
     {
-      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-      "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-      "source": "Decrypt",
-      "time": "2026-12-08T10:52:16.000Z"
-    },
-    {
       "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
       "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T10:31:57.000Z"
-    },
-    {
-      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-      "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-      "source": "Decrypt",
-      "time": "2026-12-08T10:12:57.000Z"
     },
     {
       "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
@@ -136,10 +124,22 @@
       "time": "2026-12-08T00:57:41.000Z"
     },
     {
-      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-      "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-      "source": "Decrypt",
-      "time": "2026-12-07T22:31:03.000Z"
+      "title": "Bitcoin treasury firms split on strategy amid market downturn",
+      "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-07T22:18:21.000Z"
+    },
+    {
+      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-07T22:05:31.000Z"
+    },
+    {
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-07T21:21:48.000Z"
     }
   ]
 }
