@@ -1,18 +1,18 @@
 {
   "markets": {
     "BTCUSDT": {
-      "t": 1796689800,
+      "t": 1796704200,
       "trend": "down",
       "x921": -1,
       "x2150": -1,
-      "close": 47080.27
+      "close": 47400
     },
     "BTCIRT": {
-      "t": 1796689800,
+      "t": 1796704200,
       "trend": "down",
       "x921": -1,
       "x2150": -1,
-      "close": 14152999663
+      "close": 14166578310
     }
   },
   "history": [
@@ -35,7 +35,7 @@
       "sent": true
     }
   ],
-  "updatedAt": "2026-12-08T06:34:16.574Z",
+  "updatedAt": "2026-12-08T09:34:21.475Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -64,12 +64,12 @@
       "alertAt": 0
     },
     "BTCIRT": {
-      "t": 1796686200,
+      "t": 1796718600,
       "action": "wait",
-      "lean": "sell",
-      "score": -38,
-      "confidence": 39,
-      "price": 14203998974,
+      "lean": "wait",
+      "score": -3,
+      "confidence": 3,
+      "price": 14341000037,
       "alertAt": 0
     }
   },
