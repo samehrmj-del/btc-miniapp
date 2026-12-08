@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:12:35.604Z",
+  "updatedAt": "2026-12-08T15:12:35.143Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,16 +22,22 @@
   ],
   "items": [
     {
-      "title": "Zcash poll sees near-unanimous support for quantum security measures",
-      "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+      "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "time": "2026-12-08T13:43:40.000Z"
+      "time": "2026-12-08T14:20:01.000Z"
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "time": "2026-12-08T13:30:22.000Z"
+      "time": "2026-12-08T14:18:07.000Z"
+    },
+    {
+      "title": "Zcash poll sees near-unanimous support for quantum security measures",
+      "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T13:43:40.000Z"
     },
     {
       "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
       "source": "Decrypt",
       "time": "2026-12-07T22:31:03.000Z"
-    },
-    {
-      "title": "Bitcoin treasury firms split on strategy amid market downturn",
-      "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-07T22:18:21.000Z"
     }
   ]
 }
