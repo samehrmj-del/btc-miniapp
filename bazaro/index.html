@@ -6,7 +6,7 @@
 <title>Bazaro — The marketplace for independent makers</title>
 <meta name="description" content="Bazaro: buy and sell handmade goods from independent makers. Concept landing page and logo by Mehrdad Jafari.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#14162b;--muted:#5d6180;--bg:#fbf8f3;--card:#fff;--brand:#ff6a3d;--brand2:#ffb347;--teal:#1f8a83;--line:#ece6dc;}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -81,6 +81,15 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 .credit{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px}
 @media(max-width:900px){.hero,.sell{grid-template-columns:1fr}h1{font-size:42px}.cats{grid-template-columns:repeat(3,1fr)}.products,.quotes,.steps{grid-template-columns:1fr 1fr}.nav ul{display:none}.how{padding:40px 24px}}
 @media(max-width:560px){.products,.quotes,.steps{grid-template-columns:1fr}.cats{grid-template-columns:repeat(2,1fr)}.sec-head{flex-direction:column;align-items:start}}
+
+html[dir=rtl] body{font-family:Vazirmatn,Inter,sans-serif}
+html[dir=rtl] h1,html[dir=rtl] h2{letter-spacing:0}
+html[dir=rtl] .checks li{padding:10px 34px 10px 0}
+html[dir=rtl] .checks li:before{left:auto;right:0}
+html[dir=rtl] .tile .price{right:auto;left:16px}
+html[dir=rtl] .tile svg{left:auto;right:22px}
+.lang{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;font:inherit;font-weight:700;cursor:pointer;margin-inline-end:10px}
+.lang:hover{border-color:var(--brand)}
 </style>
 </head>
 <body>
@@ -90,7 +99,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
     Bazaro
   </a>
   <ul><li><a href="#categories">Explore</a></li><li><a href="#how">How it works</a></li><li><a href="#sell">Sell</a></li><li><a href="#stories">Stories</a></li></ul>
-  <a class="btn btn-primary" href="#sell">Start selling</a>
+  <div><button class="lang" id="langBtn" onclick="toggleLang()">فارسی</button><a class="btn btn-primary" href="#sell">Start selling</a></div>
 </div></header>
 
 <main class="wrap">
@@ -175,5 +184,20 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 </main>
 
 <footer><div class="wrap"><span>© 2026 Bazaro. Concept project.</span><span class="credit">Landing page & logo design by <b>Mehrdad Jafari</b> · t.me/M1988MJ67</span></div></footer>
+<script>
+const FA={"Explore": "کاوش", "How it works": "چطور کار می‌کند", "Sell": "فروش", "Stories": "تجربه‌ها", "Start selling": "شروع فروش", "★ 12,400+ independent makers": "★ بیش از ۱۲٬۴۰۰ سازندهٔ مستقل", "Find things made": "چیزهایی پیدا کن که", "by real people": "آدم‌های واقعی ساخته‌اند", ", not factories.": "، نه کارخانه‌ها.", "Bazaro is the marketplace for handmade and small-batch goods. Discover one-of-a-kind pieces, pay securely, and support makers directly.": "بازارو بازار آنلاین کالاهای دست‌ساز و تولید محدود است. قطعه‌های منحصربه‌فرد را کشف کن، امن پرداخت کن و مستقیم از سازنده‌ها حمایت کن.", "Search": "جستجو", "4.9/5": "۴٫۹ از ۵", "buyer rating": "امتیاز خریداران", "98%": "۹۸٪", "on-time shipping": "ارسال به‌موقع", "0%": "۰٪", "listing fees": "هزینهٔ ثبت کالا", "Ceramics · Lisbon": "سفال · لیسبون", "Hand-thrown clay vase": "گلدان سفالی دست‌ساز", "Leather · Istanbul": "چرم · استانبول", "Everyday tote": "کیف دستی روزمره", "Art prints · Berlin": "چاپ هنری · برلین", "Riso city print": "پوستر ریزوگراف شهر", "Shop by category": "خرید بر اساس دسته‌بندی", "Curated by our team every week.": "هر هفته توسط تیم ما انتخاب می‌شود.", "See all": "مشاهدهٔ همه", "Ceramics": "سفال", "Leather": "چرم", "Art & Prints": "هنر و چاپ", "Jewelry": "جواهرات", "Textiles": "منسوجات", "Home & Wood": "خانه و چوب", "2.1k items": "۲٫۱ هزار کالا", "1.4k items": "۱٫۴ هزار کالا", "3.8k items": "۳٫۸ هزار کالا", "2.9k items": "۲٫۹ هزار کالا", "1.7k items": "۱٫۷ هزار کالا", "1.2k items": "۱٫۲ هزار کالا", "Trending this week": "پرطرفدارهای این هفته", "Loved by thousands of buyers.": "محبوب هزاران خریدار.", "Soy candle set": "ست شمع سویا", "by Lumen Studio": "از استودیو لومن", "Speckled planter": "گلدان خال‌دار", "by Terra Hands": "از ترا هندز", "Linen-bound journal": "دفتر جلد کتانی", "by Paper & Thread": "از کاغذ و نخ", "Hammered gold ring": "انگشتر طلای چکشی", "by Nega Atelier": "از آتلیه نگا", "How Bazaro works": "بازارو چطور کار می‌کند", "Simple for buyers, fair for makers.": "ساده برای خریدار، منصفانه برای سازنده.", "Discover": "کشف کن", "Browse curated collections or search across 18,000+ unique items from verified makers.": "مجموعه‌های منتخب را ببین یا بین بیش از ۱۸٬۰۰۰ کالای منحصربه‌فرد از سازنده‌های تأییدشده جستجو کن.", "Buy safely": "امن بخر", "Payments are held in escrow until your order arrives, with free returns on every item.": "پول تا رسیدن سفارش نزد امین می‌ماند و مرجوعی همهٔ کالاها رایگان است.", "Support makers": "حامی سازنده‌ها باش", "Makers keep 92% of every sale and get paid within 48 hours of delivery.": "سازنده‌ها ۹۲٪ هر فروش را می‌گیرند و ظرف ۴۸ ساعت پس از تحویل تسویه می‌شوند.", "Turn your craft into a business": "هنرت را به کسب‌وکار تبدیل کن", "Open your shop in ten minutes. No listing fees, no monthly plans.": "فروشگاهت را در ده دقیقه باز کن. بدون هزینهٔ ثبت و بدون اشتراک ماهانه.", "Free shop page with your own link": "صفحهٔ فروشگاه رایگان با لینک اختصاصی", "Built-in shipping labels and tracking": "برچسب ارسال و رهگیری داخلی", "Fast payouts in 30+ currencies": "تسویهٔ سریع با بیش از ۳۰ ارز", "Seller dashboard with sales insights": "داشبورد فروشنده با تحلیل فروش", "Open your shop →": "فروشگاهت را باز کن ←", "Your shop this month": "فروشگاه تو این ماه", "Dec 2026": "آذر ۱۴۰۵", "+38% vs last month": "۳۸٪ رشد نسبت به ماه قبل", "Orders · 126": "سفارش‌ها · ۱۲۶", "Repeat buyers · 41%": "خریداران تکراری · ۴۱٪", "5-star reviews · 96%": "نظرات ۵ ستاره · ۹۶٪", "Makers and buyers love it": "سازنده‌ها و خریدارها عاشقش هستند", "“I quit my day job eight months after opening my Bazaro shop. The buyers here actually care who made it.”": "«هشت ماه بعد از باز کردن فروشگاهم در بازارو، کار روزانه‌ام را رها کردم. خریدارهای اینجا واقعاً برایشان مهم است چه کسی آن را ساخته.»", "“Every gift I've bought here started a conversation. Nothing feels mass-produced.”": "«هر هدیه‌ای که از اینجا خریدم سر صحبت را باز کرد. هیچ‌چیز شبیه تولید انبوه نیست.»", "“Payouts are fast and the dashboard tells me exactly what's selling.”": "«تسویه‌ها سریع است و داشبورد دقیقاً نشان می‌دهد چه چیزی می‌فروشد.»", "Sara K.": "سارا ک.", "Ceramicist": "سفالگر", "Daniel R.": "دانیال ر.", "Buyer": "خریدار", "Leyla M.": "لیلا م.", "Jewelry maker": "جواهرساز", "Made by hand. Found on Bazaro.": "ساختهٔ دست. پیداشده در بازارو.", "Join 250,000 buyers discovering something real.": "به ۲۵۰٬۰۰۰ خریداری بپیوند که چیزهای واقعی کشف می‌کنند.", "Start exploring": "شروع کاوش", "© 2026 Bazaro. Concept project.": "© ۱۴۰۵ بازارو. پروژهٔ مفهومی.", "Landing page & logo design by": "طراحی لندینگ و لوگو:", "Mehrdad Jafari": "مهرداد جعفری", "Bazaro": "بازارو"};
+const nodes=[];const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){const t=n.nodeValue.trim();if(FA[t])nodes.push([n,n.nodeValue,n.nodeValue.replace(t,FA[t])]);}
+const inp=document.querySelector('.search input');
+let lang='en';
+function setLang(l){lang=l;const fa=l==='fa';document.documentElement.lang=l;document.documentElement.dir=fa?'rtl':'ltr';
+nodes.forEach(([n,en,f])=>n.nodeValue=fa?f:en);
+inp.placeholder=fa?'جستجوی سفال، چرم، پوستر…':'Search ceramics, leather, prints…';
+document.getElementById('langBtn').textContent=fa?'English':'فارسی';
+document.title=fa?'بازارو — بازار آنلاین سازنده‌های مستقل':'Bazaro — The marketplace for independent makers';
+history.replaceState(null,'',fa?'#fa':location.pathname);}
+function toggleLang(){setLang(lang==='en'?'fa':'en')}
+if(location.hash==='#fa')setLang('fa');
+</script>
 </body>
 </html>
