@@ -55,7 +55,7 @@
       "sent": true
     }
   ],
-  "updatedAt": "2026-12-08T12:34:15.780Z",
+  "updatedAt": "2026-12-08T13:34:16.749Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -75,21 +75,21 @@
   },
   "signals1h": {
     "BTCUSDT": {
-      "t": 1796729400,
+      "t": 1796733000,
       "action": "wait",
-      "lean": "buy",
-      "score": 42,
-      "confidence": 43,
-      "price": 47774.48,
+      "lean": "wait",
+      "score": -8,
+      "confidence": 8,
+      "price": 47450,
       "alertAt": 0
     },
     "BTCIRT": {
-      "t": 1796718600,
+      "t": 1796733000,
       "action": "wait",
-      "lean": "wait",
-      "score": -3,
-      "confidence": 3,
-      "price": 14341000037,
+      "lean": "sell",
+      "score": -52,
+      "confidence": 53,
+      "price": 14110000000,
       "alertAt": 0
     }
   },
