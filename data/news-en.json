@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:12:59.694Z",
+  "updatedAt": "2026-12-08T20:12:52.841Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-08T19:36:24.000Z"
+    },
     {
       "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
       "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T03:22:43.000Z"
-    },
-    {
-      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T00:57:41.000Z"
     }
   ]
 }
