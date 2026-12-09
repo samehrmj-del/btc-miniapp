@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:45:46.959Z",
+  "updatedAt": "2026-12-09T06:12:30.523Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,7 +22,19 @@
   ],
   "items": [
     {
-      "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T06:00:00.000Z"
+    },
+    {
+      "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+      "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T05:44:07.000Z"
+    },
+    {
+      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
       "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T03:20:41.000Z"
@@ -40,19 +52,13 @@
       "time": "2026-12-08T23:35:03.000Z"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T22:34:51.000Z"
-    },
-    {
       "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
       "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
       "source": "Decrypt",
       "time": "2026-12-08T21:46:03.000Z"
     },
     {
-      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
       "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T21:19:13.000Z"
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T13:30:00.000Z"
-    },
-    {
-      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-      "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
-      "source": "Decrypt",
-      "time": "2026-12-08T13:18:00.000Z"
     }
   ]
 }
