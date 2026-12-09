@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:12:30.523Z",
+  "updatedAt": "2026-12-09T09:12:36.115Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,13 +22,25 @@
   ],
   "items": [
     {
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T08:56:39.000Z"
+    },
+    {
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T08:20:00.000Z"
+    },
+    {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T06:00:00.000Z"
     },
     {
-      "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
       "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T05:44:07.000Z"
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T14:20:01.000Z"
-    },
-    {
-      "title": "Zcash poll sees near-unanimous support for quantum security measures",
-      "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T13:43:40.000Z"
-    },
-    {
-      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-      "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T13:30:00.000Z"
     }
   ]
 }

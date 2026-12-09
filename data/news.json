@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:12:31.201Z",
+  "updatedAt": "2026-12-09T09:12:35.546Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 3
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "بازگشت سرمایه به ETFهای بیت‌کوین؛ فیدلیتی پیشتاز شد!",
+      "link": "https://ramzarz.news/news/bitcoin-etfs-632m-inflows/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-09T08:42:16.000Z"
+    },
     {
       "title": "نهنگ‌های بیت کوین مشغول انباشت سنگین؛ آیا فدرال رزرو چراغ سبز نشان می‌دهد؟",
       "link": "https://arzdigital.com/blog/bitcoin-accumulation-phase-whales-48000/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-long-term-holders-underwater/",
       "source": "رمزارز نیوز",
       "time": "2026-12-08T12:00:14.000Z"
-    },
-    {
-      "title": "یک ماینر بیت‌کوین تمام ذخایر خود را فروخت! پای هوش مصنوعی در میان است؟",
-      "link": "https://ramzarz.news/news/ionic-digital-bitcoin-sale/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-08T11:47:49.000Z"
     }
   ]
 }
