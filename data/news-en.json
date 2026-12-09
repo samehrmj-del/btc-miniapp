@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:12:33.082Z",
+  "updatedAt": "2026-12-09T12:12:35.975Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 29
+      "items": 30
     }
   ],
   "items": [
+    {
+      "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+      "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
+      "source": "Decrypt",
+      "time": "2026-12-09T12:06:00.000Z"
+    },
     {
       "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
       "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T17:01:59.000Z"
-    },
-    {
-      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-      "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T16:18:59.000Z"
     }
   ]
 }

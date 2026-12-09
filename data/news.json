@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:12:32.581Z",
+  "updatedAt": "2026-12-09T12:12:35.545Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 1
     }
   ],
   "items": [
+    {
+      "title": "هایپرلیکویید رکورد زد؛ اما چرا قیمت HYPE افت کرد؟",
+      "link": "https://ramzarz.news/news/hyperliquid-record-fees-hype-price-fall/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-09T11:45:30.000Z"
+    },
     {
       "title": "دردسر تازه صرافی کوکوین در اروپا؛ از بسته تحریمی روسیه تا دستور توقف فعالیت",
       "link": "https://ramzarz.news/news/kucoin-eu-sanctions-austria-halt/",
@@ -86,12 +92,6 @@
       "link": "https://ramzarz.news/news/hot-seat-fed-meeting-tomorrow-night/",
       "source": "رمزارز نیوز",
       "time": "2026-12-08T17:00:01.000Z"
-    },
-    {
-      "title": "مردم می‌توانند ارزهای خانگی خود را در بانک‌ها و صرافی‌ها ثبت کنند",
-      "link": "https://tejaratnews.com/%d9%85%d8%b1%d8%af%d9%85-%d9%85%db%8c%d8%aa%d9%88%d8%a7%d9%86%d9%86%d8%af-%d8%a7%d8%b1%d8%b2%d9%87%d8%a7%db%8c-%d8%ae%d8%a7%d9%86%da%af%db%8c-%d8%ae%d9%88%d8%af-%d8%b1%d8%a7-%d8%af%d8%b1",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-08T15:14:40.000Z"
     },
     {
       "title": "ظهور ۳ سیگنال که در کف‌های تاریخی بیت کوین دیده شده‌اند",
