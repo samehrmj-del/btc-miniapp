@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:12:37.422Z",
+  "updatedAt": "2026-12-09T22:12:36.468Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "source": "Decrypt",
+      "time": "2026-12-09T21:36:02.000Z"
+    },
+    {
+      "title": "Cypherpunk moves to shore up share price with reverse stock split",
+      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T21:19:34.000Z"
+    },
     {
       "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
       "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -124,22 +136,10 @@
       "time": "2026-12-09T13:40:05.000Z"
     },
     {
-      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "title": "Bitcoin’s race to post quantum and post AI: Will it upgrade in time?",
       "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T13:30:00.000Z"
-    },
-    {
-      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T13:30:00.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T13:24:23.000Z"
     }
   ]
 }
