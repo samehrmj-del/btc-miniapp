@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:12:31.414Z",
+  "updatedAt": "2026-12-09T03:45:46.959Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
+      "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T03:20:41.000Z"
+    },
     {
       "title": "Anthropic restricts frontier AI models from code-breaking research",
       "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
       "source": "Decrypt",
       "time": "2026-12-08T13:18:00.000Z"
-    },
-    {
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-      "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T12:33:11.000Z"
     }
   ]
 }
