@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:12:38.751Z",
+  "updatedAt": "2026-12-09T16:12:31.697Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,7 +22,13 @@
   ],
   "items": [
     {
-      "title": "Polymarket says funding commitments exceed target amid delay report",
+      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+      "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+      "source": "Decrypt",
+      "time": "2026-12-09T15:56:52.000Z"
+    },
+    {
+      "title": "Polymarket says secured funds and pledges top fundraising target",
       "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T14:41:15.000Z"
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T01:27:31.000Z"
-    },
-    {
-      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T23:35:03.000Z"
     }
   ]
 }
