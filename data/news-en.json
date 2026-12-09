@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:12:35.535Z",
+  "updatedAt": "2026-12-09T14:12:31.932Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,34 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 30
+      "items": 31
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+      "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+      "source": "Decrypt",
+      "time": "2026-12-09T13:40:05.000Z"
+    },
+    {
+      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T13:30:00.000Z"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T13:24:23.000Z"
+    },
+    {
+      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+      "source": "Decrypt",
+      "time": "2026-12-09T13:23:41.000Z"
+    },
     {
       "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
       "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
@@ -76,12 +100,6 @@
       "time": "2026-12-09T08:20:00.000Z"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T06:00:00.000Z"
-    },
-    {
       "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
       "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -122,24 +140,6 @@
       "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
       "source": "Decrypt",
       "time": "2026-12-08T20:36:02.000Z"
-    },
-    {
-      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T19:36:24.000Z"
-    },
-    {
-      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
-      "source": "Decrypt",
-      "time": "2026-12-08T19:16:03.000Z"
-    },
-    {
-      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T18:14:25.000Z"
     }
   ]
 }
