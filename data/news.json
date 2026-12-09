@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:11:09.496Z",
+  "updatedAt": "2026-12-09T07:12:31.549Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,22 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 3
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "گیم‌استاپ تمام بیت‌کوین‌هایش را با زیان فروخت؛ افت سهام پس از گزارش مالی",
+      "link": "https://ramzarz.news/news/gamestop-sells-all-bitcoin/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-09T06:59:27.000Z"
+    },
+    {
+      "title": "ورود ۶۳۲ میلیون دلار به ETFها؛ بیت‌کوین به ۵۰ هزار دلار نزدیک شد!",
+      "link": "https://ramzarz.news/news/bitcoin-etf-inflows-fed-decision/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-09T06:37:33.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ بیت‌ کوین در طولانی‌ترین بازار خرسی تاریخ و حمایت نهادهای بزرگ از امنیت کوانتومی!",
       "link": "https://ramzarz.news/news/crypto-tonight-btc-longest-bear-market-quantum/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/twenty-one-capital-bitcoin-purchase/",
       "source": "رمزارز نیوز",
       "time": "2026-12-08T10:04:26.000Z"
-    },
-    {
-      "title": "بهترین میم کوین های شبکه تون TON در سال ۲۰۲۷",
-      "link": "https://arzdigital.com/blog/best-ton-memecoins/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-08T09:50:55.000Z"
-    },
-    {
-      "title": "چهار چهره جدید در مسیر SEC و CFTC؛ تأثیر احتمالی بر مقررات کریپتو",
-      "link": "https://ramzarz.news/news/senate-advances-sec-cftc-crypto-nominees/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-08T09:41:43.000Z"
     }
   ]
 }
