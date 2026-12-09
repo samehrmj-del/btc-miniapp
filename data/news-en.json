@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:12:38.166Z",
+  "updatedAt": "2026-12-09T21:12:37.422Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T20:54:53.000Z"
+    },
+    {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "source": "Decrypt",
+      "time": "2026-12-09T20:46:04.000Z"
+    },
     {
       "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
       "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T13:24:23.000Z"
-    },
-    {
-      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-      "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
-      "source": "Decrypt",
-      "time": "2026-12-09T13:23:41.000Z"
-    },
-    {
-      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-      "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
-      "source": "Decrypt",
-      "time": "2026-12-09T13:02:58.000Z"
     }
   ]
 }
