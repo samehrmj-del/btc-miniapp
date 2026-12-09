@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:12:31.697Z",
+  "updatedAt": "2026-12-09T17:12:38.732Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T16:27:50.000Z"
+    },
+    {
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "source": "Decrypt",
+      "time": "2026-12-09T16:16:03.000Z"
+    },
     {
       "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
       "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T05:44:07.000Z"
-    },
-    {
-      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-      "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T03:20:41.000Z"
-    },
-    {
-      "title": "Anthropic restricts frontier AI models from code-breaking research",
-      "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T01:27:31.000Z"
     }
   ]
 }
