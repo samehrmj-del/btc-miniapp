@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:12:30.928Z",
+  "updatedAt": "2026-12-09T11:12:33.082Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T11:05:16.000Z"
+    },
+    {
+      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T10:51:03.000Z"
+    },
     {
       "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
       "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T16:18:59.000Z"
-    },
-    {
-      "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-      "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
-      "source": "Decrypt",
-      "time": "2026-12-08T16:17:19.000Z"
-    },
-    {
-      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-      "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T15:43:28.000Z"
     }
   ]
 }
