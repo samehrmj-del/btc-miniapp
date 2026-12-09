@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:52:04.207Z",
+  "updatedAt": "2026-12-09T19:12:37.446Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,40 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 31
+      "items": 32
     }
   ],
   "items": [
+    {
+      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "source": "Decrypt",
+      "time": "2026-12-09T19:10:07.000Z"
+    },
+    {
+      "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
+      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T19:05:45.000Z"
+    },
+    {
+      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+      "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T18:50:41.000Z"
+    },
+    {
+      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+      "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T18:21:30.000Z"
+    },
+    {
+      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+      "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
+      "source": "Decrypt",
+      "time": "2026-12-09T18:15:03.000Z"
+    },
     {
       "title": "Wall Street already has the customers crypto wants",
       "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -110,36 +140,6 @@
       "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
       "source": "Decrypt",
       "time": "2026-12-09T12:06:00.000Z"
-    },
-    {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T11:05:16.000Z"
-    },
-    {
-      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T10:51:03.000Z"
-    },
-    {
-      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T10:01:29.000Z"
-    },
-    {
-      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-      "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-      "source": "Decrypt",
-      "time": "2026-12-09T09:49:02.000Z"
-    },
-    {
-      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T08:56:39.000Z"
     }
   ]
 }
