@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:12:31.549Z",
+  "updatedAt": "2026-12-09T08:12:31.201Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 3
     }
   ],
   "items": [
+    {
+      "title": "نهنگ‌های بیت کوین مشغول انباشت سنگین؛ آیا فدرال رزرو چراغ سبز نشان می‌دهد؟",
+      "link": "https://arzdigital.com/blog/bitcoin-accumulation-phase-whales-48000/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-09T08:11:06.000Z"
+    },
+    {
+      "title": "افت قیمت بیت‌کوین زنگ خطر ریزش احتمالی طلا و سهام شد",
+      "link": "https://tejaratnews.com/%d8%a7%d9%81%d8%aa-%d9%82%db%8c%d9%85%d8%aa-%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%b2%d9%86%da%af-%d8%ae%d8%b7%d8%b1-%d8%b1%db%8c%d8%b2%d8%b4-%d8%a7%d8%ad%d8%aa%d9%85%d8%a7%d9%84",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-09T07:51:11.000Z"
+    },
+    {
+      "title": "سکون بیت‌کوین در آستانه اعلام نرخ بهره؛ بازار منتظر سیگنال فدرال رزرو",
+      "link": "https://ramzarz.news/news/bitcoin-fed-rate-decision/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-09T07:46:39.000Z"
+    },
     {
       "title": "گیم‌استاپ تمام بیت‌کوین‌هایش را با زیان فروخت؛ افت سهام پس از گزارش مالی",
       "link": "https://ramzarz.news/news/gamestop-sells-all-bitcoin/",
@@ -92,24 +110,6 @@
       "link": "https://ramzarz.news/news/ionic-digital-bitcoin-sale/",
       "source": "رمزارز نیوز",
       "time": "2026-12-08T11:47:49.000Z"
-    },
-    {
-      "title": "اجرت طلا چیست؟ فرمول محاسبه کارمزد ساخت طلا به‌همراه مثال",
-      "link": "https://arzdigital.com/blog/what-are-gold-making-charges/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-08T10:39:09.000Z"
-    },
-    {
-      "title": "زیان خریداران کوتاه‌مدت بیت‌کوین تشدید شد",
-      "link": "https://tejaratnews.com/%d8%b2%db%8c%d8%a7%d9%86-%d8%ae%d8%b1%db%8c%d8%af%d8%a7%d8%b1%d8%a7%d9%86-%da%a9%d9%88%d8%aa%d8%a7%d9%87%d9%85%d8%af%d8%aa-%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%aa%d8%b4",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-08T10:06:49.000Z"
-    },
-    {
-      "title": "خرید ۱۰ میلیون دلاری بیت‌کوین؛ توئنتی وان جایگاه سوم را حفظ کرد!",
-      "link": "https://ramzarz.news/news/twenty-one-capital-bitcoin-purchase/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-08T10:04:26.000Z"
     }
   ]
 }
