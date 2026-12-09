@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:12:31.932Z",
+  "updatedAt": "2026-12-09T15:12:38.751Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,6 +22,18 @@
   ],
   "items": [
     {
+      "title": "Polymarket says funding commitments exceed target amid delay report",
+      "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T14:41:15.000Z"
+    },
+    {
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T14:16:46.000Z"
+    },
+    {
       "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
       "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
       "source": "Decrypt",
@@ -30,6 +42,12 @@
     {
       "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
       "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T13:30:00.000Z"
+    },
+    {
+      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T13:30:00.000Z"
     },
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-08T23:35:03.000Z"
-    },
-    {
-      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-      "source": "Decrypt",
-      "time": "2026-12-08T21:46:03.000Z"
-    },
-    {
-      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-08T21:19:13.000Z"
-    },
-    {
-      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-      "source": "Decrypt",
-      "time": "2026-12-08T20:36:02.000Z"
     }
   ]
 }
