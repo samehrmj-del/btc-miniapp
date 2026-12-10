@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:12:36.775Z",
+  "updatedAt": "2026-12-10T06:12:32.475Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "قیمت بیت کوین و ارز‌های دیجیتال امروز پنجشنبه ۱۹ آذر ۱۴۰۵ + جدول",
+      "link": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%a8%db%8c%d8%aa-%da%a9%d9%88%db%8c%d9%86-%d9%88-%d8%a7%d8%b1%d8%b2%d9%87%d8%a7%db%8c-%d8%af%db%8c%d8%ac%db%8c%d8%aa%d8%a7%d9%84-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-76",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-10T05:55:39.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ کشیده شدن ترمز بیت‌ کوین در شب فدرال رزرو و انتظار بازار برای گزارش تورم فردا!",
       "link": "https://ramzarz.news/news/crypto-tonight-btc-fed-market-us-cpi/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-fed-rate-decision/",
       "source": "رمزارز نیوز",
       "time": "2026-12-09T07:46:39.000Z"
-    },
-    {
-      "title": "گیم‌استاپ تمام بیت‌کوین‌هایش را با زیان فروخت؛ افت سهام پس از گزارش مالی",
-      "link": "https://ramzarz.news/news/gamestop-sells-all-bitcoin/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-09T06:59:27.000Z"
     }
   ]
 }

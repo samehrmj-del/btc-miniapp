@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:12:32.906Z",
+  "updatedAt": "2026-12-10T06:12:52.693Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -16,11 +16,17 @@
     {
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
-      "ok": true,
-      "items": 32
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T06:00:00.000Z"
+    },
     {
       "title": "Hong Kong passes crypto tax break, courting funds and family offices",
       "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40,22 +46,10 @@
       "time": "2026-12-09T23:10:25.000Z"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T22:26:52.000Z"
-    },
-    {
       "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
       "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T22:23:37.000Z"
-    },
-    {
-      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-      "source": "Decrypt",
-      "time": "2026-12-09T21:36:02.000Z"
     },
     {
       "title": "Cypherpunk moves to shore up share price with reverse stock split",
@@ -68,30 +62,6 @@
       "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T20:54:53.000Z"
-    },
-    {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "source": "Decrypt",
-      "time": "2026-12-09T20:46:04.000Z"
-    },
-    {
-      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-      "source": "Decrypt",
-      "time": "2026-12-09T19:46:03.000Z"
-    },
-    {
-      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-      "source": "Decrypt",
-      "time": "2026-12-09T19:28:03.000Z"
-    },
-    {
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "source": "Decrypt",
-      "time": "2026-12-09T19:10:07.000Z"
     },
     {
       "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
@@ -112,22 +82,10 @@
       "time": "2026-12-09T18:21:30.000Z"
     },
     {
-      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-      "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-      "source": "Decrypt",
-      "time": "2026-12-09T18:15:03.000Z"
-    },
-    {
       "title": "Wall Street already has the customers crypto wants",
       "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T17:21:03.000Z"
-    },
-    {
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "source": "Decrypt",
-      "time": "2026-12-09T17:19:04.000Z"
     },
     {
       "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
@@ -136,10 +94,52 @@
       "time": "2026-12-09T16:27:50.000Z"
     },
     {
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "source": "Decrypt",
-      "time": "2026-12-09T16:16:03.000Z"
+      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T14:41:15.000Z"
+    },
+    {
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T14:16:46.000Z"
+    },
+    {
+      "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+      "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T13:30:00.000Z"
+    },
+    {
+      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T13:30:00.000Z"
+    },
+    {
+      "title": "AI anxiety and housing costs push young US adults toward speculation",
+      "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T12:59:48.000Z"
+    },
+    {
+      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T11:05:16.000Z"
+    },
+    {
+      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T10:51:03.000Z"
+    },
+    {
+      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T10:01:29.000Z"
     }
   ]
 }
