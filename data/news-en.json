@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:12:37.644Z",
+  "updatedAt": "2026-12-10T18:12:33.083Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,28 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 29
+      "items": 30
     }
   ],
   "items": [
+    {
+      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+      "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T17:56:41.000Z"
+    },
+    {
+      "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+      "source": "Decrypt",
+      "time": "2026-12-10T17:46:30.000Z"
+    },
+    {
+      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T17:30:39.000Z"
+    },
     {
       "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T22:23:37.000Z"
-    },
-    {
-      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-      "source": "Decrypt",
-      "time": "2026-12-09T21:36:02.000Z"
-    },
-    {
-      "title": "Cypherpunk moves to shore up share price with reverse stock split",
-      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T21:19:34.000Z"
-    },
-    {
-      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T20:54:53.000Z"
     }
   ]
 }
