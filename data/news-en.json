@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:12:33.740Z",
+  "updatedAt": "2026-12-10T17:12:37.644Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 30
+      "items": 29
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T16:45:07.000Z"
+    },
+    {
+      "title": "Aptos Labs names new CTO to lead post-quantum push",
+      "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T16:30:00.000Z"
+    },
     {
       "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
       "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T20:54:53.000Z"
-    },
-    {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "source": "Decrypt",
-      "time": "2026-12-09T20:46:04.000Z"
-    },
-    {
-      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-      "source": "Decrypt",
-      "time": "2026-12-09T19:46:03.000Z"
     }
   ]
 }
