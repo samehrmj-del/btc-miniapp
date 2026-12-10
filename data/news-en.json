@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:12:41.386Z",
+  "updatedAt": "2026-12-10T03:12:32.906Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T03:03:46.000Z"
+    },
     {
       "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
       "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
       "source": "Decrypt",
       "time": "2026-12-09T16:16:03.000Z"
-    },
-    {
-      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-      "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-      "source": "Decrypt",
-      "time": "2026-12-09T15:56:52.000Z"
     }
   ]
 }
