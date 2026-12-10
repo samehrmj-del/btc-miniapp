@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:12:34.817Z",
+  "updatedAt": "2026-12-10T12:12:36.477Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 31
+      "items": 30
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+      "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T11:34:16.000Z"
+    },
+    {
+      "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+      "link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T11:11:15.000Z"
+    },
     {
       "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
       "link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
       "source": "Decrypt",
       "time": "2026-12-09T18:15:03.000Z"
-    },
-    {
-      "title": "Wall Street already has the customers crypto wants",
-      "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T17:21:03.000Z"
-    },
-    {
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "source": "Decrypt",
-      "time": "2026-12-09T17:19:04.000Z"
     }
   ]
 }
