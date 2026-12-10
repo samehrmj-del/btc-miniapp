@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:12:33.331Z",
+  "updatedAt": "2026-12-10T00:12:39.069Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
+      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-09T23:10:25.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-09T14:41:15.000Z"
-    },
-    {
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T14:16:46.000Z"
     }
   ]
 }
