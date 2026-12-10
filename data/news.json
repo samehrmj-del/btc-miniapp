@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:12:32.426Z",
+  "updatedAt": "2026-12-10T19:12:37.818Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "بهترین پروژه های سولانا در سال ۲۰۲۷",
+      "link": "https://arzdigital.com/blog/solana-projects/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-10T18:33:24.000Z"
+    },
     {
       "title": "ویتالیک بوترین: آخرین ارتقای هش اتریوم برای حدود یک قرن ثابت می‌ماند!",
       "link": "https://ramzarz.news/news/vitalik-ethereum-final-hash-upgrade/",
@@ -104,12 +110,6 @@
       "link": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%a8%db%8c%d8%aa-%da%a9%d9%88%db%8c%d9%86-%d9%88-%d8%a7%d8%b1%d8%b2%d9%87%d8%a7%db%8c-%d8%af%db%8c%d8%ac%db%8c%d8%aa%d8%a7%d9%84-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-76",
       "source": "تجارت‌نیوز",
       "time": "2026-12-10T05:55:39.000Z"
-    },
-    {
-      "title": "شب‌نامه کریپتو؛ کشیده شدن ترمز بیت‌ کوین در شب فدرال رزرو و انتظار بازار برای گزارش تورم فردا!",
-      "link": "https://ramzarz.news/news/crypto-tonight-btc-fed-market-us-cpi/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-09T20:14:13.000Z"
     }
   ]
 }
