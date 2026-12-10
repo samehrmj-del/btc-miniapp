@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:12:37.777Z",
+  "updatedAt": "2026-12-10T11:12:34.817Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 32
+      "items": 31
     }
   ],
   "items": [
+    {
+      "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+      "link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T10:26:36.000Z"
+    },
     {
       "title": "EU Council and Parliament reach agreement on digital euro rules",
       "link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
       "source": "Decrypt",
       "time": "2026-12-09T17:19:04.000Z"
-    },
-    {
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-09T16:27:50.000Z"
     }
   ]
 }
