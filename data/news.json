@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:12:34.748Z",
+  "updatedAt": "2026-12-10T15:12:33.484Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "نقشه‌راه ۳ ساله بیت کوین از نگاه تحلیلگری که سقوط اخیر را پیش‌بینی کرده بود",
+      "link": "https://arzdigital.com/blog/bitcoin-40k-investor-three-year-outlook/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-10T14:46:27.000Z"
+    },
     {
       "title": "پس از هک ۶.۳ میلیارد دلاری؛ بایننس لپ‌تاپ کارکنان را محدود کرد",
       "link": "https://ramzarz.news/news/binance-staff-device-restrictions-october-hack/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/fed-rate-hike-bitcoin-ethereum/",
       "source": "رمزارز نیوز",
       "time": "2026-12-09T19:17:04.000Z"
-    },
-    {
-      "title": "بهترین کیف پول‌های مونرو (XMR) در سال ۲۰۲۷",
-      "link": "https://arzdigital.com/blog/best-monero-wallets/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-09T13:51:38.000Z"
     }
   ]
 }

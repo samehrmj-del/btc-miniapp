@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:12:35.155Z",
+  "updatedAt": "2026-12-10T15:12:33.740Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+      "source": "Decrypt",
+      "time": "2026-12-10T14:11:40.000Z"
+    },
     {
       "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
       "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
       "source": "Decrypt",
       "time": "2026-12-09T19:46:03.000Z"
-    },
-    {
-      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-      "source": "Decrypt",
-      "time": "2026-12-09T19:28:03.000Z"
     }
   ]
 }
