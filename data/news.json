@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:12:34.732Z",
+  "updatedAt": "2026-12-10T07:35:55.699Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "اتریوم ۴ درصد جهش کرد؛ آیا قیمت به ۱۶۰۰ دلار بازمی‌گردد؟",
+      "link": "https://ramzarz.news/news/ethereum-price-quantum-security-1600/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-10T07:17:05.000Z"
+    },
     {
       "title": "بیت‌کوین زیر ۴۹ هزار دلار ماند؛ ورود ۸۰۹ میلیون دلار به ETFها کافی نبود؟",
       "link": "https://ramzarz.news/news/bitcoin-price-cpi-etf-inflows/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/bitcoin-accumulation-phase-whales-48000/",
       "source": "ارزدیجیتال",
       "time": "2026-12-09T08:11:06.000Z"
-    },
-    {
-      "title": "سکون بیت‌کوین در آستانه اعلام نرخ بهره؛ بازار منتظر سیگنال فدرال رزرو",
-      "link": "https://ramzarz.news/news/bitcoin-fed-rate-decision/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-09T07:46:39.000Z"
     }
   ]
 }
