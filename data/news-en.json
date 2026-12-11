@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:12:32.509Z",
+  "updatedAt": "2026-12-11T22:12:55.053Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -16,13 +16,31 @@
     {
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
-      "ok": true,
-      "items": 27
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   ],
   "items": [
     {
-      "title": "Ledger finds seven more apps affected by private key vulnerability",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T21:57:21.000Z"
+    },
+    {
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T21:52:25.000Z"
+    },
+    {
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T21:32:38.000Z"
+    },
+    {
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
       "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-11T19:59:39.000Z"
@@ -38,24 +56,6 @@
       "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-11T17:05:44.000Z"
-    },
-    {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "source": "Decrypt",
-      "time": "2026-12-11T15:03:37.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-11T13:38:21.000Z"
-    },
-    {
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "source": "Decrypt",
-      "time": "2026-12-11T13:33:44.000Z"
     },
     {
       "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
@@ -76,12 +76,6 @@
       "time": "2026-12-11T11:52:08.000Z"
     },
     {
-      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-      "source": "Decrypt",
-      "time": "2026-12-11T11:35:15.000Z"
-    },
-    {
       "title": "THORChain proposal offers nodes a way to turn away illicit funds",
       "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -92,12 +86,6 @@
       "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-11T10:02:35.000Z"
-    },
-    {
-      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-      "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-      "source": "Decrypt",
-      "time": "2026-12-11T10:01:56.000Z"
     },
     {
       "title": "Washington state judge rules Coinbase staking is not a security",
@@ -140,6 +128,18 @@
       "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-10T23:16:48.000Z"
+    },
+    {
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T21:29:16.000Z"
+    },
+    {
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-10T21:14:54.000Z"
     }
   ]
 }
