@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:12:34.671Z",
+  "updatedAt": "2026-12-11T14:12:35.862Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T13:38:21.000Z"
+    },
+    {
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "source": "Decrypt",
+      "time": "2026-12-11T13:33:44.000Z"
+    },
+    {
+      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T13:15:00.000Z"
+    },
     {
       "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
       "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -68,12 +86,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-11T07:58:36.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-11T06:00:00.000Z"
     },
     {
       "title": "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -128,18 +140,6 @@
       "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
       "source": "Decrypt",
       "time": "2026-12-10T19:46:03.000Z"
-    },
-    {
-      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T19:01:26.000Z"
-    },
-    {
-      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-      "source": "Decrypt",
-      "time": "2026-12-10T18:36:04.000Z"
     }
   ]
 }
