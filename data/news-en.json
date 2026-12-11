@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:12:31.598Z",
+  "updatedAt": "2026-12-11T12:12:35.437Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T11:52:08.000Z"
+    },
+    {
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "source": "Decrypt",
+      "time": "2026-12-11T11:35:15.000Z"
+    },
+    {
+      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+      "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T11:08:00.000Z"
+    },
     {
       "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
       "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-10T17:56:41.000Z"
-    },
-    {
-      "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-      "source": "Decrypt",
-      "time": "2026-12-10T17:46:30.000Z"
-    },
-    {
-      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T17:30:39.000Z"
-    },
-    {
-      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T16:45:07.000Z"
     }
   ]
 }
