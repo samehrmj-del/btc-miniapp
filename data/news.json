@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:12:34.917Z",
+  "updatedAt": "2026-12-11T13:12:34.514Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "هشدار لجر به کاربران بیت‌کوین؛ این حساب‌ها را فوراً جابه‌جا کنید",
+      "link": "https://ramzarz.news/news/ledger-taproot-bitcoin-security-alert/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-11T13:00:23.000Z"
+    },
+    {
+      "title": "ادعای پیروزی جاستین سان در دادگاه با واکنش تند مدیر ورلد لیبرتی روبه‌رو شد",
+      "link": "https://ramzarz.news/news/justin-sun-wlfi-legal-costs-dispute/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-11T12:38:27.000Z"
+    },
     {
       "title": "افت بیت‌کوین به زیر ۴۷ هزار دلار؛ موج فروش وال‌استریت به آسیا رسید",
       "link": "https://ramzarz.news/news/bitcoin-below-47000-wall-street-selloff/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/tether-invests-in-ethena-ena/",
       "source": "رمزارز نیوز",
       "time": "2026-12-10T08:15:11.000Z"
-    },
-    {
-      "title": "اتریوم ۴ درصد جهش کرد؛ آیا قیمت به ۱۶۰۰ دلار بازمی‌گردد؟",
-      "link": "https://ramzarz.news/news/ethereum-price-quantum-security-1600/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-10T07:17:05.000Z"
-    },
-    {
-      "title": "بیت‌کوین زیر ۴۹ هزار دلار ماند؛ ورود ۸۰۹ میلیون دلار به ETFها کافی نبود؟",
-      "link": "https://ramzarz.news/news/bitcoin-price-cpi-etf-inflows/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-10T06:42:32.000Z"
     }
   ]
 }
