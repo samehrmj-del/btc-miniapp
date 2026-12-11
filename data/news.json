@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:12:33.966Z",
+  "updatedAt": "2026-12-11T10:12:33.249Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,22 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 1
     }
   ],
   "items": [
+    {
+      "title": "موج جهانی حملات سایبری با هوش مصنوعی؛ آیا دارایی‌های ما در خطرند؟",
+      "link": "https://arzdigital.com/blog/ai-cyberattacks-global-financial-security/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-11T09:51:16.000Z"
+    },
+    {
+      "title": "صندوق جدید بیت‌کوین در ۳۰ دقیقه سقوط کرد",
+      "link": "https://tejaratnews.com/%d8%b5%d9%86%d8%af%d9%88%d9%82-%d8%ac%d8%af%db%8c%d8%af-%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%af%d8%b1-%db%b3%db%b0-%d8%af%d9%82%db%8c%d9%82%d9%87-%d8%b3%d9%82%d9%88%d8%b7-%da%a9",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-11T09:32:00.000Z"
+    },
     {
       "title": "بهترین پروژه های سولانا در سال ۲۰۲۷",
       "link": "https://arzdigital.com/blog/solana-projects/",
@@ -56,18 +68,6 @@
       "link": "https://arzdigital.com/blog/bitcoin-bear-market-bottom-price-prediction-2027/",
       "source": "ارزدیجیتال",
       "time": "2026-12-10T10:30:00.000Z"
-    },
-    {
-      "title": "موافقت موسسات اتحادیه اروپا با چارچوب حقوقی یوروی دیجیتال",
-      "link": "https://tejaratnews.com/%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%aa-%d9%85%d9%88%d8%b3%d8%b3%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af%db%8c%d9%87-%d8%a7%d8%b1%d9%88%d9%be%d8%a7-%d8%a8%d8%a7-%da%86%d8%a7%d8%b1%da%86%d9%88%d8%a8",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-10T10:04:06.000Z"
-    },
-    {
-      "title": "مسیر بعدی قیمت بیت‌کوین شناسایی شد",
-      "link": "https://tejaratnews.com/%d9%85%d8%b3%db%8c%d8%b1-%d8%a8%d8%b9%d8%af%db%8c-%d9%82%db%8c%d9%85%d8%aa-%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%b4%d9%86%d8%a7%d8%b3%d8%a7%db%8c%db%8c-%d8%b4%d8%af",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-10T10:00:47.000Z"
     },
     {
       "title": "خرید میلیارد دلاری نهنگ‌های بیت‌کوین در آستانه داده تورم آمریکا",
