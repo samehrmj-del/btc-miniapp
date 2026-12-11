@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:12:33.751Z",
+  "updatedAt": "2026-12-11T01:12:35.250Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T00:55:47.000Z"
+    },
+    {
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-11T00:11:47.000Z"
+    },
     {
       "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
       "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-10T12:49:50.000Z"
-    },
-    {
-      "title": "US bill targets anonymous access to foreign AI hacking tools",
-      "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T12:06:40.000Z"
-    },
-    {
-      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-      "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T11:34:16.000Z"
     }
   ]
 }
