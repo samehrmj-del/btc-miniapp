@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:12:53.702Z",
+  "updatedAt": "2026-12-11T11:12:31.598Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -16,8 +16,8 @@
     {
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "items": 28
     }
   ],
   "items": [
@@ -26,6 +26,12 @@
       "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-11T10:02:35.000Z"
+    },
+    {
+      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "source": "Decrypt",
+      "time": "2026-12-11T10:01:56.000Z"
     },
     {
       "title": "Washington state judge rules Coinbase staking is not a security",
@@ -94,16 +100,34 @@
       "time": "2026-12-10T20:52:35.000Z"
     },
     {
+      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+      "source": "Decrypt",
+      "time": "2026-12-10T19:46:03.000Z"
+    },
+    {
       "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
       "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-10T19:01:26.000Z"
     },
     {
+      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+      "source": "Decrypt",
+      "time": "2026-12-10T18:36:04.000Z"
+    },
+    {
       "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
       "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-10T17:56:41.000Z"
+    },
+    {
+      "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+      "source": "Decrypt",
+      "time": "2026-12-10T17:46:30.000Z"
     },
     {
       "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
@@ -116,30 +140,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-10T16:45:07.000Z"
-    },
-    {
-      "title": "Aptos Labs names new CTO to lead post-quantum push",
-      "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T16:30:00.000Z"
-    },
-    {
-      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T13:20:33.000Z"
-    },
-    {
-      "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
-      "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T12:49:50.000Z"
-    },
-    {
-      "title": "US bill targets anonymous access to foreign AI hacking tools",
-      "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-10T12:06:40.000Z"
     }
   ]
 }
