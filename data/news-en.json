@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:12:35.862Z",
+  "updatedAt": "2026-12-11T15:12:34.363Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "source": "Decrypt",
+      "time": "2026-12-11T15:03:37.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-10T20:52:35.000Z"
-    },
-    {
-      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-      "source": "Decrypt",
-      "time": "2026-12-10T19:46:03.000Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:12:35.349Z",
+  "updatedAt": "2026-12-11T15:12:33.896Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "پیشنهاد تازه برای سریع‌تر شدن سپر اتریوم در برابر تهدیدهای کوانتومی",
+      "link": "https://ramzarz.news/news/ethereum-shake256-384-quantum-security/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-11T14:30:01.000Z"
+    },
     {
       "title": "معمای هویت ساتوشی؛ دیوید شوارتز به گمانه‌زنی‌ها پاسخ داد!",
       "link": "https://ramzarz.news/news/david-schwartz-satoshi-nakamoto-theory/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-whale-buying-before-cpi/",
       "source": "رمزارز نیوز",
       "time": "2026-12-10T09:39:20.000Z"
-    },
-    {
-      "title": "افزایش نرخ بهره و جدال تازه ترامپ با فدرال رزرو",
-      "link": "https://ramzarz.news/news/trump-fed-rate-hike-bitcoin-50000/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-10T08:43:04.000Z"
     }
   ]
 }
