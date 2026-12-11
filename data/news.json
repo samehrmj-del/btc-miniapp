@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:12:33.896Z",
+  "updatedAt": "2026-12-11T16:12:33.044Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "بهترین استخرهای استخراج بیت کوین (آپدیت ۲۰۲۷)",
+      "link": "https://arzdigital.com/blog/the-best-bitcoin-mining-pools/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-11T15:20:39.000Z"
+    },
     {
       "title": "پیشنهاد تازه برای سریع‌تر شدن سپر اتریوم در برابر تهدیدهای کوانتومی",
       "link": "https://ramzarz.news/news/ethereum-shake256-384-quantum-security/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/bitcoin-bear-market-bottom-price-prediction-2027/",
       "source": "ارزدیجیتال",
       "time": "2026-12-10T10:30:00.000Z"
-    },
-    {
-      "title": "خرید میلیارد دلاری نهنگ‌های بیت‌کوین در آستانه داده تورم آمریکا",
-      "link": "https://ramzarz.news/news/bitcoin-whale-buying-before-cpi/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-10T09:39:20.000Z"
     }
   ]
 }
