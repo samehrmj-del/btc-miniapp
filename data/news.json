@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:12:33.044Z",
+  "updatedAt": "2026-12-11T20:12:32.081Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "شب‌نامه کریپتو؛ درجا زدن بیت‌ کوین در ۴۶ هزار دلار و باگ در نسخه‌ قدیمی لجر!",
+      "link": "https://ramzarz.news/news/crypto-tonight-btc-46k-bug-ledger/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-11T19:30:29.000Z"
+    },
     {
       "title": "بهترین استخرهای استخراج بیت کوین (آپدیت ۲۰۲۷)",
       "link": "https://arzdigital.com/blog/the-best-bitcoin-mining-pools/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-quantum-migration-cost/",
       "source": "رمزارز نیوز",
       "time": "2026-12-10T11:30:03.000Z"
-    },
-    {
-      "title": "پیش‌بینی بیترو از کف قیمت بیت کوین و سرنوشت آن در ماه‌های آینده",
-      "link": "https://arzdigital.com/blog/bitcoin-bear-market-bottom-price-prediction-2027/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-10T10:30:00.000Z"
     }
   ]
 }
