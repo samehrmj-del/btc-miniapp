@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:12:34.216Z",
+  "updatedAt": "2026-12-12T14:12:33.844Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,6 +22,12 @@
   ],
   "items": [
     {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-12T13:19:00.000Z"
+    },
+    {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -38,12 +44,6 @@
       "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-12T06:44:00.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-11T21:57:21.000Z"
     },
     {
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
