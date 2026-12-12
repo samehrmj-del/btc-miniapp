@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:12:32.081Z",
+  "updatedAt": "2026-12-12T06:12:32.312Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "آخرین وضعیت بازار رمزارزها در جهان / سپر دفاعی جدید بیت‌کوین در برابر حملات کوانتومی",
+      "link": "https://tejaratnews.com/%d8%b3%d9%be%d8%b1-%d8%af%d9%81%d8%a7%d8%b9%db%8c-%d8%ac%d8%af%db%8c%d8%af-%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%af%d8%b1-%d8%a8%d8%b1%d8%a7%d8%a8%d8%b1-%d8%ad%d9%85%d9%84%d8%a7",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-12T05:28:07.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ درجا زدن بیت‌ کوین در ۴۶ هزار دلار و باگ در نسخه‌ قدیمی لجر!",
       "link": "https://ramzarz.news/news/crypto-tonight-btc-46k-bug-ledger/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/binance-staff-device-restrictions-october-hack/",
       "source": "رمزارز نیوز",
       "time": "2026-12-10T13:30:20.000Z"
-    },
-    {
-      "title": "مهاجرت بیت‌کوین به عصر کوانتوم؛ چرا جابه‌جایی ۰.۴ درصد عرضه می‌تواند ماه‌ها طول بکشد؟",
-      "link": "https://ramzarz.news/news/bitcoin-quantum-migration-cost/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-10T11:30:03.000Z"
     }
   ]
 }
