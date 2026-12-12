@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:12:32.699Z",
+  "updatedAt": "2026-12-12T12:12:33.663Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 1
     }
   ],
   "items": [
+    {
+      "title": "بهترین ارزهای دیپین (DePIN) در سال ۲۰۲۷؛ کدام پروژه‌ها آینده‌ بهتری دارند؟",
+      "link": "https://arzdigital.com/blog/best-depin-crypto-projects/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-12T12:11:04.000Z"
+    },
+    {
+      "title": "جهش ۱۲ درصدی قیمت پای نتورک در یک روز؛ مسیر بعدی قیمت کجاست؟",
+      "link": "https://ramzarz.news/news/pi-network-price-rally-piverify/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-12T12:00:57.000Z"
+    },
+    {
+      "title": "ریپل ۵۸ درصد ریخت؛ آیا رالی بابانوئل می‌تواند XRP را نجات دهد؟",
+      "link": "https://ramzarz.news/news/xrp-santa-rally-2026/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-12T11:10:41.000Z"
+    },
     {
       "title": "صرافی کوینکس چیست؟ آخرین وضعیت فعالیت و برداشت دارایی‌ها (آپدیت ۲۰۲۷)",
       "link": "https://arzdigital.com/blog/coinex-crypto-exchange-tutorial/",
@@ -92,24 +110,6 @@
       "link": "https://ramzarz.news/news/ethereum-shake256-384-quantum-security/",
       "source": "رمزارز نیوز",
       "time": "2026-12-11T14:30:01.000Z"
-    },
-    {
-      "title": "معمای هویت ساتوشی؛ دیوید شوارتز به گمانه‌زنی‌ها پاسخ داد!",
-      "link": "https://ramzarz.news/news/david-schwartz-satoshi-nakamoto-theory/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-11T13:30:33.000Z"
-    },
-    {
-      "title": "پیش‌بینی گری اسکیل از ارزهای دیجیتال آینده‌دار و ترندهای مهم ۲۰۲۷",
-      "link": "https://arzdigital.com/blog/grayscale-crypto-outlook-2027/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-11T13:30:00.000Z"
-    },
-    {
-      "title": "هشدار لجر به کاربران بیت‌کوین؛ این حساب‌ها را فوراً جابه‌جا کنید",
-      "link": "https://ramzarz.news/news/ledger-taproot-bitcoin-security-alert/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-11T13:00:23.000Z"
     }
   ]
 }
