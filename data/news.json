@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:12:38.237Z",
+  "updatedAt": "2026-12-12T11:12:32.699Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "صرافی کوینکس چیست؟ آخرین وضعیت فعالیت و برداشت دارایی‌ها (آپدیت ۲۰۲۷)",
+      "link": "https://arzdigital.com/blog/coinex-crypto-exchange-tutorial/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-12T10:19:16.000Z"
+    },
     {
       "title": "انتقال ۱۵۰ بیت‌کوین از کیف پول ترامپ مدیا به بایننس؛ فروش در راه است؟",
       "link": "https://ramzarz.news/news/trump-media-bitcoin-binance-transfer/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/ledger-taproot-bitcoin-security-alert/",
       "source": "رمزارز نیوز",
       "time": "2026-12-11T13:00:23.000Z"
-    },
-    {
-      "title": "موج جهانی حملات سایبری با هوش مصنوعی؛ آیا دارایی‌های ما در خطرند؟",
-      "link": "https://arzdigital.com/blog/ai-cyberattacks-global-financial-security/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-11T09:51:16.000Z"
     }
   ]
 }
