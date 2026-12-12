@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:12:33.663Z",
+  "updatedAt": "2026-12-12T13:12:31.517Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "بهترین ارزهای دیجیتال زیر یک دلار برای خرید و سرمایه گذاری در ۲۰۲۷",
+      "link": "https://arzdigital.com/blog/cryptos-that-you-can-buy-with-less-than-1/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-12T12:15:00.000Z"
+    },
     {
       "title": "بهترین ارزهای دیپین (DePIN) در سال ۲۰۲۷؛ کدام پروژه‌ها آینده‌ بهتری دارند؟",
       "link": "https://arzdigital.com/blog/best-depin-crypto-projects/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/the-best-bitcoin-mining-pools/",
       "source": "ارزدیجیتال",
       "time": "2026-12-11T15:20:39.000Z"
-    },
-    {
-      "title": "پیشنهاد تازه برای سریع‌تر شدن سپر اتریوم در برابر تهدیدهای کوانتومی",
-      "link": "https://ramzarz.news/news/ethereum-shake256-384-quantum-security/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-11T14:30:01.000Z"
     }
   ]
 }
