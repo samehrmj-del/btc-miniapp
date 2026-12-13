@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:12:31.211Z",
+  "updatedAt": "2026-12-13T08:12:31.674Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "صف خروج از استیکینگ اتریوم به ۲.۲ میلیارد دلار رسید؛ انتظار ۲۷ روزه اعتبارسنج‌ها",
+      "link": "https://ramzarz.news/news/ethereum-staking-exit/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-13T08:05:50.000Z"
+    },
+    {
+      "title": "سختی استخراج بیت‌کوین ۷.۱۸ درصد افت کرد؛ نفس تازه برای ماینرها",
+      "link": "https://ramzarz.news/news/bitcoin-mining-difficulty-drops-718-percent/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-13T07:42:38.000Z"
+    },
+    {
+      "title": "آینده هارمونی؛ پیش بینی قیمت ارز ONE از ۲۰۲۷ تا ۲۰۵۰",
+      "link": "https://arzdigital.com/blog/harmony-future-price-prediction/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-13T07:27:15.000Z"
+    },
     {
       "title": "فشار سنگین به فروشندگان بیت‌کوین؛ نزدیک ۸ هزار بیت‌کوین در بایننس لیکویید شد",
       "link": "https://ramzarz.news/news/bitcoin-short-liquidations-binance/",
@@ -92,24 +110,6 @@
       "link": "https://ramzarz.news/news/scaramucci-bitcoin-price-low-30k/",
       "source": "رمزارز نیوز",
       "time": "2026-12-12T09:45:15.000Z"
-    },
-    {
-      "title": "بهترین ارزهای دیجیتال برای سرمایه گذاری در سال ۲۰۲۷؛ از بیت‌کوین تا فلزات دیجیتال",
-      "link": "https://ramzarz.news/best-cryptocurrencies-to-invest/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-12T09:04:36.000Z"
-    },
-    {
-      "title": "کف بازار خرسی بیت کوین کجاست؟ تحلیل تأثیر ETFها، نرخ بهره و شاخص دلار",
-      "link": "https://arzdigital.com/blog/bitcoin-price-weekly-analysis-40000-support/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-12T07:50:13.000Z"
-    },
-    {
-      "title": "باگ قدیمی در کیف پول لجر؛ ۱,۲۱۱ بیت‌کوین در معرض خطر احتمالی قرار گرفت",
-      "link": "https://ramzarz.news/news/ledger-bitcoin-taproot-bug/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-12T07:39:31.000Z"
     }
   ]
 }
