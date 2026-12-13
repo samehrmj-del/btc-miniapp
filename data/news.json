@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:12:34.817Z",
+  "updatedAt": "2026-12-13T15:55:33.292Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "تقاطع مرگ در صندوق بیت‌کوین بلک‌راک؛ ریزش ۳۰ درصدی تکرار می‌شود؟",
+      "link": "https://ramzarz.news/news/blackrock-bitcoin-etf-second-death-cross/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-13T15:30:29.000Z"
+    },
     {
       "title": "باج‌خواهی ۸۰ میلیون دلاری از Nestlé؛ هکرها بیت‌کوین یا مونرو می‌خواهند",
       "link": "https://ramzarz.news/news/nestle-bitcoin-monero-ransom/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/arthur-hayes-doubles-crypto-bets-fed-buying/",
       "source": "رمزارز نیوز",
       "time": "2026-12-12T15:30:48.000Z"
-    },
-    {
-      "title": "متامسک سرویس استیکینگ خود را می‌بندد؛ دارندگان اتریوم چه کنند؟",
-      "link": "https://ramzarz.news/news/metamask-ends-ethereum-staking/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-12T13:41:09.000Z"
     }
   ]
 }
