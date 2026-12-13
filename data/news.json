@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:12:31.674Z",
+  "updatedAt": "2026-12-13T09:12:38.257Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "نهنگ سودده دوباره علیه بیت‌کوین شرط بست؛ آیا قیمت BTC به دردسر می‌افتد؟",
+      "link": "https://ramzarz.news/news/bitcoin-whale-short-position/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-13T08:55:43.000Z"
+    },
     {
       "title": "صف خروج از استیکینگ اتریوم به ۲.۲ میلیارد دلار رسید؛ انتظار ۲۷ روزه اعتبارسنج‌ها",
       "link": "https://ramzarz.news/news/ethereum-staking-exit/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/trump-media-bitcoin-binance-transfer/",
       "source": "رمزارز نیوز",
       "time": "2026-12-12T10:00:00.000Z"
-    },
-    {
-      "title": "هشدار سرمایه‌گذار باسابقه: بیت‌کوین ممکن است به محدوده ۳۰ هزار دلار برسد",
-      "link": "https://ramzarz.news/news/scaramucci-bitcoin-price-low-30k/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-12T09:45:15.000Z"
     }
   ]
 }
