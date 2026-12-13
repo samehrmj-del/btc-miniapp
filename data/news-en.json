@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:12:39.003Z",
+  "updatedAt": "2026-12-13T15:12:35.328Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "source": "Decrypt",
+      "time": "2026-12-13T15:01:03.000Z"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-13T14:25:00.000Z"
+    },
     {
       "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
       "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -44,12 +56,6 @@
       "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
       "source": "Decrypt",
       "time": "2026-12-12T15:01:03.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-12T13:19:00.000Z"
     },
     {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
       "source": "Decrypt",
       "time": "2026-12-11T11:35:15.000Z"
-    },
-    {
-      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-      "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-11T11:08:00.000Z"
     }
   ]
 }
