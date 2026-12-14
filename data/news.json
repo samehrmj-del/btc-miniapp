@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:12:32.089Z",
+  "updatedAt": "2026-12-14T08:12:37.353Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,22 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 3
+      "items": 4
     }
   ],
   "items": [
+    {
+      "title": "آرامش بیت‌کوین دوام می‌آورد؟ ۵ رویداد مهم این هفته در کمین بازار",
+      "link": "https://ramzarz.news/news/bitcoin-five-market-events-december-14-18/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-14T07:41:45.000Z"
+    },
+    {
+      "title": "آیا بیت‌ کوین مرده است؟",
+      "link": "https://tejaratnews.com/%d8%a2%db%8c%d8%a7-%d8%a8%db%8c%d8%aa-%da%a9%d9%88%db%8c%d9%86-%d9%85%d8%b1%d8%af%d9%87-%d8%a7%d8%b3%d8%aa%d8%9f",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-14T07:30:40.000Z"
+    },
     {
       "title": "نشانه‌های کف بیت کوین در سال ۲۰۱۸ برگشتند؛ چرا نباید منتظر جهش فوری بود؟",
       "link": "https://ramzarz.news/news/bitcoin-2018-bottom-signals-wallet-risks/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-mining-difficulty-drops-718-percent/",
       "source": "رمزارز نیوز",
       "time": "2026-12-13T07:42:38.000Z"
-    },
-    {
-      "title": "آینده هارمونی؛ پیش بینی قیمت ارز ONE از ۲۰۲۷ تا ۲۰۵۰",
-      "link": "https://arzdigital.com/blog/harmony-future-price-prediction/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-13T07:27:15.000Z"
-    },
-    {
-      "title": "فشار سنگین به فروشندگان بیت‌کوین؛ نزدیک ۸ هزار بیت‌کوین در بایننس لیکویید شد",
-      "link": "https://ramzarz.news/news/bitcoin-short-liquidations-binance/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-13T06:52:44.000Z"
     }
   ]
 }
