@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:12:32.029Z",
+  "updatedAt": "2026-12-14T18:12:33.019Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,28 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 27
+      "items": 28
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+      "source": "Decrypt",
+      "time": "2026-12-14T17:46:03.000Z"
+    },
+    {
+      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+      "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-14T17:27:42.000Z"
+    },
+    {
+      "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
+      "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
+      "source": "Decrypt",
+      "time": "2026-12-14T17:21:18.000Z"
+    },
     {
       "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
       "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
@@ -122,24 +140,6 @@
       "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
       "source": "Decrypt",
       "time": "2026-12-13T15:01:03.000Z"
-    },
-    {
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-13T12:15:00.000Z"
-    },
-    {
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-13T10:11:00.000Z"
-    },
-    {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-13T07:07:00.000Z"
     }
   ]
 }
