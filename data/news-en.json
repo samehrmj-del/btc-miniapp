@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:12:31.810Z",
+  "updatedAt": "2026-12-14T12:12:34.311Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+      "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-14T11:49:54.000Z"
+    },
+    {
+      "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+      "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+      "source": "Decrypt",
+      "time": "2026-12-14T11:28:37.000Z"
+    },
     {
       "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
       "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-11T21:52:25.000Z"
-    },
-    {
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-11T21:32:38.000Z"
-    },
-    {
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-11T19:59:39.000Z"
     }
   ]
 }
