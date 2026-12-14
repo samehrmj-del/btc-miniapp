@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:12:31.439Z",
+  "updatedAt": "2026-12-14T10:12:31.778Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "تحرک نهنگ‌های بیت‌کوین؛ انتقال ۱۸۵ میلیون دلاری و لانگ‌های سنگین",
+      "link": "https://ramzarz.news/news/bitcoin-whales-transfer-large-longs/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-14T09:45:03.000Z"
+    },
     {
       "title": "بازگشت پول به صندوق‌های بیت‌کوین؛ ورود ۵۷۱ میلیون دلار پس از ۶ هفته خروج",
       "link": "https://ramzarz.news/news/bitcoin-etfs-571-million-weekly-inflows/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-whale-short-position/",
       "source": "رمزارز نیوز",
       "time": "2026-12-13T08:55:43.000Z"
-    },
-    {
-      "title": "صف خروج از استیکینگ اتریوم به ۲.۲ میلیارد دلار رسید؛ انتظار ۲۷ روزه اعتبارسنج‌ها",
-      "link": "https://ramzarz.news/news/ethereum-staking-exit/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-13T08:05:50.000Z"
     }
   ]
 }
