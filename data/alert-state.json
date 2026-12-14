@@ -17,6 +17,29 @@
   },
   "history": [
     {
+      "at": "2026-12-14T05:34:21.854Z",
+      "candle": 1797222600,
+      "market": "BTCIRT",
+      "kind": "signal1h",
+      "tf": "1h",
+      "from": "wait",
+      "to": "sell",
+      "text": "سیگنال ۱ ساعته بیت‌کوین/تومان از «صبر» به «فروش / خروج از پوزیشن» تغییر کرد (اطمینان ۶۸٪)",
+      "price": 13940999930,
+      "sent": true
+    },
+    {
+      "at": "2026-12-14T05:34:19.243Z",
+      "candle": 1797222600,
+      "market": "BTCUSDT",
+      "kind": "trend1h",
+      "text": "تغییر روند تأییدشده ۱ ساعته بیت‌کوین/تتر (دلار) از «صعودی» به «نزولی»",
+      "from": "up",
+      "to": "down",
+      "price": 47400,
+      "sent": true
+    },
+    {
       "at": "2026-12-14T04:34:18.023Z",
       "candle": 1797219000,
       "market": "BTCUSDT",
@@ -306,32 +329,9 @@
       "text": "تقاطع نزولی EMA9 و EMA21 در نمودار ۴ ساعته بیت‌کوین/تومان",
       "price": 14212016533,
       "sent": true
-    },
-    {
-      "at": "2026-12-10T19:34:16.091Z",
-      "candle": 1796927400,
-      "market": "BTCUSDT",
-      "kind": "trend1h",
-      "text": "تغییر روند تأییدشده ۱ ساعته بیت‌کوین/تتر (دلار) از «صعودی» به «نزولی»",
-      "from": "up",
-      "to": "down",
-      "price": 47516.06,
-      "sent": true
-    },
-    {
-      "at": "2026-12-10T18:34:19.803Z",
-      "candle": 1796923800,
-      "market": "BTCUSDT",
-      "kind": "signal1h",
-      "tf": "1h",
-      "from": "wait",
-      "to": "sell",
-      "text": "سیگنال ۱ ساعته بیت‌کوین/تتر (دلار) از «صبر» به «فروش / خروج از پوزیشن» تغییر کرد (اطمینان ۵۸٪)",
-      "price": 47513.13,
-      "sent": true
     }
   ],
-  "updatedAt": "2026-12-14T04:34:18.403Z",
+  "updatedAt": "2026-12-14T05:34:21.854Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -360,19 +360,19 @@
       "alertAt": 1797222852
     },
     "BTCIRT": {
-      "t": 1797219000,
-      "action": "wait",
+      "t": 1797222600,
+      "action": "sell",
       "lean": "sell",
-      "score": -52,
-      "confidence": 53,
-      "price": 13981409528,
-      "alertAt": 1797129251
+      "score": -67,
+      "confidence": 68,
+      "price": 13940999930,
+      "alertAt": 1797226457
     }
   },
   "regime1h": {
     "BTCUSDT": {
-      "regime": "up",
-      "flipT": 1797085800
+      "regime": "down",
+      "flipT": 1797222600
     },
     "BTCIRT": {
       "regime": "up",
