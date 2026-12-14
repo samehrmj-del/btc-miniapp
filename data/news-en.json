@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:12:33.019Z",
+  "updatedAt": "2026-12-14T19:12:33.829Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 28
+      "items": 27
     }
   ],
   "items": [
+    {
+      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+      "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-14T18:18:19.000Z"
+    },
     {
       "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
       "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-13T23:16:27.000Z"
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "source": "Decrypt",
-      "time": "2026-12-13T15:01:03.000Z"
     }
   ]
 }
