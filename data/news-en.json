@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:12:37.832Z",
+  "updatedAt": "2026-12-14T09:12:31.798Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-14T08:13:59.000Z"
+    },
     {
       "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
       "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
       "source": "Decrypt",
       "time": "2026-12-11T15:03:37.000Z"
-    },
-    {
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "source": "Decrypt",
-      "time": "2026-12-11T13:33:44.000Z"
     }
   ]
 }
