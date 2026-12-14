@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:12:34.551Z",
+  "updatedAt": "2026-12-14T06:12:33.996Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-14T05:54:37.000Z"
+    },
     {
       "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
       "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -44,12 +50,6 @@
       "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
       "source": "Decrypt",
       "time": "2026-12-13T15:01:03.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-13T14:25:00.000Z"
     },
     {
       "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
