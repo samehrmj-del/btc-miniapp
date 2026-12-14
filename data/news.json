@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:12:31.778Z",
+  "updatedAt": "2026-12-14T11:12:31.412Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,22 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 3
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "آینده ارز دیجیتال پورتال تو بیت کوین (Portal To Bitcoin) + پیش بینی قیمت PTB",
+      "link": "https://ramzarz.news/portal-to-bitcoin-price-prediction/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-14T11:02:56.000Z"
+    },
+    {
+      "title": "حمله به سرورهای مرورگر بلاکچین اتریوم، با سوءاستفاده از دو نقص مایکروسافت",
+      "link": "https://ramzarz.news/news/etherscan-microsoft-server-exploit/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-14T10:42:29.000Z"
+    },
     {
       "title": "تحرک نهنگ‌های بیت‌کوین؛ انتقال ۱۸۵ میلیون دلاری و لانگ‌های سنگین",
       "link": "https://ramzarz.news/news/bitcoin-whales-transfer-large-longs/",
@@ -94,22 +106,10 @@
       "time": "2026-12-13T12:19:40.000Z"
     },
     {
-      "title": "افزایش نرخ بهره در آمریکا و هند / هشدار امنیتی درباره هوش مصنوعی و افت بیت‌کوین",
-      "link": "https://tejaratnews.com/%d8%a7%d9%81%d8%b2%d8%a7%db%8c%d8%b4-%d9%86%d8%b1%d8%ae-%d8%a8%d9%87%d8%b1%d9%87-%d8%af%d8%b1-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%88-%d9%87%d9%86%d8%af-%d9%87%d8%b4%d8%af%d8%a7%d8%b1-%d8%a7",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-13T11:00:22.000Z"
-    },
-    {
       "title": "بهترین کیف پول اتریوم برای ایرانیان در سال ۲۰۲۷",
       "link": "https://arzdigital.com/blog/top-ethereum-wallets/",
       "source": "ارزدیجیتال",
       "time": "2026-12-13T09:27:20.000Z"
-    },
-    {
-      "title": "نهنگ سودده دوباره علیه بیت‌کوین شرط بست؛ آیا قیمت BTC به دردسر می‌افتد؟",
-      "link": "https://ramzarz.news/news/bitcoin-whale-short-position/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-13T08:55:43.000Z"
     }
   ]
 }
