@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:12:33.829Z",
+  "updatedAt": "2026-12-14T20:12:34.136Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+      "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+      "source": "Decrypt",
+      "time": "2026-12-14T19:36:04.000Z"
+    },
     {
       "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
       "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-14T00:02:43.000Z"
-    },
-    {
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-13T23:16:27.000Z"
     }
   ]
 }
