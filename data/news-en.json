@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:12:35.060Z",
+  "updatedAt": "2026-12-15T02:12:31.943Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T01:43:07.000Z"
+    },
     {
       "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
       "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
       "source": "Decrypt",
       "time": "2026-12-14T11:28:37.000Z"
-    },
-    {
-      "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-      "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-      "source": "Decrypt",
-      "time": "2026-12-14T11:08:52.000Z"
     }
   ]
 }
