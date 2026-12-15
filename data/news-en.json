@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:12:32.811Z",
+  "updatedAt": "2026-12-15T23:12:33.850Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T22:31:49.000Z"
+    },
     {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -104,12 +110,6 @@
       "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
       "source": "Decrypt",
       "time": "2026-12-15T14:01:02.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T13:46:23.000Z"
     },
     {
       "title": "Morning Minute: Will Clavicular Save Bitcoin?",
