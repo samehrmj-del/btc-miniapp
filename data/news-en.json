@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:12:39.944Z",
+  "updatedAt": "2026-12-15T20:12:39.317Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 27
+      "items": 26
     }
   ],
   "items": [
+    {
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T19:10:43.000Z"
+    },
     {
       "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
       "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-15T10:57:55.000Z"
-    },
-    {
-      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-      "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-      "source": "Decrypt",
-      "time": "2026-12-15T10:40:27.000Z"
     }
   ]
 }
