@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:12:41.247Z",
+  "updatedAt": "2026-12-15T18:12:32.227Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,30 @@
     }
   ],
   "items": [
+    {
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T18:03:32.000Z"
+    },
+    {
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T17:38:26.000Z"
+    },
+    {
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+      "source": "Decrypt",
+      "time": "2026-12-15T17:29:27.000Z"
+    },
+    {
+      "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+      "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+      "source": "Decrypt",
+      "time": "2026-12-15T17:15:36.000Z"
+    },
     {
       "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
       "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
@@ -116,30 +140,6 @@
       "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-15T05:38:11.000Z"
-    },
-    {
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T01:43:07.000Z"
-    },
-    {
-      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T23:39:02.000Z"
-    },
-    {
-      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T22:29:25.000Z"
-    },
-    {
-      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-      "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-      "source": "Decrypt",
-      "time": "2026-12-14T22:09:44.000Z"
     }
   ]
 }
