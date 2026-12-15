@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:12:34.513Z",
+  "updatedAt": "2026-12-15T08:12:32.298Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T07:49:13.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
       "source": "Decrypt",
       "time": "2026-12-14T12:20:45.000Z"
-    },
-    {
-      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T11:49:54.000Z"
     }
   ]
 }

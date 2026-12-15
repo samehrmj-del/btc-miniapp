@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:12:31.613Z",
+  "updatedAt": "2026-12-15T08:12:31.851Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ],
   "items": [
+    {
+      "title": "سرقت رمزارزها در ۲۰۲۶ رکورد زد",
+      "link": "https://tejaratnews.com/%d8%b3%d8%b1%d9%82%d8%aa-%d8%b1%d9%85%d8%b2%d8%a7%d8%b1%d8%b2%d9%87%d8%a7-%d8%af%d8%b1-%db%b2%db%b0%db%b2%db%b6-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d8%b2%d8%af",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-15T07:39:46.000Z"
+    },
     {
       "title": "چرا بیت‌کوین به زیر ۴۵ هزار دلار سقوط کرد؟ سه عامل فشار بر بازار",
       "link": "https://ramzarz.news/news/bitcoin-drop-dollar-stocks-liquidations/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-etfs-571-million-weekly-inflows/",
       "source": "رمزارز نیوز",
       "time": "2026-12-14T08:45:56.000Z"
-    },
-    {
-      "title": "بهترین کیف پول های بایننس کوین در سال ۲۰۲۷؛ هرآنچه برای نگهداری BNB باید بدانید",
-      "link": "https://arzdigital.com/blog/best-binance-coin-wallets/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-14T07:30:00.000Z"
     }
   ]
 }
