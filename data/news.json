@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:12:36.619Z",
+  "updatedAt": "2026-12-15T10:12:40.573Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "علت سقوط بازار کریپتو امروز؛ ۳ ضربه سنگین که خریداران را غافلگیر کرد",
+      "link": "https://arzdigital.com/blog/why-bitcoin-price-down-today-below-45000/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-15T09:35:04.000Z"
+    },
     {
       "title": "با تصویب مجلس؛ رمزدارایی‌های استخراج‌ شده توسط متخلفان به نفع دولت ضبط می‌شود",
       "link": "https://tejaratnews.com/%d8%a8%d8%a7-%d8%aa%d8%b5%d9%88%db%8c%d8%a8-%d9%85%d8%ac%d9%84%d8%b3%d8%9b-%d8%b1%d9%85%d8%b2%d8%af%d8%a7%d8%b1%d8%a7%db%8c%db%8c%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%ae%d8%b1%d8%a7%d8%ac",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/bitcoin-mining-with-smartphone/",
       "source": "ارزدیجیتال",
       "time": "2026-12-14T12:10:34.000Z"
-    },
-    {
-      "title": "انتقال پول از کره به ژاپن در چند ثانیه؛ طرح تازه دو بانک با استیبل‌کوین",
-      "link": "https://ramzarz.news/news/kbank-sbi-stablecoin-remittance/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T11:33:36.000Z"
     }
   ]
 }

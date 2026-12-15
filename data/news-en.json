@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:12:32.298Z",
+  "updatedAt": "2026-12-15T10:12:40.984Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T09:48:27.000Z"
+    },
     {
       "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-14T13:00:03.000Z"
-    },
-    {
-      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-      "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-      "source": "Decrypt",
-      "time": "2026-12-14T12:20:45.000Z"
     }
   ]
 }
