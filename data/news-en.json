@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:12:55.863Z",
+  "updatedAt": "2026-12-15T14:12:33.887Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,46 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 24
+      "items": 25
     }
   ],
   "items": [
+    {
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "source": "Decrypt",
+      "time": "2026-12-15T14:01:02.000Z"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T13:46:23.000Z"
+    },
+    {
+      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+      "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+      "source": "Decrypt",
+      "time": "2026-12-15T13:38:39.000Z"
+    },
+    {
+      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+      "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T13:30:00.000Z"
+    },
+    {
+      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+      "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T13:17:47.000Z"
+    },
+    {
+      "title": "Ledger traces private key vulnerability to operating system bug",
+      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T12:49:58.000Z"
+    },
     {
       "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
       "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
@@ -70,12 +106,6 @@
       "time": "2026-12-15T07:49:13.000Z"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T05:43:28.000Z"
-    },
-    {
       "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
       "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -110,36 +140,6 @@
       "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-14T21:51:41.000Z"
-    },
-    {
-      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-      "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T21:27:06.000Z"
-    },
-    {
-      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-      "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T20:08:57.000Z"
-    },
-    {
-      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-      "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-      "source": "Decrypt",
-      "time": "2026-12-14T19:36:04.000Z"
-    },
-    {
-      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-      "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T18:18:19.000Z"
-    },
-    {
-      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-      "source": "Decrypt",
-      "time": "2026-12-14T17:46:03.000Z"
     }
   ]
 }
