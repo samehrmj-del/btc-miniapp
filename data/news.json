@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:12:32.703Z",
+  "updatedAt": "2026-12-15T07:12:31.613Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 0
     }
   ],
   "items": [
+    {
+      "title": "چرا بیت‌کوین به زیر ۴۵ هزار دلار سقوط کرد؟ سه عامل فشار بر بازار",
+      "link": "https://ramzarz.news/news/bitcoin-drop-dollar-stocks-liquidations/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-15T06:44:27.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ برگشت بیت‌ کوین به ۴۷ هزار دلار و اهرم‌زدایی سنگین در بایننس!",
       "link": "https://ramzarz.news/news/crypto-tonight-btc-47k-deleverage-binance/",
@@ -64,7 +70,7 @@
       "time": "2026-12-14T12:11:53.000Z"
     },
     {
-      "title": "استخراج بیت کوین با گوشی رایگان؛ بهترین برنامه‌ها در سال ۲۰۲۷",
+      "title": "استخراج بیت کوین با گوشی؛ بهترین برنامه‌های ۲۰۲۷",
       "link": "https://arzdigital.com/blog/bitcoin-mining-with-smartphone/",
       "source": "ارزدیجیتال",
       "time": "2026-12-14T12:10:34.000Z"
@@ -100,16 +106,10 @@
       "time": "2026-12-14T08:45:56.000Z"
     },
     {
-      "title": "آرامش بیت‌کوین دوام می‌آورد؟ ۵ رویداد مهم این هفته در کمین بازار",
-      "link": "https://ramzarz.news/news/bitcoin-five-market-events-december-14-18/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T07:41:45.000Z"
-    },
-    {
-      "title": "آیا بیت‌ کوین مرده است؟",
-      "link": "https://tejaratnews.com/%d8%a2%db%8c%d8%a7-%d8%a8%db%8c%d8%aa-%da%a9%d9%88%db%8c%d9%86-%d9%85%d8%b1%d8%af%d9%87-%d8%a7%d8%b3%d8%aa%d8%9f",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-14T07:30:40.000Z"
+      "title": "بهترین کیف پول های بایننس کوین در سال ۲۰۲۷؛ هرآنچه برای نگهداری BNB باید بدانید",
+      "link": "https://arzdigital.com/blog/best-binance-coin-wallets/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-14T07:30:00.000Z"
     }
   ]
 }
