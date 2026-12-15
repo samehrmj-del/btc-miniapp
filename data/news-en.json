@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:12:39.317Z",
+  "updatedAt": "2026-12-15T21:12:31.514Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 26
+      "items": 25
     }
   ],
   "items": [
+    {
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-15T20:44:48.000Z"
+    },
     {
       "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
       "source": "Decrypt",
       "time": "2026-12-15T11:11:07.000Z"
-    },
-    {
-      "title": "EU regulator urges crypto users to avoid unauthorized providers",
-      "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T10:57:55.000Z"
     }
   ]
 }
