@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:12:33.887Z",
+  "updatedAt": "2026-12-15T16:12:41.247Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 25
+      "items": 26
     }
   ],
   "items": [
+    {
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+      "source": "Decrypt",
+      "time": "2026-12-15T15:54:09.000Z"
+    },
     {
       "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
       "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
       "source": "Decrypt",
       "time": "2026-12-14T22:09:44.000Z"
-    },
-    {
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T21:51:41.000Z"
     }
   ]
 }
