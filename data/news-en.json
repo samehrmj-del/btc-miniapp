@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:12:34.887Z",
+  "updatedAt": "2026-12-15T00:12:35.060Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-14T23:39:02.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
       "source": "Decrypt",
       "time": "2026-12-14T11:08:52.000Z"
-    },
-    {
-      "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-      "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-14T10:50:07.000Z"
     }
   ]
 }
