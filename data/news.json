@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:12:40.573Z",
+  "updatedAt": "2026-12-15T11:12:42.404Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "رکوردشکنی سرقت رمزارزها در سال ۲۰۲۶؛ هکرها ۹.۶ میلیارد دلار بردند",
+      "link": "https://ramzarz.news/news/crypto-theft-record-2026-certik/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-15T11:02:56.000Z"
+    },
+    {
+      "title": "فروش ۳۸ میلیون دلاری هکر بایننس هم‌زمان با ریزش اتریوم",
+      "link": "https://ramzarz.news/news/binance-hacker-ethereum-sale/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-15T10:12:55.000Z"
+    },
     {
       "title": "علت سقوط بازار کریپتو امروز؛ ۳ ضربه سنگین که خریداران را غافلگیر کرد",
       "link": "https://arzdigital.com/blog/why-bitcoin-price-down-today-below-45000/",
@@ -98,18 +110,6 @@
       "link": "https://arzdigital.com/blog/ethereum-price-binance-inflows-etf-outflows/",
       "source": "ارزدیجیتال",
       "time": "2026-12-14T12:32:19.000Z"
-    },
-    {
-      "title": "فریب در چت؛ کاربر کیف پول ترزور ۲۸۲ میلیون دلار از دست داد",
-      "link": "https://ramzarz.news/news/fake-trezor-support-282-million-theft/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T12:11:53.000Z"
-    },
-    {
-      "title": "استخراج بیت کوین با گوشی؛ بهترین برنامه‌های ۲۰۲۷",
-      "link": "https://arzdigital.com/blog/bitcoin-mining-with-smartphone/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-14T12:10:34.000Z"
     }
   ]
 }
