@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:12:31.851Z",
+  "updatedAt": "2026-12-15T09:12:36.619Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,34 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "با تصویب مجلس؛ رمزدارایی‌های استخراج‌ شده توسط متخلفان به نفع دولت ضبط می‌شود",
+      "link": "https://tejaratnews.com/%d8%a8%d8%a7-%d8%aa%d8%b5%d9%88%db%8c%d8%a8-%d9%85%d8%ac%d9%84%d8%b3%d8%9b-%d8%b1%d9%85%d8%b2%d8%af%d8%a7%d8%b1%d8%a7%db%8c%db%8c%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%ae%d8%b1%d8%a7%d8%ac",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-15T09:05:21.000Z"
+    },
+    {
+      "title": "شاخص فصل آلت‌کوین‌ها به اوج یک‌ساله رسید؛ چرا هنوز خبری از رونق نیست؟",
+      "link": "https://ramzarz.news/news/altcoin-season-index-73-bitcoin-dominance/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-15T09:03:16.000Z"
+    },
+    {
+      "title": "مصوبه مجلس: رمزارزهای استخراج‌شده با برق غیرمجاز به نفع دولت ضبط می‌شوند!",
+      "link": "https://ramzarz.news/news/iran-illegal-mining-crypto-confiscation/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-15T08:43:51.000Z"
+    },
+    {
+      "title": "اطلاعات ۱۱۴ هزار خریدار ترزور لو رفت؛ مراقب پیام‌های جعلی باشید!",
+      "link": "https://ramzarz.news/news/trezor-customer-data-leak-phishing/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-15T08:18:29.000Z"
+    },
     {
       "title": "سرقت رمزارزها در ۲۰۲۶ رکورد زد",
       "link": "https://tejaratnews.com/%d8%b3%d8%b1%d9%82%d8%aa-%d8%b1%d9%85%d8%b2%d8%a7%d8%b1%d8%b2%d9%87%d8%a7-%d8%af%d8%b1-%db%b2%db%b0%db%b2%db%b6-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d8%b2%d8%af",
@@ -86,30 +110,6 @@
       "link": "https://ramzarz.news/news/kbank-sbi-stablecoin-remittance/",
       "source": "رمزارز نیوز",
       "time": "2026-12-14T11:33:36.000Z"
-    },
-    {
-      "title": "آینده ارز دیجیتال پورتال تو بیت کوین (Portal To Bitcoin) + پیش بینی قیمت PTB",
-      "link": "https://ramzarz.news/portal-to-bitcoin-price-prediction/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T11:02:56.000Z"
-    },
-    {
-      "title": "حمله به سرورهای مرورگر بلاکچین اتریوم، با سوءاستفاده از دو نقص مایکروسافت",
-      "link": "https://ramzarz.news/news/etherscan-microsoft-server-exploit/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T10:42:29.000Z"
-    },
-    {
-      "title": "تحرک نهنگ‌های بیت‌کوین؛ انتقال ۱۸۵ میلیون دلاری و لانگ‌های سنگین",
-      "link": "https://ramzarz.news/news/bitcoin-whales-transfer-large-longs/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T09:45:03.000Z"
-    },
-    {
-      "title": "بازگشت پول به صندوق‌های بیت‌کوین؛ ورود ۵۷۱ میلیون دلار پس از ۶ هفته خروج",
-      "link": "https://ramzarz.news/news/bitcoin-etfs-571-million-weekly-inflows/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T08:45:56.000Z"
     }
   ]
 }
