@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:12:36.082Z",
+  "updatedAt": "2026-12-16T23:12:35.198Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 25
+      "items": 24
     }
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T22:18:37.000Z"
+    },
     {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
       "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -74,12 +80,6 @@
       "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
       "source": "Decrypt",
       "time": "2026-12-16T16:18:09.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T13:44:09.000Z"
     },
     {
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
