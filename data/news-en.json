@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:12:32.400Z",
+  "updatedAt": "2026-12-16T06:12:32.827Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,6 +22,12 @@
   ],
   "items": [
     {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T05:54:59.000Z"
+    },
+    {
       "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
       "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -38,12 +44,6 @@
       "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-16T01:55:33.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T22:31:49.000Z"
     },
     {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",

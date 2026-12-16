@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:12:38.521Z",
+  "updatedAt": "2026-12-16T06:12:32.399Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,7 +17,7 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 1
     }
   ],
   "items": [
@@ -88,12 +88,6 @@
       "time": "2026-12-15T08:18:29.000Z"
     },
     {
-      "title": "سرقت رمزارزها در ۲۰۲۶ رکورد زد",
-      "link": "https://tejaratnews.com/%d8%b3%d8%b1%d9%82%d8%aa-%d8%b1%d9%85%d8%b2%d8%a7%d8%b1%d8%b2%d9%87%d8%a7-%d8%af%d8%b1-%db%b2%db%b0%db%b2%db%b6-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d8%b2%d8%af",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-15T07:39:46.000Z"
-    },
-    {
       "title": "چرا بیت‌کوین به زیر ۴۵ هزار دلار سقوط کرد؟ سه عامل فشار بر بازار",
       "link": "https://ramzarz.news/news/bitcoin-drop-dollar-stocks-liquidations/",
       "source": "رمزارز نیوز",
@@ -110,6 +104,12 @@
       "link": "https://ramzarz.news/news/hot-seat-die-hard-bitcoin-price-30k/",
       "source": "رمزارز نیوز",
       "time": "2026-12-14T16:30:45.000Z"
+    },
+    {
+      "title": "۷ تحلیلگر که سقوط بیت کوین را درست حدس زده بودند، درباره آینده چه می‌گویند؟",
+      "link": "https://arzdigital.com/blog/bitcoin-40k-predictions-analysts-outlook/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-14T14:30:00.000Z"
     }
   ]
 }
