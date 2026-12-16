@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:12:37.292Z",
+  "updatedAt": "2026-12-16T21:12:34.710Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "source": "Decrypt",
+      "time": "2026-12-16T20:36:03.000Z"
+    },
+    {
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T20:20:56.000Z"
+    },
     {
       "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
       "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-15T21:47:40.000Z"
-    },
-    {
-      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T21:10:26.000Z"
-    },
-    {
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T20:44:48.000Z"
     }
   ]
 }
