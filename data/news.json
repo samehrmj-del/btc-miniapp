@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:12:40.436Z",
+  "updatedAt": "2026-12-16T14:12:37.590Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "اخبار صرافی‌های ارز دیجیتال (۲۵ آذر ۱۴۰۵)",
+      "link": "https://ramzarz.news/news/exchanges-news-925/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-16T13:15:17.000Z"
+    },
     {
       "title": "سقوط ۵۰ درصدی پینات در یک روز؛ تصمیم بایننس چه بود؟",
       "link": "https://ramzarz.news/news/pnut-crash-binance-delisting/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-45000-weekly-buy-signal/",
       "source": "رمزارز نیوز",
       "time": "2026-12-16T06:43:49.000Z"
-    },
-    {
-      "title": "شب‌نامه کریپتو؛ سقوط بیت‌ کوین به زیر ۴۴ هزار دلار و سپرهای ضدکوانتومی در آمریکا!",
-      "link": "https://ramzarz.news/news/crypto-tonight-btc-44k-quantum-shields-us/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-15T19:30:56.000Z"
     }
   ]
 }
