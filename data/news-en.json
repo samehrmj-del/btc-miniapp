@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:12:37.774Z",
+  "updatedAt": "2026-12-16T20:12:37.292Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "source": "Decrypt",
+      "time": "2026-12-16T19:17:12.000Z"
+    },
     {
       "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
       "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-15T20:44:48.000Z"
-    },
-    {
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T19:10:43.000Z"
     }
   ]
 }
