@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:12:34.710Z",
+  "updatedAt": "2026-12-16T21:41:20.473Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T21:19:53.000Z"
+    },
     {
       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
       "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-15T22:02:20.000Z"
-    },
-    {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T21:47:40.000Z"
     }
   ]
 }
