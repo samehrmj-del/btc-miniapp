@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:12:33.165Z",
+  "updatedAt": "2026-12-16T04:12:31.320Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+      "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T03:29:45.000Z"
+    },
     {
       "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
       "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-15T13:17:47.000Z"
-    },
-    {
-      "title": "Ledger traces private key vulnerability to operating system bug",
-      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T12:49:58.000Z"
     }
   ]
 }
