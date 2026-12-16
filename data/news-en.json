@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:12:32.827Z",
+  "updatedAt": "2026-12-16T09:12:37.951Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T08:43:09.000Z"
+    },
+    {
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T08:07:29.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
       "source": "Decrypt",
       "time": "2026-12-15T14:01:02.000Z"
-    },
-    {
-      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-      "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-      "source": "Decrypt",
-      "time": "2026-12-15T13:38:39.000Z"
-    },
-    {
-      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-      "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T13:30:00.000Z"
     }
   ]
 }
