@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:12:32.399Z",
+  "updatedAt": "2026-12-16T07:12:35.294Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,22 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ],
   "items": [
+    {
+      "title": "آموزش نحوه خرید تتر؛ چگونه در ایران تتر بخریم؟",
+      "link": "https://arzdigital.com/blog/how-to-buy-tether-usdt/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-16T06:47:45.000Z"
+    },
+    {
+      "title": "بیت‌کوین نزدیک ۴۵ هزار دلار؛ سیگنال خرید هفتگی از پایان اصلاح خبر می‌دهد؟",
+      "link": "https://ramzarz.news/news/bitcoin-45000-weekly-buy-signal/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-16T06:43:49.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ سقوط بیت‌ کوین به زیر ۴۴ هزار دلار و سپرهای ضدکوانتومی در آمریکا!",
       "link": "https://ramzarz.news/news/crypto-tonight-btc-44k-quantum-shields-us/",
@@ -64,12 +76,6 @@
       "time": "2026-12-15T09:35:04.000Z"
     },
     {
-      "title": "با تصویب مجلس؛ رمزدارایی‌های استخراج‌ شده توسط متخلفان به نفع دولت ضبط می‌شود",
-      "link": "https://tejaratnews.com/%d8%a8%d8%a7-%d8%aa%d8%b5%d9%88%db%8c%d8%a8-%d9%85%d8%ac%d9%84%d8%b3%d8%9b-%d8%b1%d9%85%d8%b2%d8%af%d8%a7%d8%b1%d8%a7%db%8c%db%8c%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%ae%d8%b1%d8%a7%d8%ac",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-15T09:05:21.000Z"
-    },
-    {
       "title": "شاخص فصل آلت‌کوین‌ها به اوج یک‌ساله رسید؛ چرا هنوز خبری از رونق نیست؟",
       "link": "https://ramzarz.news/news/altcoin-season-index-73-bitcoin-dominance/",
       "source": "رمزارز نیوز",
@@ -98,12 +104,6 @@
       "link": "https://ramzarz.news/news/crypto-tonight-btc-47k-deleverage-binance/",
       "source": "رمزارز نیوز",
       "time": "2026-12-14T17:30:09.000Z"
-    },
-    {
-      "title": "صندلی داغ امروز و هشدار طرفدار دو آتشه بیت کوین درباره سقوط قیمت به ۳۰ هزار دلار!",
-      "link": "https://ramzarz.news/news/hot-seat-die-hard-bitcoin-price-30k/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-14T16:30:45.000Z"
     },
     {
       "title": "۷ تحلیلگر که سقوط بیت کوین را درست حدس زده بودند، درباره آینده چه می‌گویند؟",
