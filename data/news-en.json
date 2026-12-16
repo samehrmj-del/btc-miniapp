@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:41:20.473Z",
+  "updatedAt": "2026-12-16T22:12:36.082Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-16T21:44:46.000Z"
+    },
     {
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
       "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-16T01:55:33.000Z"
-    },
-    {
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-15T22:02:20.000Z"
     }
   ]
 }
