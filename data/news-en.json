@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:12:39.595Z",
+  "updatedAt": "2026-12-17T19:12:32.020Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 23
+      "items": 22
     }
   ],
   "items": [
+    {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "source": "Decrypt",
+      "time": "2026-12-17T18:46:03.000Z"
+    },
+    {
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-17T18:45:33.000Z"
+    },
     {
       "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
       "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-16T21:44:46.000Z"
-    },
-    {
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T21:19:53.000Z"
-    },
-    {
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "source": "Decrypt",
-      "time": "2026-12-16T20:36:03.000Z"
     }
   ]
 }
