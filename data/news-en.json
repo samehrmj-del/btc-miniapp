@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:12:32.020Z",
+  "updatedAt": "2026-12-17T20:12:33.244Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "source": "Decrypt",
+      "time": "2026-12-17T20:05:41.000Z"
+    },
+    {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-17T20:05:06.000Z"
+    },
     {
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
       "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-17T00:44:15.000Z"
-    },
-    {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T23:54:23.000Z"
-    },
-    {
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T21:44:46.000Z"
     }
   ]
 }
