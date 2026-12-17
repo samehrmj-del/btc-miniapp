@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:12:51.418Z",
+  "updatedAt": "2026-12-17T13:12:34.184Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 24
+      "items": 23
     }
   ],
   "items": [
+    {
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-17T13:00:00.000Z"
+    },
+    {
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-17T12:30:46.000Z"
+    },
     {
       "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
       "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-16T13:15:00.000Z"
-    },
-    {
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T13:05:34.000Z"
-    },
-    {
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "source": "Decrypt",
-      "time": "2026-12-16T13:01:02.000Z"
     }
   ]
 }
