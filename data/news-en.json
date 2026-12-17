@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:12:34.054Z",
+  "updatedAt": "2026-12-17T16:12:34.333Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "source": "Decrypt",
+      "time": "2026-12-17T15:27:34.000Z"
+    },
     {
       "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
       "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-16T18:17:25.000Z"
-    },
-    {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T16:24:15.000Z"
     }
   ]
 }
