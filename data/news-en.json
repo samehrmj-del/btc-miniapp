@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:12:34.333Z",
+  "updatedAt": "2026-12-17T17:12:33.211Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 23
+      "items": 22
     }
   ],
   "items": [
+    {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "source": "Decrypt",
+      "time": "2026-12-17T16:26:58.000Z"
+    },
     {
       "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
       "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-16T18:54:11.000Z"
-    },
-    {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T18:17:25.000Z"
     }
   ]
 }
