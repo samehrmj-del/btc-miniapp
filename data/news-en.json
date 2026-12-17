@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:12:33.096Z",
+  "updatedAt": "2026-12-17T12:12:51.418Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-17T11:39:11.000Z"
+    },
     {
       "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
       "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
       "source": "Decrypt",
       "time": "2026-12-16T13:01:02.000Z"
-    },
-    {
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-16T10:26:07.000Z"
     }
   ]
 }
