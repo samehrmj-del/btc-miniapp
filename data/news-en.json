@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:12:39.535Z",
+  "updatedAt": "2026-12-18T20:12:41.673Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "source": "Decrypt",
+      "time": "2026-12-18T19:36:02.000Z"
+    },
     {
       "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
       "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-17T21:44:08.000Z"
-    },
-    {
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T20:55:43.000Z"
     }
   ]
 }
