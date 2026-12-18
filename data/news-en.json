@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:13:08.423Z",
+  "updatedAt": "2026-12-18T16:12:33.972Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -16,8 +16,8 @@
     {
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "items": 23
     }
   ],
   "items": [
@@ -40,10 +40,28 @@
       "time": "2026-12-18T13:51:47.000Z"
     },
     {
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "source": "Decrypt",
+      "time": "2026-12-18T13:18:36.000Z"
+    },
+    {
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "source": "Decrypt",
+      "time": "2026-12-18T12:55:58.000Z"
+    },
+    {
       "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
       "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-18T12:00:07.000Z"
+    },
+    {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "source": "Decrypt",
+      "time": "2026-12-18T11:40:30.000Z"
     },
     {
       "title": "OKX credits regulated derivatives for its European volume surge",
@@ -82,6 +100,12 @@
       "time": "2026-12-18T00:18:02.000Z"
     },
     {
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "source": "Decrypt",
+      "time": "2026-12-17T22:59:41.000Z"
+    },
+    {
       "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
       "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -100,46 +124,22 @@
       "time": "2026-12-17T20:55:43.000Z"
     },
     {
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "source": "Decrypt",
+      "time": "2026-12-17T20:05:41.000Z"
+    },
+    {
       "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
       "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-17T20:05:06.000Z"
     },
     {
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T18:45:33.000Z"
-    },
-    {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T17:35:38.000Z"
-    },
-    {
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T17:12:06.000Z"
-    },
-    {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T14:00:00.000Z"
-    },
-    {
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T13:13:17.000Z"
-    },
-    {
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T13:00:00.000Z"
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "source": "Decrypt",
+      "time": "2026-12-17T18:46:03.000Z"
     }
   ]
 }
