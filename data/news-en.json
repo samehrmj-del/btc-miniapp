@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:12:32.301Z",
+  "updatedAt": "2026-12-18T13:48:14.695Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 22
+      "items": 23
     }
   ],
   "items": [
+    {
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "source": "Decrypt",
+      "time": "2026-12-18T13:18:36.000Z"
+    },
     {
       "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
       "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
       "source": "Decrypt",
       "time": "2026-12-17T18:01:58.000Z"
-    },
-    {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T17:35:38.000Z"
     }
   ]
 }
