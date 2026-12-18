@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:34:10.657Z",
+  "updatedAt": "2026-12-18T02:12:49.239Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-18T01:45:14.000Z"
+    },
     {
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
       "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-17T12:30:46.000Z"
-    },
-    {
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T11:39:11.000Z"
     }
   ]
 }
