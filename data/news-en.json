@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:12:33.972Z",
+  "updatedAt": "2026-12-18T17:12:57.591Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "source": "Decrypt",
+      "time": "2026-12-18T17:08:44.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-17T20:05:06.000Z"
-    },
-    {
-      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-      "source": "Decrypt",
-      "time": "2026-12-17T18:46:03.000Z"
     }
   ]
 }
