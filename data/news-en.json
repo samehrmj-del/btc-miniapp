@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:12:32.082Z",
+  "updatedAt": "2026-12-18T12:12:37.114Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "source": "Decrypt",
+      "time": "2026-12-18T11:40:30.000Z"
+    },
+    {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-18T11:03:17.000Z"
+    },
     {
       "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
       "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
       "source": "Decrypt",
       "time": "2026-12-17T16:26:58.000Z"
-    },
-    {
-      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-      "source": "Decrypt",
-      "time": "2026-12-17T15:27:34.000Z"
-    },
-    {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-17T14:00:00.000Z"
     }
   ]
 }
