@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:12:43.557Z",
+  "updatedAt": "2026-12-19T16:12:39.510Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ],
   "items": [
+    {
+      "title": "مقابله با تهدیدهای کوانتومی بدون انتقال دارایی؛ اولانچ از کوییل رونمایی کرد!",
+      "link": "https://ramzarz.news/news/avalanche-quill-quantum-safe-wallets/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-19T15:30:19.000Z"
+    },
     {
       "title": "دامیننس تتر چیست؟ نمودار لحظه ای و آموزش تحلیل USDT.D",
       "link": "https://arzdigital.com/blog/what-is-tether-dominance-and-chart/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/biggest-bitcoin-crashes-history/",
       "source": "ارزدیجیتال",
       "time": "2026-12-18T14:31:14.000Z"
-    },
-    {
-      "title": "پیش بینی آینده سویی از سال ۲۰۲۷ تا ۲۰۵۰؛ قیمت ارز SUI چقدر خواهد شد؟",
-      "link": "https://arzdigital.com/blog/price-prediction-of-sui/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-18T13:46:19.000Z"
     }
   ]
 }
