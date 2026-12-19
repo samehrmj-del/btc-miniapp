@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:12:35.633Z",
+  "updatedAt": "2026-12-19T10:12:35.925Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "نقص امنیتی در کیف پول ترزور؛ آیا دارایی کاربران در خطر است؟",
+      "link": "https://ramzarz.news/news/trezor-safe-7-chip-vulnerability/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-19T10:06:14.000Z"
+    },
+    {
+      "title": "بهترین کیف پول‌های فانتوم و سونیک (FTM و S) در سال ۲۰۲۷",
+      "link": "https://arzdigital.com/blog/top-fantom-wallets/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-19T09:58:42.000Z"
+    },
+    {
+      "title": "کیوساکی دوباره از بزرگ‌ترین سقوط تاریخ گفت؛ این بار تناقض‌های خودش خبرساز شد",
+      "link": "https://ramzarz.news/news/kiyosaki-crash-warning-crypto-reversals/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-19T09:17:27.000Z"
+    },
     {
       "title": "تحریم رمزارزی اروپا علیه روسیه؛ بایننس انتقال به کوکوین گلوبال را متوقف کرد",
       "link": "https://ramzarz.news/news/eu-russia-crypto-sanctions/",
@@ -92,24 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-waystone-quantum-security/",
       "source": "رمزارز نیوز",
       "time": "2026-12-18T10:43:11.000Z"
-    },
-    {
-      "title": "جلوگیری از سرقت ۵۰۰ میلیون دلار رمزارز؛ ادعای تازه فایربلاکس",
-      "link": "https://ramzarz.news/news/fireblocks-500m-crypto-theft-prevention/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-18T10:30:41.000Z"
-    },
-    {
-      "title": "اتریوم بهترین رتبه ریسک را گرفت؛ چرا قیمت اتر هنوز ضعیف است؟",
-      "link": "https://ramzarz.news/news/ethereum-sp-risk-rating-price-struggles/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-18T09:55:29.000Z"
-    },
-    {
-      "title": "بررسی شانس صعود بیت کوین در آستانه تشکیل الگوی کف دوقلو",
-      "link": "https://arzdigital.com/blog/will-bitcoin-price-hold-40000/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-17T09:49:58.000Z"
     }
   ]
 }
