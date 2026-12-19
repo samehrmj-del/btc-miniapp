@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:12:48.877Z",
+  "updatedAt": "2026-12-19T15:12:43.557Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "دامیننس تتر چیست؟ نمودار لحظه ای و آموزش تحلیل USDT.D",
+      "link": "https://arzdigital.com/blog/what-is-tether-dominance-and-chart/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-19T14:58:17.000Z"
+    },
+    {
+      "title": "شوک هک به گالا؛ خلق ۳٫۵ میلیارد توکن غیرمجاز و سقوط ۲۲ درصدی قیمت",
+      "link": "https://ramzarz.news/news/gala-bridge-hack-token-mint-tornado-cash/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-19T14:30:39.000Z"
+    },
     {
       "title": "ورود پول به صندوق‌های بیت‌کوین پس از ۶ روز؛ بازگشت تقاضا یا وقفه در خروج؟",
       "link": "https://ramzarz.news/news/bitcoin-etf-inflows-after-six-day-outflows/",
@@ -98,18 +110,6 @@
       "link": "https://arzdigital.com/blog/price-prediction-of-sui/",
       "source": "ارزدیجیتال",
       "time": "2026-12-18T13:46:19.000Z"
-    },
-    {
-      "title": "بیداری ۴ کیف پول قدیمی بیت کوین؛ جابه‌جایی ۹۱ میلیون دلار با ردپای یک شکایت",
-      "link": "https://ramzarz.news/news/dormant-bitcoin-wallets-new-york-lawsuit/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-18T13:20:20.000Z"
-    },
-    {
-      "title": "هشدار جاستین سان به دارندگان USD1؛ «این استیبل‌کوین امن نیست»",
-      "link": "https://ramzarz.news/news/justin-sun-usd1-safety-warning/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-18T12:30:50.000Z"
     }
   ]
 }
