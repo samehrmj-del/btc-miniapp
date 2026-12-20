@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:12:36.510Z",
+  "updatedAt": "2026-12-20T15:12:38.426Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "source": "Decrypt",
+      "time": "2026-12-20T15:01:04.000Z"
+    },
     {
       "title": "How the fight against financial crime is helping criminals",
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
       "source": "Decrypt",
       "time": "2026-12-18T13:18:36.000Z"
-    },
-    {
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "source": "Decrypt",
-      "time": "2026-12-18T12:55:58.000Z"
     }
   ]
 }
