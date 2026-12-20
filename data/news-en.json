@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:12:37.585Z",
+  "updatedAt": "2026-12-20T14:12:36.510Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-20T14:00:00.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
       "source": "Decrypt",
       "time": "2026-12-18T12:55:58.000Z"
-    },
-    {
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T12:00:07.000Z"
     }
   ]
 }

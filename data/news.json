@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:12:37.279Z",
+  "updatedAt": "2026-12-20T14:12:36.193Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "جهش ارزهای دیجیتال هوش مصنوعی با رونمایی بیت‌تنسور از سپر کوانتومی",
+      "link": "https://arzdigital.com/blog/ai-tokens-break-from-the-pack-as-quantum-security-takes-center-stage/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T13:59:19.000Z"
+    },
+    {
+      "title": "زیان ۶۷ میلیارد دلاری دارندگان بیت کوین؛ رکورد شش‌ساله شکست",
+      "link": "https://ramzarz.news/news/bitcoin-67-billion-realized-losses/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-20T13:40:55.000Z"
+    },
     {
       "title": "دامیننس بیت کوین چیست؟ نمودار لحظه ای و آموزش تحلیل BTC.D",
       "link": "https://arzdigital.com/blog/what-is-bitcoin-dominance/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/avalanche-quill-quantum-safe-wallets/",
       "source": "رمزارز نیوز",
       "time": "2026-12-19T15:30:19.000Z"
-    },
-    {
-      "title": "دامیننس تتر چیست؟ نمودار لحظه ای و آموزش تحلیل USDT.D",
-      "link": "https://arzdigital.com/blog/what-is-tether-dominance-and-chart/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-19T14:58:17.000Z"
-    },
-    {
-      "title": "شوک هک به گالا؛ خلق ۳٫۵ میلیارد توکن غیرمجاز و سقوط ۲۲ درصدی قیمت",
-      "link": "https://ramzarz.news/news/gala-bridge-hack-token-mint-tornado-cash/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-19T14:30:39.000Z"
     }
   ]
 }
