@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T12:12:55.139Z",
+  "updatedAt": "2026-12-20T13:12:37.279Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
       "url": "https://arzdigital.com/feed/",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "items": 24
     },
     {
       "source": "رمزارز نیوز",
@@ -22,6 +22,30 @@
   ],
   "items": [
     {
+      "title": "دامیننس بیت کوین چیست؟ نمودار لحظه ای و آموزش تحلیل BTC.D",
+      "link": "https://arzdigital.com/blog/what-is-bitcoin-dominance/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T12:48:40.000Z"
+    },
+    {
+      "title": "تولید غیرمجاز نزدیک به ۲۶ هزار توکن متیس؛ پل رسمی همچنان بسته است!",
+      "link": "https://ramzarz.news/news/metis-unauthorized-tokens-bridge-closure/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-20T12:41:04.000Z"
+    },
+    {
+      "title": "سیگنال نادر بیت کوین فعال شد؛ منتظر جهش ۲۶ درصدی در آستانه کریسمس باشیم؟",
+      "link": "https://arzdigital.com/blog/bitcoin-cycle-pattern-christmas-relief-rally/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T11:58:12.000Z"
+    },
+    {
+      "title": "بایننس چیست؟ آموزش کامل صرافی بایننس (آپدیت ۲۰۲۷)",
+      "link": "https://arzdigital.com/blog/binance-complete-guide/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T11:08:17.000Z"
+    },
+    {
       "title": "خروج ۱۱۸ میلیون دلار از تورنادو کش؛ ۳۶۸ میلیون دلار همچنان در معرض خطر",
       "link": "https://ramzarz.news/news/tornado-cash-118-million-outflows/",
       "source": "رمزارز نیوز",
@@ -32,6 +56,12 @@
       "link": "https://ramzarz.news/ramzarz-news-extension-guide/",
       "source": "رمزارز نیوز",
       "time": "2026-12-20T10:05:23.000Z"
+    },
+    {
+      "title": "پیش بینی قیمت دلار در ۱۰ روز آینده؛ دلار آزاد گران می‌شود یا ارزان؟",
+      "link": "https://arzdigital.com/blog/dollar-price-prediction-next-10-days-30-azar-to-9-dey-1405/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T10:03:37.000Z"
     },
     {
       "title": "هفته شلوغ رمزارزها؛ از آمار تورم آمریکا تا حذف جفت‌های معاملاتی در بایننس",
@@ -52,6 +82,12 @@
       "time": "2026-12-20T07:57:40.000Z"
     },
     {
+      "title": "پیش بینی قیمت آینده الگورند از سال ۲۰۲۷ تا ۲۰۵۰؛ آیا ارز ALGO آینده‌دار است؟",
+      "link": "https://arzdigital.com/blog/algorand-future-price-prediction/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T06:56:39.000Z"
+    },
+    {
       "title": "سرقت ۱.۲۱ میلیون دلاری با وثیقه ۹۰ دلاری؛ چه بر سر ایوا آمد؟",
       "link": "https://ramzarz.news/news/evaa-ton-1-21-million-exploit/",
       "source": "رمزارز نیوز",
@@ -64,22 +100,16 @@
       "time": "2026-12-19T15:30:19.000Z"
     },
     {
+      "title": "دامیننس تتر چیست؟ نمودار لحظه ای و آموزش تحلیل USDT.D",
+      "link": "https://arzdigital.com/blog/what-is-tether-dominance-and-chart/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-19T14:58:17.000Z"
+    },
+    {
       "title": "شوک هک به گالا؛ خلق ۳٫۵ میلیارد توکن غیرمجاز و سقوط ۲۲ درصدی قیمت",
       "link": "https://ramzarz.news/news/gala-bridge-hack-token-mint-tornado-cash/",
       "source": "رمزارز نیوز",
       "time": "2026-12-19T14:30:39.000Z"
-    },
-    {
-      "title": "ورود پول به صندوق‌های بیت‌کوین پس از ۶ روز؛ بازگشت تقاضا یا وقفه در خروج؟",
-      "link": "https://ramzarz.news/news/bitcoin-etf-inflows-after-six-day-outflows/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-19T12:29:45.000Z"
-    },
-    {
-      "title": "دلار در اوج، بیت‌کوین زیر فشار؛ نشانه‌های برگشت بازار کدام‌اند؟",
-      "link": "https://ramzarz.news/news/bitcoin-dollar-strength-recovery-signals/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-19T11:15:03.000Z"
     }
   ]
 }
