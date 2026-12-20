@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:12:35.709Z",
+  "updatedAt": "2026-12-20T11:12:41.213Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "بایننس چیست؟ آموزش کامل صرافی بایننس (آپدیت ۲۰۲۷)",
+      "link": "https://arzdigital.com/blog/binance-complete-guide/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T11:08:17.000Z"
+    },
+    {
+      "title": "خروج ۱۱۸ میلیون دلار از تورنادو کش؛ ۳۶۸ میلیون دلار همچنان در معرض خطر",
+      "link": "https://ramzarz.news/news/tornado-cash-118-million-outflows/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-20T11:06:44.000Z"
+    },
     {
       "title": "بازار رمزارزها را به مرورگرتان بیاورید؛ راهنمای نصب و استفاده از افزونه گوگل کروم رمزارز نیوز",
       "link": "https://ramzarz.news/ramzarz-news-extension-guide/",
@@ -98,18 +110,6 @@
       "link": "https://arzdigital.com/blog/gold-price-prediction-1-month-dey-1405/",
       "source": "ارزدیجیتال",
       "time": "2026-12-19T10:42:52.000Z"
-    },
-    {
-      "title": "نقص امنیتی در کیف پول ترزور؛ آیا دارایی کاربران در خطر است؟",
-      "link": "https://ramzarz.news/news/trezor-safe-7-chip-vulnerability/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-19T10:06:14.000Z"
-    },
-    {
-      "title": "بهترین کیف پول‌های فانتوم و سونیک (FTM و S) در سال ۲۰۲۷",
-      "link": "https://arzdigital.com/blog/top-fantom-wallets/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-19T09:58:42.000Z"
     }
   ]
 }
