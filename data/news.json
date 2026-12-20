@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:12:36.193Z",
+  "updatedAt": "2026-12-20T16:12:36.054Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "کیف پول‌های اتریوم ضدکوانتومی می‌شوند؛ نیازی به انتقال دارایی نیست؟",
+      "link": "https://ramzarz.news/news/ethereum-quantum-resistant-wallet-upgrade-2027/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-20T15:30:11.000Z"
+    },
     {
       "title": "جهش ارزهای دیجیتال هوش مصنوعی با رونمایی بیت‌تنسور از سپر کوانتومی",
       "link": "https://arzdigital.com/blog/ai-tokens-break-from-the-pack-as-quantum-security-takes-center-stage/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/evaa-ton-1-21-million-exploit/",
       "source": "رمزارز نیوز",
       "time": "2026-12-20T06:47:43.000Z"
-    },
-    {
-      "title": "مقابله با تهدیدهای کوانتومی بدون انتقال دارایی؛ اولانچ از کوییل رونمایی کرد!",
-      "link": "https://ramzarz.news/news/avalanche-quill-quantum-safe-wallets/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-19T15:30:19.000Z"
     }
   ]
 }
