@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:12:53.432Z",
+  "updatedAt": "2026-12-20T18:12:37.794Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "هشدار مدیرعامل کریپتوکوانت: بیت‌کوین در انتظار کف بازار سهام",
+      "link": "https://ramzarz.news/news/bitcoin-recovery-sp500-bottom/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-20T17:30:30.000Z"
+    },
     {
       "title": "کیف پول ایران چیست؟ آموزش ثبت‌نام، فعال‌سازی و برداشت وجه",
       "link": "https://arzdigital.com/blog/what-is-iran-wallet/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-reclaims-47000-short-covering-rally/",
       "source": "رمزارز نیوز",
       "time": "2026-12-20T07:57:40.000Z"
-    },
-    {
-      "title": "پیش بینی قیمت آینده الگورند از سال ۲۰۲۷ تا ۲۰۵۰؛ آیا ارز ALGO آینده‌دار است؟",
-      "link": "https://arzdigital.com/blog/algorand-future-price-prediction/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-20T06:56:39.000Z"
     }
   ]
 }
