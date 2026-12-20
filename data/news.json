@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:12:36.054Z",
+  "updatedAt": "2026-12-20T17:12:53.432Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "کیف پول ایران چیست؟ آموزش ثبت‌نام، فعال‌سازی و برداشت وجه",
+      "link": "https://arzdigital.com/blog/what-is-iran-wallet/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-20T16:49:44.000Z"
+    },
     {
       "title": "کیف پول‌های اتریوم ضدکوانتومی می‌شوند؛ نیازی به انتقال دارایی نیست؟",
       "link": "https://ramzarz.news/news/ethereum-quantum-resistant-wallet-upgrade-2027/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/algorand-future-price-prediction/",
       "source": "ارزدیجیتال",
       "time": "2026-12-20T06:56:39.000Z"
-    },
-    {
-      "title": "سرقت ۱.۲۱ میلیون دلاری با وثیقه ۹۰ دلاری؛ چه بر سر ایوا آمد؟",
-      "link": "https://ramzarz.news/news/evaa-ton-1-21-million-exploit/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-20T06:47:43.000Z"
     }
   ]
 }
