@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:12:35.494Z",
+  "updatedAt": "2026-12-20T09:12:39.824Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-20T09:05:00.000Z"
+    },
     {
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
       "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "source": "Decrypt",
       "time": "2026-12-18T11:40:30.000Z"
-    },
-    {
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T11:03:17.000Z"
     }
   ]
 }
