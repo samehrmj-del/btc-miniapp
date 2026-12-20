@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:12:39.923Z",
+  "updatedAt": "2026-12-20T08:12:35.494Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-20T07:43:00.000Z"
+    },
     {
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
       "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-18T11:03:17.000Z"
-    },
-    {
-      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T09:54:19.000Z"
     }
   ]
 }

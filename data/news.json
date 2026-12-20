@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:12:36.012Z",
+  "updatedAt": "2026-12-20T08:12:35.130Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "رشد ۶ درصدی بیت‌کوین؛ ارزش بازار ۱۰۰ میلیارد دلار افزایش یافت!",
+      "link": "https://ramzarz.news/news/bitcoin-reclaims-47000-short-covering-rally/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-20T07:57:40.000Z"
+    },
     {
       "title": "پیش بینی قیمت آینده الگورند از سال ۲۰۲۷ تا ۲۰۵۰؛ آیا ارز ALGO آینده‌دار است؟",
       "link": "https://arzdigital.com/blog/algorand-future-price-prediction/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/best-crypto-for-staking/",
       "source": "ارزدیجیتال",
       "time": "2026-12-19T07:44:29.000Z"
-    },
-    {
-      "title": "شب‌نامه کریپتو؛ برگشت بیت‌ کوین به زیر ۴۵ هزار دلار و رکورد ۱۰ میلیارد دلاری سرقت کریپتو!",
-      "link": "https://ramzarz.news/news/cryptonight-btc-45k-10b-theft/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-18T16:30:01.000Z"
     }
   ]
 }
