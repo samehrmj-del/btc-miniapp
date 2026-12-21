@@ -1,10 +1,15 @@
 {
-  "updatedAt": "2026-12-20T00:12:35.384Z",
+  "updatedAt": "2026-12-21T00:53:47.401Z",
   "fearGreed": {
-    "value": 13,
+    "value": 14,
     "classification": "Extreme Fear",
-    "time": "2026-12-20T00:00:00.000Z",
+    "time": "2026-12-21T00:00:00.000Z",
     "history": [
+      {
+        "value": 13,
+        "classification": "Extreme Fear",
+        "time": "2026-12-20T00:00:00.000Z"
+      },
       {
         "value": 12,
         "classification": "Extreme Fear",
@@ -34,11 +39,6 @@
         "value": 6,
         "classification": "Extreme Fear",
         "time": "2026-12-14T00:00:00.000Z"
-      },
-      {
-        "value": 7,
-        "classification": "Extreme Fear",
-        "time": "2026-12-13T00:00:00.000Z"
       }
     ],
     "source": "alternative.me"
