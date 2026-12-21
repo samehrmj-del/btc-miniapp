@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:12:51.201Z",
+  "updatedAt": "2026-12-21T22:12:50.315Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,13 +22,19 @@
   ],
   "items": [
     {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T21:40:33.000Z"
+    },
+    {
       "title": "AI models cast doubt on agentic payments gaining traction in 2027",
       "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T21:00:29.000Z"
     },
     {
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
       "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T20:38:35.000Z"
@@ -53,7 +59,7 @@
     },
     {
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T17:42:56.000Z"
     },
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T10:22:30.000Z"
-    },
-    {
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-21T10:08:20.000Z"
     }
   ]
 }
