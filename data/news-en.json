@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:12:47.977Z",
+  "updatedAt": "2026-12-21T14:12:38.872Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T13:51:00.000Z"
+    },
+    {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "source": "Decrypt",
+      "time": "2026-12-21T13:35:36.000Z"
+    },
+    {
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T13:28:07.000Z"
+    },
+    {
+      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+      "source": "Decrypt",
+      "time": "2026-12-21T13:27:48.000Z"
+    },
     {
       "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
       "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -116,30 +140,6 @@
       "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-20T09:05:00.000Z"
-    },
-    {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-20T07:43:00.000Z"
-    },
-    {
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "source": "Decrypt",
-      "time": "2026-12-19T15:01:03.000Z"
-    },
-    {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T22:05:48.000Z"
-    },
-    {
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "source": "Decrypt",
-      "time": "2026-12-18T21:36:02.000Z"
     }
   ]
 }
