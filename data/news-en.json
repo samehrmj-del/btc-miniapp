@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:12:40.533Z",
+  "updatedAt": "2026-12-21T11:12:39.946Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "source": "Decrypt",
+      "time": "2026-12-21T10:37:09.000Z"
+    },
+    {
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T10:32:11.000Z"
+    },
+    {
+      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+      "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T10:22:30.000Z"
+    },
     {
       "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
       "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-18T20:49:01.000Z"
-    },
-    {
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T20:42:03.000Z"
-    },
-    {
-      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-      "source": "Decrypt",
-      "time": "2026-12-18T19:36:02.000Z"
-    },
-    {
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-      "source": "Decrypt",
-      "time": "2026-12-18T17:52:03.000Z"
     }
   ]
 }
