@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:12:38.414Z",
+  "updatedAt": "2026-12-21T17:12:51.667Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "آیا بیت کوین و اتریوم از عصر هوش مصنوعی و کوانتوم جان سالم به در می‌برند؟",
+      "link": "https://arzdigital.com/blog/bitcoin-ethereum-ai-quantum-threats/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-21T16:52:08.000Z"
+    },
+    {
+      "title": "صندلی داغ امروز و ماجرای سقوط ۷۰ درصدی توکن صرافی او وان اکسچنج!",
+      "link": "https://ramzarz.news/news/hot-seat-o1-exchange-record-high-crash/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-21T16:45:21.000Z"
+    },
     {
       "title": "آیا ساتوشی بیت‌کوین‌هایش را می‌فروشد؟ پاسخ مدیر تحقیقات گلکسی",
       "link": "https://ramzarz.news/news/satoshi-bitcoin-selling-fears-galaxy/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-recovery-sp500-bottom/",
       "source": "رمزارز نیوز",
       "time": "2026-12-20T17:30:30.000Z"
-    },
-    {
-      "title": "کیف پول ایران چیست؟ آموزش ثبت‌نام، فعال‌سازی و برداشت وجه",
-      "link": "https://arzdigital.com/blog/what-is-iran-wallet/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-20T16:49:44.000Z"
-    },
-    {
-      "title": "کیف پول‌های اتریوم ضدکوانتومی می‌شوند؛ نیازی به انتقال دارایی نیست؟",
-      "link": "https://ramzarz.news/news/ethereum-quantum-resistant-wallet-upgrade-2027/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-20T15:30:11.000Z"
     }
   ]
 }
