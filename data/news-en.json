@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:53:06.251Z",
+  "updatedAt": "2026-12-21T19:12:45.443Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "source": "Decrypt",
+      "time": "2026-12-21T19:01:03.000Z"
+    },
     {
       "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
       "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T01:32:03.000Z"
-    },
-    {
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-20T19:00:00.000Z"
     }
   ]
 }
