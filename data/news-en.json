@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:12:39.946Z",
+  "updatedAt": "2026-12-21T13:12:47.977Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+      "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T12:53:55.000Z"
+    },
+    {
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "source": "Decrypt",
+      "time": "2026-12-21T12:48:18.000Z"
+    },
+    {
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T12:14:52.000Z"
+    },
     {
       "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
       "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
@@ -122,24 +140,6 @@
       "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
       "source": "Decrypt",
       "time": "2026-12-18T21:36:02.000Z"
-    },
-    {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T21:31:21.000Z"
-    },
-    {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T21:09:22.000Z"
-    },
-    {
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T20:49:01.000Z"
     }
   ]
 }
