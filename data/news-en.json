@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:00:05.878Z",
+  "updatedAt": "2026-12-21T04:12:51.332Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-21T03:52:03.000Z"
+    },
     {
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
       "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
       "source": "Decrypt",
       "time": "2026-12-18T17:08:44.000Z"
-    },
-    {
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-18T14:35:31.000Z"
     }
   ]
 }
