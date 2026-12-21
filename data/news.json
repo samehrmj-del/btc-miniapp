@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:12:40.071Z",
+  "updatedAt": "2026-12-21T08:47:39.195Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "هش‌ریت بیت‌کوین به کف پنج‌هفته‌ای رسید؛ ذخایر ماینرها بیشتر شد!",
+      "link": "https://ramzarz.news/news/bitcoin-hashrate-low-miner-reserves-rise/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-21T08:40:08.000Z"
+    },
     {
       "title": "هک یک پل دوج کوین؛ ۴۰ میلیون DOGE از ذخایر خارج شد!",
       "link": "https://ramzarz.news/news/dogecoin-bridge-hack-40-million-doge/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/ramzarz-news-extension-guide/",
       "source": "رمزارز نیوز",
       "time": "2026-12-20T10:05:23.000Z"
-    },
-    {
-      "title": "پیش بینی قیمت دلار در ۱۰ روز آینده؛ دلار آزاد گران می‌شود یا ارزان؟",
-      "link": "https://arzdigital.com/blog/dollar-price-prediction-next-10-days-30-azar-to-9-dey-1405/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-20T10:03:37.000Z"
     }
   ]
 }
