@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:47:57.827Z",
+  "updatedAt": "2026-12-22T09:12:50.493Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "آمریکا ۴۸ دامنه اینترنتی مرتبط با کلاهبرداری رمزارزی را توقیف کرد",
+      "link": "https://ramzarz.news/news/us-seizes-48-crypto-ponzi-domains/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-22T08:49:44.000Z"
+    },
     {
       "title": "۱۰ ارز دیجیتال پرسود در ۲۰۲۶؛ کدام ارزها بازار نزولی را شکست دادند؟",
       "link": "https://arzdigital.com/blog/top-10-best-performing-crypto-assets-2026/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/best-avalanche-wallets/",
       "source": "ارزدیجیتال",
       "time": "2026-12-21T11:13:03.000Z"
-    },
-    {
-      "title": "پیام‌های خصوصی بنکمن‌فرید و ژائو پیش از سقوط صرافی FTX واقعی بوده‌اند؟",
-      "link": "https://ramzarz.news/news/ftx-binance-private-messages-confirmed/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-21T09:45:47.000Z"
     }
   ]
 }
