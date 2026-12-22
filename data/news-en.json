@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:12:36.280Z",
+  "updatedAt": "2026-12-22T08:12:37.438Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-22T07:55:40.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T12:53:55.000Z"
-    },
-    {
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "source": "Decrypt",
-      "time": "2026-12-21T12:48:18.000Z"
     }
   ]
 }
