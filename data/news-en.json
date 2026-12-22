@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:12:38.034Z",
+  "updatedAt": "2026-12-22T16:12:47.438Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 26
+      "items": 27
     }
   ],
   "items": [
+    {
+      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+      "source": "Decrypt",
+      "time": "2026-12-22T16:01:02.000Z"
+    },
+    {
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "source": "Decrypt",
+      "time": "2026-12-22T15:18:13.000Z"
+    },
     {
       "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
       "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T23:08:15.000Z"
-    },
-    {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-21T21:40:33.000Z"
-    },
-    {
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-21T21:00:29.000Z"
     }
   ]
 }
