@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:12:35.987Z",
+  "updatedAt": "2026-12-22T20:12:47.060Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,6 +22,24 @@
   ],
   "items": [
     {
+      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-22T19:45:13.000Z"
+    },
+    {
+      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-22T19:22:24.000Z"
+    },
+    {
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-22T19:09:44.000Z"
+    },
+    {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
       "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
       "source": "Decrypt",
@@ -29,7 +47,7 @@
     },
     {
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-22T17:15:35.000Z"
     },
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-22T09:27:56.000Z"
-    },
-    {
-      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T07:55:40.000Z"
-    },
-    {
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T03:36:21.000Z"
-    },
-    {
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T00:25:54.000Z"
     }
   ]
 }
