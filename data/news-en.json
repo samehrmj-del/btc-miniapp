@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:12:38.082Z",
+  "updatedAt": "2026-12-22T11:12:40.038Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-22T10:53:12.000Z"
+    },
+    {
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-22T10:14:15.000Z"
+    },
     {
       "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
       "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-21T13:51:00.000Z"
-    },
-    {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "source": "Decrypt",
-      "time": "2026-12-21T13:35:36.000Z"
-    },
-    {
-      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-21T13:28:07.000Z"
     }
   ]
 }
