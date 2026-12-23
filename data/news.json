@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:52:06.780Z",
+  "updatedAt": "2026-12-23T11:12:39.896Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "نهنگ مرموز زی‌کش؛ دارایی ۱۵۰ میلیون دلاری هم‌زمان با جهش ۴۰ درصدی قیمت",
+      "link": "https://ramzarz.news/news/zcash-mystery-whale-150-million-price-surge/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-23T10:59:36.000Z"
+    },
     {
       "title": "۳۰ میلیارد دلار از بازار استیبل‌کوین‌ها کم شد؛ پول در بازار رمزارز آب می‌رود؟",
       "link": "https://ramzarz.news/news/stablecoin-market-cap-drops-250b/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/crypto-stocks-us-inflation-christmas/",
       "source": "رمزارز نیوز",
       "time": "2026-12-22T11:53:54.000Z"
-    },
-    {
-      "title": "دستگاه ماینر چیست و چگونه کار می‌کند؟ بررسی درآمد و مصرف برق ماینر",
-      "link": "https://arzdigital.com/blog/what-is-miner/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-22T11:51:10.000Z"
     }
   ]
 }
