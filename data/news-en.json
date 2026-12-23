@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:12:43.787Z",
+  "updatedAt": "2026-12-23T19:12:54.921Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-23T19:00:13.000Z"
+    },
     {
       "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
       "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -104,12 +110,6 @@
       "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-23T09:00:17.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-23T05:57:22.000Z"
     },
     {
       "title": "Governments take services offline as AI hackers threaten Christmas",
