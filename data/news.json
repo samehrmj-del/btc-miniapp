@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:12:35.846Z",
+  "updatedAt": "2026-12-23T07:12:39.208Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "چرا بیت‌کوین صعود کرد؟ از پژوهش امنیتی تا لیکویید شدن فروشندگان",
+      "link": "https://ramzarz.news/news/bitcoin-price-rise-quantum-research/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-23T06:45:31.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ بیت‌ کوین ۴۵ هزار دلاری، توقف کمپین ۷۶ هفته‌ای اتریوم و استیبل‌ کوین‌های وال‌ استریتی!",
       "link": "https://ramzarz.news/news/cryptonight-bitcoin-45k-ethereum-campaign-stablecoins/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/top-10-best-performing-crypto-assets-2026/",
       "source": "ارزدیجیتال",
       "time": "2026-12-22T08:35:11.000Z"
-    },
-    {
-      "title": "اتریوم از مقاومت برگشت؛ آیا سطح ۱۴۰۰ دلار حفظ می‌شود؟",
-      "link": "https://ramzarz.news/news/ethereum-rejection-1550-support-1250/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-22T07:43:35.000Z"
     }
   ]
 }
