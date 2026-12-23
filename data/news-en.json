@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:12:39.218Z",
+  "updatedAt": "2026-12-23T13:12:54.799Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-23T12:54:54.000Z"
+    },
+    {
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "source": "Decrypt",
+      "time": "2026-12-23T12:40:51.000Z"
+    },
+    {
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-23T12:30:44.000Z"
+    },
     {
       "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,24 +140,6 @@
       "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
       "source": "Decrypt",
       "time": "2026-12-22T16:01:02.000Z"
-    },
-    {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "source": "Decrypt",
-      "time": "2026-12-22T15:18:13.000Z"
-    },
-    {
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T14:04:58.000Z"
-    },
-    {
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T13:32:19.000Z"
     }
   ]
 }
