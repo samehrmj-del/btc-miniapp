@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:12:34.720Z",
+  "updatedAt": "2026-12-23T09:12:38.789Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 0
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "قیمت توکن DIA پیش از آغاز معاملات در آپ‌بیت، ۳ برابر شد!",
+      "link": "https://ramzarz.news/news/dia-price-surge-upbit-listing/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-23T09:01:26.000Z"
+    },
+    {
+      "title": "ائتلاف رمزارزی برای نجات اتریوم از تهدید کوانتومی",
+      "link": "https://tejaratnews.com/%d8%a7%d8%a6%d8%aa%d9%84%d8%a7%d9%81-%d8%b1%d9%85%d8%b2%d8%a7%d8%b1%d8%b2%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ac%d8%a7%d8%aa-%d8%a7%d8%aa%d8%b1%db%8c%d9%88%d9%85-%d8%a7%d8%b2-%d8%aa%d9%87%d8%af",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-23T08:30:58.000Z"
+    },
+    {
+      "title": "بیت‌کوین به سیاه‌ترین فصل خود نزدیک شد",
+      "link": "https://tejaratnews.com/%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%a8%d9%87-%d8%b3%db%8c%d8%a7%d9%87%d8%aa%d8%b1%db%8c%d9%86-%d9%81%d8%b5%d9%84-%d8%ae%d9%88%d8%af-%d9%86%d8%b2%d8%af%db%8c%da%a9-%d8%b4",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-23T08:19:50.000Z"
+    },
     {
       "title": "هشدار دوج کوین پس از هک ۴.۹ میلیون دلاری پل غیررسمی",
       "link": "https://ramzarz.news/news/dogecoin-warning-third-party-bridge-hack/",
@@ -92,24 +110,6 @@
       "link": "https://arzdigital.com/blog/gold-2027-outlook-robin-brooks/",
       "source": "ارزدیجیتال",
       "time": "2026-12-22T10:55:08.000Z"
-    },
-    {
-      "title": "۱۱۵ تریلیون دلار تراکنش USDC؛ چقدر از آن واقعاً خرج کالا و خدمات شده؟",
-      "link": "https://ramzarz.news/news/usdc-115-trillion-volume-real-payments/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-22T10:54:52.000Z"
-    },
-    {
-      "title": "خرید ۱.۲۵ میلیارد دلاری نهنگ‌ها؛ پایان روزهای نزولی بازار نزدیک است؟",
-      "link": "https://ramzarz.news/news/bitcoin-ethereum-xrp-whale-buying/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-22T09:44:30.000Z"
-    },
-    {
-      "title": "آمریکا ۴۸ دامنه اینترنتی مرتبط با کلاهبرداری رمزارزی را توقیف کرد",
-      "link": "https://ramzarz.news/news/us-seizes-48-crypto-ponzi-domains/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-22T08:49:44.000Z"
     }
   ]
 }
