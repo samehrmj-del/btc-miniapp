@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:12:39.208Z",
+  "updatedAt": "2026-12-23T08:12:34.720Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ],
   "items": [
+    {
+      "title": "هشدار دوج کوین پس از هک ۴.۹ میلیون دلاری پل غیررسمی",
+      "link": "https://ramzarz.news/news/dogecoin-warning-third-party-bridge-hack/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-23T07:47:12.000Z"
+    },
     {
       "title": "چرا بیت‌کوین صعود کرد؟ از پژوهش امنیتی تا لیکویید شدن فروشندگان",
       "link": "https://ramzarz.news/news/bitcoin-price-rise-quantum-research/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/us-seizes-48-crypto-ponzi-domains/",
       "source": "رمزارز نیوز",
       "time": "2026-12-22T08:49:44.000Z"
-    },
-    {
-      "title": "۱۰ ارز دیجیتال پرسود در ۲۰۲۶؛ کدام ارزها بازار نزولی را شکست دادند؟",
-      "link": "https://arzdigital.com/blog/top-10-best-performing-crypto-assets-2026/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-22T08:35:11.000Z"
     }
   ]
 }
