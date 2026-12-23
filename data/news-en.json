@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:12:38.141Z",
+  "updatedAt": "2026-12-23T18:12:43.787Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-23T18:08:28.000Z"
+    },
+    {
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-23T17:40:18.000Z"
+    },
+    {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-23T17:14:51.000Z"
+    },
     {
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
       "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-22T19:45:13.000Z"
-    },
-    {
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T19:22:24.000Z"
-    },
-    {
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T19:09:44.000Z"
-    },
-    {
-      "title": "Five of the Best-Performing Crypto Stocks of 2026",
-      "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-      "source": "Decrypt",
-      "time": "2026-12-22T19:01:02.000Z"
     }
   ]
 }
