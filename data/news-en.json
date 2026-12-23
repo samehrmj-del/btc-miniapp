@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:12:48.859Z",
+  "updatedAt": "2026-12-23T06:12:40.735Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,6 +22,12 @@
   ],
   "items": [
     {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-23T05:57:22.000Z"
+    },
+    {
       "title": "Governments take services offline as AI hackers threaten Christmas",
       "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -34,16 +40,10 @@
       "time": "2026-12-23T00:55:18.000Z"
     },
     {
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-22T23:02:28.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-22T22:41:22.000Z"
     },
     {
       "title": "Gemini expands prediction market business as crypto trading slows",
