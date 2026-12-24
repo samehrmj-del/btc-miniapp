@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:12:38.911Z",
+  "updatedAt": "2026-12-24T17:12:38.490Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-24T16:26:00.000Z"
+    },
     {
       "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
       "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-23T12:54:54.000Z"
-    },
-    {
-      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-      "source": "Decrypt",
-      "time": "2026-12-23T12:40:51.000Z"
     }
   ]
 }
