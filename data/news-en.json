@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:12:36.013Z",
+  "updatedAt": "2026-12-24T13:12:38.420Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-24T12:24:16.000Z"
+    },
     {
       "title": "US Treasury finalizes rules for state oversight of stablecoins",
       "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-23T11:46:08.000Z"
-    },
-    {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-23T11:00:00.000Z"
     }
   ]
 }
