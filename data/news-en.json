@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:12:39.771Z",
+  "updatedAt": "2026-12-24T01:12:35.574Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "5 unsettling ways AI could change privacy forever",
+      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-24T00:20:48.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-23T04:07:23.000Z"
-    },
-    {
-      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-23T00:55:18.000Z"
     }
   ]
 }
