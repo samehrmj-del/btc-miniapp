@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:12:38.209Z",
+  "updatedAt": "2026-12-24T15:12:34.832Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,16 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 4
+      "items": 3
     }
   ],
   "items": [
+    {
+      "title": "ارتقای کوانتومی ریپل یک سال جلو آمد؛ هولدرهای XRP چه باید بکنند؟",
+      "link": "https://ramzarz.news/news/xrpl-post-quantum-upgrade-2027/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-24T14:30:27.000Z"
+    },
     {
       "title": "پیش‌بینی کوین‌بیس از بازار کریپتو در ۲۰۲۷؛ چه ارزهایی شانس رشد دارند؟",
       "link": "https://arzdigital.com/blog/coinbase-2027-crypto-market-outlook/",
@@ -98,12 +104,6 @@
       "link": "https://ramzarz.news/news/stablecoin-market-cap-drops-250b/",
       "source": "رمزارز نیوز",
       "time": "2026-12-23T09:40:53.000Z"
-    },
-    {
-      "title": "قیمت توکن DIA پیش از آغاز معاملات در آپ‌بیت، ۳ برابر شد!",
-      "link": "https://ramzarz.news/news/dia-price-surge-upbit-listing/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-23T09:01:26.000Z"
     },
     {
       "title": "ائتلاف رمزارزی برای نجات اتریوم از تهدید کوانتومی",
