@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:12:39.223Z",
+  "updatedAt": "2026-12-24T09:12:37.799Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 3
     }
   ],
   "items": [
+    {
+      "title": "کریسمس و ترس از هوش مصنوعی؛ سامانه‌های دولتی و مالی تعطیل شدند!",
+      "link": "https://ramzarz.news/news/ai-cybersecurity-fear-holiday-outages/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-24T09:00:59.000Z"
+    },
+    {
+      "title": "ریال دیجیتال؛ از کاهش هزینه مبادلات تا افزایش شفافیت مالی در اقتصاد",
+      "link": "https://tejaratnews.com/%d8%b1%db%8c%d8%a7%d9%84-%d8%af%db%8c%d8%ac%db%8c%d8%aa%d8%a7%d9%84%d8%9b-%d8%a7%d8%b2-%da%a9%d8%a7%d9%87%d8%b4-%d9%87%d8%b2%db%8c%d9%86%d9%87-%d9%85%d8%a8%d8%a7%d8%af%d9%84%d8%a7%d8%aa-%d8%aa%d8%a7",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-24T08:39:23.000Z"
+    },
+    {
+      "title": "هشدار بایننس به معامله‌گران؛ این ۸ آلت‌ کوین ممکن است از لیست معاملات حذف شوند!",
+      "link": "https://ramzarz.news/news/binance-monitoring-tags-eight-altcoins/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-24T08:30:15.000Z"
+    },
     {
       "title": "بیت‌ کوین و خروج سرمایه؛ قیمت به کدام سو می‌رود؟",
       "link": "https://ramzarz.news/news/bitcoin-outflows-price-next-move/",
@@ -82,18 +100,6 @@
       "time": "2026-12-23T07:47:12.000Z"
     },
     {
-      "title": "چرا بیت‌کوین صعود کرد؟ از پژوهش امنیتی تا لیکویید شدن فروشندگان",
-      "link": "https://ramzarz.news/news/bitcoin-price-rise-quantum-research/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-23T06:45:31.000Z"
-    },
-    {
-      "title": "شب‌نامه کریپتو؛ بیت‌ کوین ۴۵ هزار دلاری، توقف کمپین ۷۶ هفته‌ای اتریوم و استیبل‌ کوین‌های وال‌ استریتی!",
-      "link": "https://ramzarz.news/news/cryptonight-bitcoin-45k-ethereum-campaign-stablecoins/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-22T17:30:24.000Z"
-    },
-    {
       "title": "۴ گام حیاتی برای نجات بیت کوین از کابوس کوانتومی",
       "link": "https://arzdigital.com/blog/grayscale-bitcoin-quantum-four-steps/",
       "source": "ارزدیجیتال",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/gold-price-prediction-next-week-5-to-11-dey-1405/",
       "source": "ارزدیجیتال",
       "time": "2026-12-22T13:07:06.000Z"
-    },
-    {
-      "title": "صرافی کوکوین چیست؟ آخرین وضعیت فعالیت و آموزش کوکوین (۲۰۲۷)",
-      "link": "https://arzdigital.com/blog/kucoin-exchange-complete-guide/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-22T13:02:53.000Z"
     }
   ]
 }
