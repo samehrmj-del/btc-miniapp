@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:12:38.718Z",
+  "updatedAt": "2026-12-24T16:12:38.911Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 29
+      "items": 30
     }
   ],
   "items": [
+    {
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "source": "Decrypt",
+      "time": "2026-12-24T16:01:02.000Z"
+    },
     {
       "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
       "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
       "source": "Decrypt",
       "time": "2026-12-23T12:40:51.000Z"
-    },
-    {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-23T12:30:44.000Z"
     }
   ]
 }

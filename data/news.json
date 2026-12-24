@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:12:34.832Z",
+  "updatedAt": "2026-12-24T16:12:38.378Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,7 +17,7 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 3
+      "items": 2
     }
   ],
   "items": [
@@ -106,10 +106,10 @@
       "time": "2026-12-23T09:40:53.000Z"
     },
     {
-      "title": "ائتلاف رمزارزی برای نجات اتریوم از تهدید کوانتومی",
-      "link": "https://tejaratnews.com/%d8%a7%d8%a6%d8%aa%d9%84%d8%a7%d9%81-%d8%b1%d9%85%d8%b2%d8%a7%d8%b1%d8%b2%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d9%86%d8%ac%d8%a7%d8%aa-%d8%a7%d8%aa%d8%b1%db%8c%d9%88%d9%85-%d8%a7%d8%b2-%d8%aa%d9%87%d8%af",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-23T08:30:58.000Z"
+      "title": "۴ گام حیاتی برای نجات بیت کوین از کابوس کوانتومی",
+      "link": "https://arzdigital.com/blog/grayscale-bitcoin-quantum-four-steps/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-22T14:12:18.000Z"
     }
   ]
 }
