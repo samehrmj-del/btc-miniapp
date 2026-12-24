@@ -17,6 +17,30 @@
   },
   "history": [
     {
+      "at": "2026-12-24T15:49:25.743Z",
+      "candle": 1798122600,
+      "market": "BTCIRT",
+      "kind": "signal1h",
+      "tf": "1h",
+      "from": "wait",
+      "to": "buy",
+      "text": "سیگنال ۱ ساعته بیت‌کوین/تومان از «صبر» به «خرید» تغییر کرد (اطمینان ۵۳٪)",
+      "price": 14380000000,
+      "sent": true
+    },
+    {
+      "at": "2026-12-24T15:49:25.275Z",
+      "candle": 1798122600,
+      "market": "BTCUSDT",
+      "kind": "signal1h",
+      "tf": "1h",
+      "from": "wait",
+      "to": "buy",
+      "text": "سیگنال ۱ ساعته بیت‌کوین/تتر (دلار) از «صبر» به «خرید» تغییر کرد (اطمینان ۵۳٪)",
+      "price": 49495,
+      "sent": true
+    },
+    {
       "at": "2026-12-24T13:49:19.914Z",
       "candle": 1798115400,
       "market": "BTCUSDT",
@@ -315,33 +339,9 @@
       "text": "روند ۴ ساعته بیت‌کوین/تومان از «نزولی» به «خنثی» تغییر کرد",
       "price": 13465999996,
       "sent": true
-    },
-    {
-      "at": "2026-12-22T02:34:29.964Z",
-      "candle": 1797903000,
-      "market": "BTCUSDT",
-      "kind": "signal1h",
-      "tf": "1h",
-      "from": "sell",
-      "to": "wait",
-      "text": "سیگنال ۱ ساعته بیت‌کوین/تتر (دلار) از «فروش / خروج از پوزیشن» به «صبر» تغییر کرد (اطمینان ۱۷٪)",
-      "price": 45313.87,
-      "sent": true
-    },
-    {
-      "at": "2026-12-21T23:34:33.430Z",
-      "candle": 1797892200,
-      "market": "BTCIRT",
-      "kind": "signal1h",
-      "tf": "1h",
-      "from": "sell",
-      "to": "wait",
-      "text": "سیگنال ۱ ساعته بیت‌کوین/تومان از «فروش / خروج از پوزیشن» به «صبر» تغییر کرد (اطمینان ۱۷٪)",
-      "price": 13239999980,
-      "sent": true
     }
   ],
-  "updatedAt": "2026-12-24T13:49:20.257Z",
+  "updatedAt": "2026-12-24T15:49:25.743Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -361,22 +361,22 @@
   },
   "signals1h": {
     "BTCUSDT": {
-      "t": 1798115400,
-      "action": "wait",
+      "t": 1798122600,
+      "action": "buy",
       "lean": "buy",
-      "score": 60,
-      "confidence": 61,
-      "price": 48500,
-      "alertAt": 1798120157
+      "score": 52,
+      "confidence": 53,
+      "price": 49495,
+      "alertAt": 1798127361
     },
     "BTCIRT": {
-      "t": 1798083000,
-      "action": "wait",
+      "t": 1798122600,
+      "action": "buy",
       "lean": "buy",
-      "score": 63,
-      "confidence": 64,
-      "price": 13701000009,
-      "alertAt": 1797896069
+      "score": 52,
+      "confidence": 53,
+      "price": 14380000000,
+      "alertAt": 1798127361
     }
   },
   "regime1h": {
