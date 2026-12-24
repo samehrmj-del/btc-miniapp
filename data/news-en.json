@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:12:38.420Z",
+  "updatedAt": "2026-12-24T14:12:38.718Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -22,6 +22,18 @@
   ],
   "items": [
     {
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "source": "Decrypt",
+      "time": "2026-12-24T14:01:03.000Z"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-24T13:25:01.000Z"
+    },
+    {
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
       "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -38,12 +50,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-24T09:08:08.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-24T06:00:00.000Z"
     },
     {
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-23T12:30:44.000Z"
-    },
-    {
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-23T11:46:08.000Z"
     }
   ]
 }
