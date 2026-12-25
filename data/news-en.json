@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:12:36.784Z",
+  "updatedAt": "2026-12-25T06:12:40.324Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-25T06:00:00.000Z"
+    },
     {
       "title": "6 of the biggest crypto security questions this year",
       "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-23T17:14:51.000Z"
-    },
-    {
-      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-      "source": "Decrypt",
-      "time": "2026-12-23T14:34:13.000Z"
     }
   ]
 }
