@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:12:38.972Z",
+  "updatedAt": "2026-12-25T18:12:50.055Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "source": "Decrypt",
+      "time": "2026-12-25T18:01:02.000Z"
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-25T18:00:00.000Z"
+    },
     {
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-24T01:28:26.000Z"
-    },
-    {
-      "title": "5 unsettling ways AI could change privacy forever",
-      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-24T00:20:48.000Z"
-    },
-    {
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "source": "Decrypt",
-      "time": "2026-12-23T21:01:03.000Z"
     }
   ]
 }
