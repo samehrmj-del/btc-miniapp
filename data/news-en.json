@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:12:35.938Z",
+  "updatedAt": "2026-12-25T04:12:36.784Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -56,12 +56,6 @@
       "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
       "source": "Decrypt",
       "time": "2026-12-24T14:01:03.000Z"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-24T13:25:01.000Z"
     },
     {
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -140,6 +134,12 @@
       "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-23T17:14:51.000Z"
+    },
+    {
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "source": "Decrypt",
+      "time": "2026-12-23T14:34:13.000Z"
     }
   ]
 }
