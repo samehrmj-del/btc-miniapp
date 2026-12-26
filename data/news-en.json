@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:12:39.393Z",
+  "updatedAt": "2026-12-26T18:12:39.306Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-26T18:00:00.000Z"
+    },
     {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-24T10:56:22.000Z"
-    },
-    {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-24T09:08:08.000Z"
     }
   ]
 }
