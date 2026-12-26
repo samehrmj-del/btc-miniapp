@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:12:39.555Z",
+  "updatedAt": "2026-12-26T10:12:51.553Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "آینده ارز مانترا؛ پیش بینی قیمت ارز OM از سال ۲۰۲۷ تا ۲۰۵۰",
+      "link": "https://arzdigital.com/blog/mantra-om-price-prediction/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-26T09:48:51.000Z"
+    },
+    {
+      "title": "چهار نهاد ناظر بازار رمزارز ایران شدند؛ سهم هر کدام چیست؟",
+      "link": "https://ramzarz.news/news/iran-crypto-four-regulators/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-26T09:42:56.000Z"
+    },
     {
       "title": "کارنامه امنیت سایبری ۱۵ صرافی ایرانی منتشر شد؛ ۶ صرافی در سطح مطلوب",
       "link": "https://ramzarz.news/news/iran-crypto-exchanges-cybersecurity-ranking/",
@@ -94,22 +106,10 @@
       "time": "2026-12-24T17:48:20.000Z"
     },
     {
-      "title": "شب‌نامه کریپتو؛ بیت کوین ۵۰ هزار دلاری، پژوهش مهم آنتروپیک و نهایی شدن قانون GENIUS!",
-      "link": "https://ramzarz.news/news/cryptonight-btc-50k-anthropic-genius/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-24T17:00:07.000Z"
-    },
-    {
       "title": "پیش‌بینی کوین‌بیس از بازار کریپتو در ۲۰۲۷؛ چه ارزهایی شانس رشد دارند؟",
       "link": "https://arzdigital.com/blog/coinbase-2027-crypto-market-outlook/",
       "source": "ارزدیجیتال",
       "time": "2026-12-24T13:39:25.000Z"
-    },
-    {
-      "title": "جزئیات گزارش جدید انتروپیک که با جهش بیت کوین همراه شد",
-      "link": "https://arzdigital.com/blog/anthropic-quantum-report-bitcoin-price-surge/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-24T10:56:23.000Z"
     }
   ]
 }
