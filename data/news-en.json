@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:12:37.697Z",
+  "updatedAt": "2026-12-26T12:12:38.530Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-26T12:00:00.000Z"
+    },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-24T04:27:05.000Z"
-    },
-    {
-      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-24T02:53:07.000Z"
     }
   ]
 }
