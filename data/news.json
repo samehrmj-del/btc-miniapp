@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:12:35.930Z",
+  "updatedAt": "2026-12-26T09:12:39.555Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -22,10 +22,22 @@
   ],
   "items": [
     {
+      "title": "کارنامه امنیت سایبری ۱۵ صرافی ایرانی منتشر شد؛ ۶ صرافی در سطح مطلوب",
+      "link": "https://ramzarz.news/news/iran-crypto-exchanges-cybersecurity-ranking/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-26T08:50:48.000Z"
+    },
+    {
       "title": "خرید ۱۴.۷ میلیارد دلاری استراتژی؛ چرا بیت‌کوینِ هر سهم کمتر شد؟",
       "link": "https://ramzarz.news/news/strategy-855k-bitcoin-per-share-decline/",
       "source": "رمزارز نیوز",
       "time": "2026-12-26T08:04:55.000Z"
+    },
+    {
+      "title": "بهترین ارزهای شبکه سولانا در سال ۲۰۲۷؛ معرفی ۱۰ ارز آینده‌دار",
+      "link": "https://arzdigital.com/blog/best-solana-network-tokens/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-26T08:00:00.000Z"
     },
     {
       "title": "هفته پرخبر رمزارزها؛ بیت‌کوین بالای ۵۰ هزار دلار، سرقت از کوین‌بیس",
@@ -88,12 +100,6 @@
       "time": "2026-12-24T17:00:07.000Z"
     },
     {
-      "title": "ارتقای کوانتومی ریپل یک سال جلو آمد؛ هولدرهای XRP چه باید بکنند؟",
-      "link": "https://ramzarz.news/news/xrpl-post-quantum-upgrade-2027/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-24T14:30:27.000Z"
-    },
-    {
       "title": "پیش‌بینی کوین‌بیس از بازار کریپتو در ۲۰۲۷؛ چه ارزهایی شانس رشد دارند؟",
       "link": "https://arzdigital.com/blog/coinbase-2027-crypto-market-outlook/",
       "source": "ارزدیجیتال",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/anthropic-quantum-report-bitcoin-price-surge/",
       "source": "ارزدیجیتال",
       "time": "2026-12-24T10:56:23.000Z"
-    },
-    {
-      "title": "۴ گام حیاتی برای نجات بیت کوین از کابوس کوانتومی",
-      "link": "https://arzdigital.com/blog/grayscale-bitcoin-quantum-four-steps/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-22T14:12:18.000Z"
     }
   ]
 }
