@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:12:39.019Z",
+  "updatedAt": "2026-12-26T18:01:57.557Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "بحران سودآوری ماینرهای بیت‌کوین؛ فروش گسترده و چرخش به هوش مصنوعی",
+      "link": "https://ramzarz.news/news/bitcoin-miners-profitability-crisis/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-26T17:30:38.000Z"
+    },
+    {
+      "title": "پیش‌بینی قیمت بیت کوین تا پایان ۲۰۲۷؛ بازگشت پرقدرت یا سقوط بیشتر؟",
+      "link": "https://arzdigital.com/blog/bitcoin-price-in-2027-and-how-much-ground-btc-could-realistically-recover/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-26T17:30:00.000Z"
+    },
     {
       "title": "پیش‌بینی شورای جهانی طلا برای قیمت اونس طلا در سال ۲۰۲۷",
       "link": "https://arzdigital.com/blog/gold-price-outlook-2027-world-gold-council/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/strategy-855k-bitcoin-per-share-decline/",
       "source": "رمزارز نیوز",
       "time": "2026-12-26T08:04:55.000Z"
-    },
-    {
-      "title": "بهترین ارزهای شبکه سولانا در سال ۲۰۲۷؛ معرفی ۱۰ ارز آینده‌دار",
-      "link": "https://arzdigital.com/blog/best-solana-network-tokens/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-26T08:00:00.000Z"
-    },
-    {
-      "title": "هفته پرخبر رمزارزها؛ بیت‌کوین بالای ۵۰ هزار دلار، سرقت از کوین‌بیس",
-      "link": "https://ramzarz.news/news/bitcoin-50k-bitmine-coinbase-weekly-recap/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-26T06:44:20.000Z"
     }
   ]
 }
