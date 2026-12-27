@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:12:34.957Z",
+  "updatedAt": "2026-12-27T14:12:42.336Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "The West is building walls. Build your plan B first",
+      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-27T14:00:00.000Z"
+    },
     {
       "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
       "source": "Decrypt",
       "time": "2026-12-24T14:01:03.000Z"
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-24T12:24:16.000Z"
     }
   ]
 }
