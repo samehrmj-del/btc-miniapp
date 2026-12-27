@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:12:42.336Z",
+  "updatedAt": "2026-12-27T18:12:35.865Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 29
+      "items": 27
     }
   ],
   "items": [
+    {
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-27T18:00:00.000Z"
+    },
     {
       "title": "The West is building walls. Build your plan B first",
       "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
       "source": "Decrypt",
       "time": "2026-12-24T16:01:02.000Z"
-    },
-    {
-      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "source": "Decrypt",
-      "time": "2026-12-24T14:01:03.000Z"
     }
   ]
 }
