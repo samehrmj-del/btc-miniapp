@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:12:35.299Z",
+  "updatedAt": "2026-12-28T12:12:39.861Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "آینده لایت کوین چگونه است؟ پیش بینی قیمت LTC از ۲۰۲۷ تا ۲۰۵۰",
+      "link": "https://arzdigital.com/blog/litecoin-future-price-prediction/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T12:12:13.000Z"
+    },
+    {
+      "title": "ظهوریان: قانون جدید استخراج غیرمجاز رمزارز بخشی از ناترازی برق را کاهش می‌دهد",
+      "link": "https://tejaratnews.com/%d8%b8%d9%87%d9%88%d8%b1%db%8c%d8%a7%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%ac%d8%af%db%8c%d8%af-%d8%a7%d8%b3%d8%aa%d8%ae%d8%b1%d8%a7%d8%ac-%d8%ba%db%8c%d8%b1%d9%85%d8%ac%d8%a7%d8%b2-%d8%b1%d9%85",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-28T11:36:17.000Z"
+    },
+    {
+      "title": "مونرو چهار روز بالای ۴۰۰ دلار رفت؛ اما چرا دوام نیاورد؟",
+      "link": "https://ramzarz.news/news/monero-400-dollar-price-pullback/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-28T11:30:56.000Z"
+    },
     {
       "title": "بهترین API قیمت طلا، دلار و ارز در ایران؛ مقایسه ۴ وب‌سرویس‌ ایرانی",
       "link": "https://arzdigital.com/blog/best-gold-currency-price-api/",
@@ -92,24 +110,6 @@
       "link": "https://ramzarz.news/news/solana-dex-volume-price-60/",
       "source": "رمزارز نیوز",
       "time": "2026-12-27T15:30:19.000Z"
-    },
-    {
-      "title": "چگونه میانگین قیمت خرید ارز دیجیتال را محاسبه کنیم؟ با فرمول و مثال",
-      "link": "https://arzdigital.com/blog/how-to-calculate-average-crypto-purchase-price/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-27T13:20:38.000Z"
-    },
-    {
-      "title": "بهترین توکن‌های شبکه اتریوم در سال ۲۰۲۷؛ معرفی ۱۰ ارز دیجیتال برتر",
-      "link": "https://arzdigital.com/blog/best-ethereum-network-tokens/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-27T13:11:42.000Z"
-    },
-    {
-      "title": "لئو از دوج‌کوین جلو زد؛ اما پشت این رتبه بالاتر چه می‌گذرد؟",
-      "link": "https://ramzarz.news/news/leo-dogecoin-market-cap-trading-volume/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-27T12:47:27.000Z"
     }
   ]
 }
