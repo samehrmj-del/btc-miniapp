@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:12:35.414Z",
+  "updatedAt": "2026-12-28T04:12:35.909Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,7 +17,7 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ],
   "items": [
@@ -106,10 +106,10 @@
       "time": "2026-12-27T07:31:29.000Z"
     },
     {
-      "title": "کره‌شمالی متهم به سرقت ۴۰۰ میلیون دلار رمزارز با هوش مصنوعی شد",
-      "link": "https://tejaratnews.com/%da%a9%d8%b1%d9%87%d8%b4%d9%85%d8%a7%d9%84%db%8c-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%87-%d8%b3%d8%b1%d9%82%d8%aa-%db%b4%db%b0%db%b0-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86-%d8%af%d9%84%d8%a7",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-27T07:15:15.000Z"
+      "title": "بیت‌کوین از سهام آمریکا عقب افتاد؛ پایان برتری یا فرصت دوباره؟",
+      "link": "https://ramzarz.news/news/bitcoin-sp500-performance-gap-2026/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-27T06:49:46.000Z"
     }
   ]
 }
