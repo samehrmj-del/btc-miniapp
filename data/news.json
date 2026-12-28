@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:12:35.909Z",
+  "updatedAt": "2026-12-28T07:12:49.052Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "چرا بیت‌کوین دوباره زیر ۴۹ هزار دلار رفت؟",
+      "link": "https://ramzarz.news/news/bitcoin-falls-below-49000/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-28T07:03:39.000Z"
+    },
     {
       "title": "استخراج بیت کوین دوباره آسان‌تر شد؛ سختی شبکه ۱۴.۶ درصد زیر اوج اکتبر",
       "link": "https://ramzarz.news/news/bitcoin-mining-difficulty-second-december-drop/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/hyperliquid-hype-5-bullish-developments-2027/",
       "source": "ارزدیجیتال",
       "time": "2026-12-27T07:31:29.000Z"
-    },
-    {
-      "title": "بیت‌کوین از سهام آمریکا عقب افتاد؛ پایان برتری یا فرصت دوباره؟",
-      "link": "https://ramzarz.news/news/bitcoin-sp500-performance-gap-2026/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-27T06:49:46.000Z"
     }
   ]
 }
