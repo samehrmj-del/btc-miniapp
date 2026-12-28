@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:12:37.716Z",
+  "updatedAt": "2026-12-28T20:12:39.814Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 28
+      "items": 27
     }
   ],
   "items": [
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-28T19:40:06.000Z"
+    },
+    {
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-28T19:17:10.000Z"
+    },
     {
       "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
       "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T04:50:19.000Z"
-    },
-    {
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T03:28:24.000Z"
-    },
-    {
-      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T01:41:23.000Z"
     }
   ]
 }
