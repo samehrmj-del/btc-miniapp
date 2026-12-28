@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:12:38.941Z",
+  "updatedAt": "2026-12-28T10:12:41.297Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ],
   "items": [
+    {
+      "title": "۵ رویداد سرنوشت‌ساز برای بیت کوین و طلا در آخرین روزهای ۲۰۲۶",
+      "link": "https://arzdigital.com/blog/bitcoin-gold-stocks-events-final-week/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T10:04:37.000Z"
+    },
+    {
+      "title": "آخرین آزمون بیت‌کوین در ۲۰۲۶؛ چه اتفاق‌هایی قیمت را تکان می‌دهند؟",
+      "link": "https://ramzarz.news/news/bitcoin-year-end-2026-market-events/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-28T09:44:25.000Z"
+    },
+    {
+      "title": "سرقت رمزارزها از مرز ۱۰ میلیارد دلار گذشت",
+      "link": "https://tejaratnews.com/%d8%b3%d8%b1%d9%82%d8%aa-%d8%b1%d9%85%d8%b2%d8%a7%d8%b1%d8%b2%d9%87%d8%a7-%d8%a7%d8%b2-%d9%85%d8%b1%d8%b2-%db%b1%db%b0-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%d8%af-%d8%af%d9%84%d8%a7%d8%b1-%da%af%d8%b0",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-28T09:25:42.000Z"
+    },
     {
       "title": "افزایش قیمت نفت و عقب‌نشینی بیت‌کوین و طلا، در پی حمله آمریکا به کوبا",
       "link": "https://ramzarz.news/news/cuba-strike-oil-bitcoin-gold/",
@@ -92,24 +110,6 @@
       "link": "https://ramzarz.news/news/shiba-inu-demand-slows-after-christmas-rally/",
       "source": "رمزارز نیوز",
       "time": "2026-12-27T10:47:15.000Z"
-    },
-    {
-      "title": "طلای گرازیلا (Graziella) چیست؟ معرفی انواع مدل‌ها، اجرت و ارزش خرید",
-      "link": "https://arzdigital.com/blog/what-is-graziella-gold/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-27T10:30:00.000Z"
-    },
-    {
-      "title": "انتقاد از سفته‌بازی پس از درآمد ۴.۱ میلیارد دلاری؛ مدیرعامل کوین‌بیس زیر سؤال رفت!",
-      "link": "https://ramzarz.news/news/coinbase-ceo-speculation-revenue-backlash/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-27T09:47:45.000Z"
-    },
-    {
-      "title": "بینگ ایکس (BingX) چیست؟ آموزش صرافی بینگ ایکس و وضعیت ایرانیان (آپدیت ۲۰۲۷)",
-      "link": "https://arzdigital.com/blog/bingx-exchange-tutorial/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-27T09:37:45.000Z"
     }
   ]
 }
