@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:12:35.865Z",
+  "updatedAt": "2026-12-28T02:12:34.353Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-28T01:41:23.000Z"
+    },
     {
       "title": "The $10B question: Where is crypto safe after 2026?",
       "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-24T16:26:00.000Z"
-    },
-    {
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "source": "Decrypt",
-      "time": "2026-12-24T16:01:02.000Z"
     }
   ]
 }
