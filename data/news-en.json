@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:12:40.393Z",
+  "updatedAt": "2026-12-28T13:12:40.422Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-28T13:02:24.000Z"
+    },
+    {
+      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+      "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-28T12:16:09.000Z"
+    },
     {
       "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
       "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-25T21:50:46.000Z"
-    },
-    {
-      "title": "The 10 Most-Hyped Crypto Projects of 2026",
-      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-      "source": "Decrypt",
-      "time": "2026-12-25T18:01:02.000Z"
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-25T18:00:00.000Z"
     }
   ]
 }
