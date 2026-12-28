@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:12:39.814Z",
+  "updatedAt": "2026-12-28T21:12:39.228Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 27
+      "items": 26
     }
   ],
   "items": [
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-28T20:56:12.000Z"
+    },
     {
       "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
       "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T08:33:45.000Z"
-    },
-    {
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T04:50:19.000Z"
     }
   ]
 }
