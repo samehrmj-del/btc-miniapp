@@ -17,6 +17,18 @@
   },
   "history": [
     {
+      "at": "2026-12-28T15:34:21.166Z",
+      "candle": 1798468200,
+      "market": "BTCUSDT",
+      "kind": "signal1h",
+      "tf": "1h",
+      "from": "sell",
+      "to": "wait",
+      "text": "سیگنال ۱ ساعته بیت‌کوین/تتر (دلار) از «فروش / خروج از پوزیشن» به «صبر» تغییر کرد (اطمینان ۱۸٪)",
+      "price": 48860,
+      "sent": true
+    },
+    {
       "at": "2026-12-28T13:34:25.457Z",
       "candle": 1798461000,
       "market": "BTCIRT",
@@ -349,18 +361,9 @@
       "text": "تقاطع صعودی EMA21 و EMA50 در نمودار ۴ ساعته بیت‌کوین/تومان",
       "price": 13701000009,
       "sent": true
-    },
-    {
-      "at": "2026-12-24T04:34:25.300Z",
-      "candle": 1798072200,
-      "market": "BTCIRT",
-      "kind": "trend",
-      "text": "روند ۴ ساعته بیت‌کوین/تومان از «خنثی» به «صعودی» تغییر کرد",
-      "price": 13701000009,
-      "sent": true
     }
   ],
-  "updatedAt": "2026-12-28T13:34:25.457Z",
+  "updatedAt": "2026-12-28T15:34:21.604Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -380,13 +383,13 @@
   },
   "signals1h": {
     "BTCUSDT": {
-      "t": 1798439400,
-      "action": "sell",
-      "lean": "sell",
-      "score": -35,
-      "confidence": 36,
-      "price": 47969.81,
-      "alertAt": 1798443255
+      "t": 1798468200,
+      "action": "wait",
+      "lean": "wait",
+      "score": 18,
+      "confidence": 18,
+      "price": 48860,
+      "alertAt": 1798472057
     },
     "BTCIRT": {
       "t": 1798461000,
