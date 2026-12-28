@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:00:37.437Z",
+  "updatedAt": "2026-12-28T09:12:38.941Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "افزایش قیمت نفت و عقب‌نشینی بیت‌کوین و طلا، در پی حمله آمریکا به کوبا",
+      "link": "https://ramzarz.news/news/cuba-strike-oil-bitcoin-gold/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-28T08:44:31.000Z"
+    },
     {
       "title": "مت‌گاکس پس از شش ماه سکوت، ۱.۶۶ میلیارد دلار بیت‌کوین جابه‌جا کرد",
       "link": "https://ramzarz.news/news/mt-gox-bitcoin-transfer-six-month-pause/",
@@ -104,12 +110,6 @@
       "link": "https://arzdigital.com/blog/bingx-exchange-tutorial/",
       "source": "ارزدیجیتال",
       "time": "2026-12-27T09:37:45.000Z"
-    },
-    {
-      "title": "نفوذ امنیتی به اپراتور لیدو؛ ۲۶۰ هزار اتریوم درگیر شد، زیان چقدر است؟",
-      "link": "https://ramzarz.news/news/lido-ethereum-staking-security-breach/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-27T08:44:36.000Z"
     }
   ]
 }
