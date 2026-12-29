@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:12:39.999Z",
+  "updatedAt": "2026-12-29T10:16:38.967Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T09:42:18.000Z"
+    },
     {
       "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
       "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-      "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T11:56:31.000Z"
     }
   ]
 }
