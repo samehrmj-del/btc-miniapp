@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:12:50.485Z",
+  "updatedAt": "2026-12-29T23:12:35.429Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,30 @@
     }
   ],
   "items": [
+    {
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T23:02:40.000Z"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T22:19:46.000Z"
+    },
+    {
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T22:12:43.000Z"
+    },
+    {
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T22:09:54.000Z"
+    },
     {
       "title": "Solana lender Save to shut down after exploit, citing AI security risks",
       "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -94,12 +118,6 @@
       "time": "2026-12-29T13:46:45.000Z"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T13:28:28.000Z"
-    },
-    {
       "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
       "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-29T11:00:20.000Z"
-    },
-    {
-      "title": "Crypto’s biggest market winners and losers of 2026",
-      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T11:00:00.000Z"
-    },
-    {
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T10:35:56.000Z"
-    },
-    {
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T09:42:18.000Z"
     }
   ]
 }
