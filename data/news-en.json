@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:16:38.967Z",
+  "updatedAt": "2026-12-29T10:49:50.380Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T10:35:56.000Z"
+    },
     {
       "title": "Lido plans January governance vote for post-quantum staking transition",
       "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
       "source": "Decrypt",
       "time": "2026-12-28T12:01:03.000Z"
-    },
-    {
-      "title": "Can crypto self-custody survive the next decade?",
-      "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T12:00:00.000Z"
     }
   ]
 }
