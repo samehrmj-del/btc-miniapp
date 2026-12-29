@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:12:40.353Z",
+  "updatedAt": "2026-12-29T17:12:39.767Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 24
+      "items": 25
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T16:52:31.000Z"
+    },
+    {
+      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "source": "Decrypt",
+      "time": "2026-12-29T16:34:37.000Z"
+    },
     {
       "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
       "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
       "source": "Decrypt",
       "time": "2026-12-28T17:50:47.000Z"
-    },
-    {
-      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-      "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-      "source": "Decrypt",
-      "time": "2026-12-28T16:58:01.000Z"
-    },
-    {
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T16:43:29.000Z"
     }
   ]
 }
