@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:12:37.054Z",
+  "updatedAt": "2026-12-29T14:12:48.245Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "هشدار درباره سرقت ارزهای دیجیتال از طریق لینک واقعی گوگل داکس",
+      "link": "https://ramzarz.news/news/google-docs-crypto-theft-warning/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-29T13:24:41.000Z"
+    },
     {
       "title": "پیش بینی قیمت طلا در هفته آینده؛ ۱۲ تا ۱۸ دی ۱۴۰۵",
       "link": "https://arzdigital.com/blog/gold-price-prediction-next-week-12-to-18-dey-1405/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/hot-seat-trump-fed-clash/",
       "source": "رمزارز نیوز",
       "time": "2026-12-28T15:00:03.000Z"
-    },
-    {
-      "title": "پیش‌بینی آینده سولانا در ۲۰۲۷؛ چه قیمتی ضرر خریداران را جبران می‌کند؟",
-      "link": "https://arzdigital.com/blog/solana-price-in-2027-and-how-much-ground-sol-could-realistically-recover/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-28T14:55:08.000Z"
     }
   ]
 }

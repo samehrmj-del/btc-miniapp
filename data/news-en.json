@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:12:37.400Z",
+  "updatedAt": "2026-12-29T14:12:48.623Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T13:46:45.000Z"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T13:28:28.000Z"
+    },
     {
       "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
       "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -82,12 +94,6 @@
       "time": "2026-12-29T00:20:45.000Z"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T21:59:07.000Z"
-    },
-    {
       "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
       "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
       "source": "Decrypt",
       "time": "2026-12-28T16:22:15.000Z"
-    },
-    {
-      "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
-      "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
-      "source": "Decrypt",
-      "time": "2026-12-28T15:01:03.000Z"
     }
   ]
 }
