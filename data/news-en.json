@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:12:40.717Z",
+  "updatedAt": "2026-12-29T19:12:40.486Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 25
+      "items": 24
     }
   ],
   "items": [
+    {
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T19:07:10.000Z"
+    },
     {
       "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T19:40:06.000Z"
-    },
-    {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T19:17:10.000Z"
     }
   ]
 }
