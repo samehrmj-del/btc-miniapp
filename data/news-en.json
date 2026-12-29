@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:12:41.312Z",
+  "updatedAt": "2026-12-29T13:12:37.400Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T12:51:46.000Z"
+    },
+    {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T12:11:54.000Z"
+    },
     {
       "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
       "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
@@ -128,18 +140,6 @@
       "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
       "source": "Decrypt",
       "time": "2026-12-28T15:01:03.000Z"
-    },
-    {
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T14:17:03.000Z"
-    },
-    {
-      "title": "Vietnam grants first crypto exchange license to SCEX",
-      "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T13:48:41.000Z"
     }
   ]
 }
