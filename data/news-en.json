@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:12:40.574Z",
+  "updatedAt": "2026-12-29T09:12:39.999Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,12 +17,18 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 26
+      "items": 25
     }
   ],
   "items": [
     {
-      "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T08:29:09.000Z"
+    },
+    {
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
       "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-29T04:57:30.000Z"
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T11:56:31.000Z"
-    },
-    {
-      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T11:39:47.000Z"
     }
   ]
 }

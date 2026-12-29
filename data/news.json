@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T08:12:58.973Z",
+  "updatedAt": "2026-12-29T09:12:39.397Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
       "url": "https://arzdigital.com/feed/",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "items": 24
     },
     {
       "source": "رمزارز نیوز",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "خروج سنگین نهنگ اتریوم از استیکینگ؛ ۳۴۶ میلیون دلار راهی بایننس شد",
+      "link": "https://ramzarz.news/news/ethereum-whale-staking-exit-binance/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-29T08:53:18.000Z"
+    },
+    {
+      "title": "۵ پیش‌بینی غافلگیرکننده بنیان‌گذار سولانا درباره اقتصاد و فناوری در ۲۰۲۷",
+      "link": "https://arzdigital.com/blog/solana-co-founder-anatoly-yakovenko-2027-predictions/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-29T08:28:37.000Z"
+    },
     {
       "title": "جهش ۱۰۶ درصدی ماگما پیش از آغاز معاملات در آپ‌بیت؛ قیمت به یک دلار رسید",
       "link": "https://ramzarz.news/news/magma-price-surge-upbit-listing/",
@@ -46,10 +58,34 @@
       "time": "2026-12-28T15:00:03.000Z"
     },
     {
+      "title": "پیش‌بینی آینده سولانا در ۲۰۲۷؛ چه قیمتی ضرر خریداران را جبران می‌کند؟",
+      "link": "https://arzdigital.com/blog/solana-price-in-2027-and-how-much-ground-sol-could-realistically-recover/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T14:55:08.000Z"
+    },
+    {
+      "title": "ارزهای ضد کوانتومی کدامند؟ معرفی ۱۰ ارز مقاوم در برابر رایانش کوانتومی",
+      "link": "https://arzdigital.com/blog/quantum-resistant-cryptocurrencies/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T14:17:19.000Z"
+    },
+    {
+      "title": "سکه الیزابت چیست؟ قیمت، عیار و ارزش خرید انواع سکه با طرح ملکه الیزابت",
+      "link": "https://arzdigital.com/blog/what-are-queen-elizabeth-ii-coins/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T13:09:30.000Z"
+    },
+    {
       "title": "تفاوت قیمت تتر و دلار چیست؟ بررسی دلایل اختلاف قیمت",
       "link": "https://ramzarz.news/difference-between-tether-and-dollar-prices/",
       "source": "رمزارز نیوز",
       "time": "2026-12-28T12:14:46.000Z"
+    },
+    {
+      "title": "آینده لایت کوین چگونه است؟ پیش بینی قیمت LTC از ۲۰۲۷ تا ۲۰۵۰",
+      "link": "https://arzdigital.com/blog/litecoin-future-price-prediction/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T12:12:13.000Z"
     },
     {
       "title": "مونرو چهار روز بالای ۴۰۰ دلار رفت؛ اما چرا دوام نیاورد؟",
@@ -58,28 +94,22 @@
       "time": "2026-12-28T11:30:56.000Z"
     },
     {
+      "title": "بهترین API قیمت طلا، دلار و ارز در ایران؛ مقایسه ۴ وب‌سرویس‌ ایرانی",
+      "link": "https://arzdigital.com/blog/best-gold-currency-price-api/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T11:01:10.000Z"
+    },
+    {
       "title": "رخنه امنیتی در پیمانکار لیدو؛ ۴۰۰ میلیون دلار اتر جابه‌جا می‌شود",
       "link": "https://ramzarz.news/news/lido-ether-migration-launchnodes-breach/",
       "source": "رمزارز نیوز",
       "time": "2026-12-28T10:51:01.000Z"
     },
     {
-      "title": "آخرین آزمون بیت‌کوین در ۲۰۲۶؛ چه اتفاق‌هایی قیمت را تکان می‌دهند؟",
-      "link": "https://ramzarz.news/news/bitcoin-year-end-2026-market-events/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-28T09:44:25.000Z"
-    },
-    {
-      "title": "افزایش قیمت نفت و عقب‌نشینی بیت‌کوین و طلا، در پی حمله آمریکا به کوبا",
-      "link": "https://ramzarz.news/news/cuba-strike-oil-bitcoin-gold/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-28T08:44:31.000Z"
-    },
-    {
-      "title": "مت‌گاکس پس از شش ماه سکوت، ۱.۶۶ میلیارد دلار بیت‌کوین جابه‌جا کرد",
-      "link": "https://ramzarz.news/news/mt-gox-bitcoin-transfer-six-month-pause/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-28T07:53:11.000Z"
+      "title": "۵ رویداد سرنوشت‌ساز برای بیت کوین و طلا در آخرین روزهای ۲۰۲۶",
+      "link": "https://arzdigital.com/blog/bitcoin-gold-stocks-events-final-week/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-28T10:04:37.000Z"
     }
   ]
 }
