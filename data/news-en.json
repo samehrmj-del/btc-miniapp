@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:12:48.623Z",
+  "updatedAt": "2026-12-29T15:12:40.353Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T15:00:00.000Z"
+    },
     {
       "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
       "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T16:43:29.000Z"
-    },
-    {
-      "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-      "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-      "source": "Decrypt",
-      "time": "2026-12-28T16:22:15.000Z"
     }
   ]
 }
