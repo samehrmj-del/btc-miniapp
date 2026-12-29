@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:49:50.380Z",
+  "updatedAt": "2026-12-29T11:12:39.488Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T11:00:20.000Z"
+    },
+    {
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T11:00:00.000Z"
+    },
     {
       "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
       "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T13:02:24.000Z"
-    },
-    {
-      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-      "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-28T12:16:09.000Z"
-    },
-    {
-      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-      "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-      "source": "Decrypt",
-      "time": "2026-12-28T12:01:03.000Z"
     }
   ]
 }
