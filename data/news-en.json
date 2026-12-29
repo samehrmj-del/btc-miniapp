@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:12:39.767Z",
+  "updatedAt": "2026-12-29T18:12:40.717Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-29T17:41:49.000Z"
+    },
     {
       "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
       "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-28T19:17:10.000Z"
-    },
-    {
-      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-      "source": "Decrypt",
-      "time": "2026-12-28T17:50:47.000Z"
     }
   ]
 }
