@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:12:50.985Z",
+  "updatedAt": "2026-12-30T19:12:43.673Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 23
+      "items": 21
     }
   ],
   "items": [
+    {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T18:25:50.000Z"
+    },
     {
       "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-29T22:12:43.000Z"
-    },
-    {
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T22:09:54.000Z"
     }
   ]
 }
