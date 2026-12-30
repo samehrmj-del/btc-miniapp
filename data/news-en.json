@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:12:51.064Z",
+  "updatedAt": "2026-12-30T10:12:58.095Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T10:01:06.000Z"
+    },
     {
       "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
       "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-29T15:00:00.000Z"
-    },
-    {
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T13:46:45.000Z"
     }
   ]
 }
