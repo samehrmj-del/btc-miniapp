@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T10:12:57.605Z",
+  "updatedAt": "2026-12-30T11:12:39.104Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
       "url": "https://arzdigital.com/feed/",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "items": 24
     },
     {
       "source": "رمزارز نیوز",
@@ -22,6 +22,24 @@
   ],
   "items": [
     {
+      "title": "سقوط ۷۶ درصدی معاملات سولانا؛ چرا هنوز قیمت ۸۵ دلار پیش‌بینی می‌شود؟",
+      "link": "https://ramzarz.news/news/solana-dex-volume-drop-2027-price/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-30T10:47:22.000Z"
+    },
+    {
+      "title": "قیمت ماینر در ایران؛ لیست قیمت انواع ماینر نو و دست دوم در ۱۴۰۵",
+      "link": "https://arzdigital.com/blog/miners-price-in-iran/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-30T10:43:04.000Z"
+    },
+    {
+      "title": "چگونه قیمت لحظه‌ای طلا و ارز را در سایت خود نمایش دهیم؟",
+      "link": "https://arzdigital.com/blog/display-live-gold-currency-prices-on-website/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-30T10:09:49.000Z"
+    },
+    {
       "title": "هشدار: این فیلترشکن جعلی می‌تواند کیف پول رمزارزی شما را خالی کند!",
       "link": "https://ramzarz.news/news/fake-android-vpn-crypto-wallet-warning/",
       "source": "رمزارز نیوز",
@@ -32,6 +50,12 @@
       "link": "https://ramzarz.news/news/coinbase-christmas-hack-87-million/",
       "source": "رمزارز نیوز",
       "time": "2026-12-30T08:39:33.000Z"
+    },
+    {
+      "title": "پیش‌بینی تحلیلگر باسابقه وال‌استریت از سرنوشت ۴ فلز گران‌بها در سال ۲۰۲۷",
+      "link": "https://arzdigital.com/blog/jeffrey-christian-2027-metals-outlook/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-30T08:36:14.000Z"
     },
     {
       "title": "جهش ۱۴ درصدی زی‌کش؛ ورود سرمایه به صندوق گری‌اسکیل شتاب گرفت",
@@ -58,34 +82,34 @@
       "time": "2026-12-29T17:30:15.000Z"
     },
     {
+      "title": "سرمایه‌گذاران ایرانی ارز دیجیتال در سال ۲۰۲۶ سود کردند یا ضرر؟",
+      "link": "https://arzdigital.com/blog/crypto-market-performance-2026/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-29T14:50:11.000Z"
+    },
+    {
       "title": "هشدار درباره سرقت ارزهای دیجیتال از طریق لینک واقعی گوگل داکس",
       "link": "https://ramzarz.news/news/google-docs-crypto-theft-warning/",
       "source": "رمزارز نیوز",
       "time": "2026-12-29T13:24:41.000Z"
     },
     {
+      "title": "پیش بینی قیمت طلا در هفته آینده؛ ۱۲ تا ۱۸ دی ۱۴۰۵",
+      "link": "https://arzdigital.com/blog/gold-price-prediction-next-week-12-to-18-dey-1405/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-29T12:30:00.000Z"
+    },
+    {
+      "title": "آینده بیبی دوج کوین چگونه است؟ پیش بینی قیمت BABYDOGE از ۲۰۲۷ تا ۲۰۵۰",
+      "link": "https://arzdigital.com/blog/babydoge-future-price-prediction/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-29T12:28:13.000Z"
+    },
+    {
       "title": "برندگان و بازندگان رمزارزها در سال ۲۰۲۶؛ چه کسانی برخلاف بازار درخشیدند؟",
       "link": "https://ramzarz.news/news/crypto-winners-losers-2026/",
       "source": "رمزارز نیوز",
       "time": "2026-12-29T11:37:09.000Z"
-    },
-    {
-      "title": "ورود ۴۴۹ میلیون دلار به صندوق‌های بیت‌کوین؛ چرا قیمت تکان نخورد؟",
-      "link": "https://ramzarz.news/news/bitcoin-etf-inflows-price-stalls/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-29T09:54:54.000Z"
-    },
-    {
-      "title": "از پیشنهاد چت‌جی‌پی‌تی تا سرقت حساب‌ها؛ گسترش بدافزار استخراج رمزارز",
-      "link": "https://ramzarz.news/news/crypto-mining-malware-ai-tool-logins/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-29T09:10:59.000Z"
-    },
-    {
-      "title": "خروج سنگین نهنگ اتریوم از استیکینگ؛ ۳۴۶ میلیون دلار راهی بایننس شد",
-      "link": "https://ramzarz.news/news/ethereum-whale-staking-exit-binance/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-29T08:53:18.000Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:12:58.095Z",
+  "updatedAt": "2026-12-30T11:12:39.581Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,28 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 22
+      "items": 23
     }
   ],
   "items": [
+    {
+      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "source": "Decrypt",
+      "time": "2026-12-30T11:01:03.000Z"
+    },
+    {
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T10:25:56.000Z"
+    },
     {
       "title": "Bittensor stops producing blocks amid suspected crypto exploit",
       "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-29T17:41:49.000Z"
-    },
-    {
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T16:52:31.000Z"
-    },
-    {
-      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-      "source": "Decrypt",
-      "time": "2026-12-29T16:34:37.000Z"
-    },
-    {
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T15:00:00.000Z"
     }
   ]
 }
