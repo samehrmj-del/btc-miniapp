@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:12:38.292Z",
+  "updatedAt": "2026-12-30T07:52:04.176Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,22 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ],
   "items": [
+    {
+      "title": "جهش ۱۴ درصدی زی‌کش؛ ورود سرمایه به صندوق گری‌اسکیل شتاب گرفت",
+      "link": "https://ramzarz.news/news/zcash-jumps-grayscale-etf-inflows/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-30T07:49:16.000Z"
+    },
+    {
+      "title": "رویای بیت‌کوین ۸۰ هزار دلاری به چند عامل گره خورد",
+      "link": "https://tejaratnews.com/%d8%b1%d9%88%db%8c%d8%a7%db%8c-%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%db%b8%db%b0-%d9%87%d8%b2%d8%a7%d8%b1-%d8%af%d9%84%d8%a7%d8%b1%db%8c-%d8%a8%d9%87-%da%86%d9%86%d8%af-%d8%b9%d8%a7",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-30T07:35:42.000Z"
+    },
     {
       "title": "چرا بیت کوین زیر ۴۹ هزار دلار ماند؟ سه عامل فشار بر قیمت",
       "link": "https://ramzarz.news/news/bitcoin-below-49k-three-factors/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/ethereum-whale-staking-exit-binance/",
       "source": "رمزارز نیوز",
       "time": "2026-12-29T08:53:18.000Z"
-    },
-    {
-      "title": "۵ پیش‌بینی غافلگیرکننده بنیان‌گذار سولانا درباره اقتصاد و فناوری در ۲۰۲۷",
-      "link": "https://arzdigital.com/blog/solana-co-founder-anatoly-yakovenko-2027-predictions/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-29T08:28:37.000Z"
-    },
-    {
-      "title": "جهش ۱۰۶ درصدی ماگما پیش از آغاز معاملات در آپ‌بیت؛ قیمت به یک دلار رسید",
-      "link": "https://ramzarz.news/news/magma-price-surge-upbit-listing/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-29T07:41:16.000Z"
     }
   ]
 }
