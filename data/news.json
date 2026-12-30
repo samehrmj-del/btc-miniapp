@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:00:35.613Z",
+  "updatedAt": "2026-12-30T17:12:50.610Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "شب‌نامه کریپتو؛ صورت‌جلسه فدرال رزرو، آزمایش‌های ضدکوانتومی اتریوم و جرم‌انگاری ماینینگ در روسیه!",
+      "link": "https://ramzarz.news/news/cryptonight-fed-minutes-eth-russia-mining/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-30T16:14:47.000Z"
+    },
     {
       "title": "صندلی داغ امروز و پشت پرده تهدید بیت کوین با بازده بالای ۵ درصدی!",
       "link": "https://ramzarz.news/news/hot-seat-us-treasury-yields-bitcoin/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/fake-android-vpn-crypto-wallet-warning/",
       "source": "رمزارز نیوز",
       "time": "2026-12-30T09:58:33.000Z"
-    },
-    {
-      "title": "سرقت ۸۷.۵ میلیون دلاری در ۳۴ دقیقه؛ کوین‌بیس جزئیات هک کریسمس را فاش کرد",
-      "link": "https://ramzarz.news/news/coinbase-christmas-hack-87-million/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-30T08:39:33.000Z"
     }
   ]
 }
