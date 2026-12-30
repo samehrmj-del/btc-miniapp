@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:12:51.266Z",
+  "updatedAt": "2026-12-30T13:12:38.218Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 23
+      "items": 22
     }
   ],
   "items": [
+    {
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T13:03:00.000Z"
+    },
     {
       "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
       "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
       "source": "Decrypt",
       "time": "2026-12-29T19:16:03.000Z"
-    },
-    {
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T19:07:10.000Z"
     }
   ]
 }
