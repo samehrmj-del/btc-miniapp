@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:12:39.104Z",
+  "updatedAt": "2026-12-30T12:12:51.139Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "اتفاق بی‌سابقه در تاریخ بیت کوین؛ دو سال متوالی ضرر ثبت شد!",
+      "link": "https://arzdigital.com/blog/bitcoin-first-back-to-back-losing-years/",
+      "source": "ارزدیجیتال",
+      "time": "2026-12-30T12:11:49.000Z"
+    },
+    {
+      "title": "توقف شبکه بیت‌تنسور؛ فروش مشکوک ۱۲ میلیون دلاری و تعلیق معاملات در کوین‌بیس",
+      "link": "https://ramzarz.news/news/bittensor-outage-coinbase-trading-suspension/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-30T11:49:16.000Z"
+    },
+    {
+      "title": "کشف ۷۳۰ دستگاه ماینر قاچاق به ارزش بیش از ۵۰ میلیارد تومان در تهران",
+      "link": "https://tejaratnews.com/%da%a9%d8%b4%d9%81-%db%b7%db%b3%db%b0-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%85%d8%a7%db%8c%d9%86%d8%b1-%d9%82%d8%a7%da%86%d8%a7%d9%82-%d8%a8%d9%87-%d8%a7%d8%b1%d8%b2%d8%b4-%d8%a8%db%8c%d8%b4-%d8%a7",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-30T11:40:35.000Z"
+    },
     {
       "title": "سقوط ۷۶ درصدی معاملات سولانا؛ چرا هنوز قیمت ۸۵ دلار پیش‌بینی می‌شود؟",
       "link": "https://ramzarz.news/news/solana-dex-volume-drop-2027-price/",
@@ -92,24 +110,6 @@
       "link": "https://ramzarz.news/news/google-docs-crypto-theft-warning/",
       "source": "رمزارز نیوز",
       "time": "2026-12-29T13:24:41.000Z"
-    },
-    {
-      "title": "پیش بینی قیمت طلا در هفته آینده؛ ۱۲ تا ۱۸ دی ۱۴۰۵",
-      "link": "https://arzdigital.com/blog/gold-price-prediction-next-week-12-to-18-dey-1405/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-29T12:30:00.000Z"
-    },
-    {
-      "title": "آینده بیبی دوج کوین چگونه است؟ پیش بینی قیمت BABYDOGE از ۲۰۲۷ تا ۲۰۵۰",
-      "link": "https://arzdigital.com/blog/babydoge-future-price-prediction/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-29T12:28:13.000Z"
-    },
-    {
-      "title": "برندگان و بازندگان رمزارزها در سال ۲۰۲۶؛ چه کسانی برخلاف بازار درخشیدند؟",
-      "link": "https://ramzarz.news/news/crypto-winners-losers-2026/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-29T11:37:09.000Z"
     }
   ]
 }
