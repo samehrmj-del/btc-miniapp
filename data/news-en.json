@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:12:43.673Z",
+  "updatedAt": "2026-12-30T20:12:49.151Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,22 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 21
+      "items": 20
     }
   ],
   "items": [
+    {
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T19:38:27.000Z"
+    },
+    {
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T19:09:45.000Z"
+    },
     {
       "title": "Bittensor co-founder pledges to repay users after $39M hack",
       "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -34,7 +46,7 @@
       "time": "2026-12-30T17:01:02.000Z"
     },
     {
-      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
       "source": "Decrypt",
       "time": "2026-12-30T16:36:58.000Z"
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-30T01:54:18.000Z"
-    },
-    {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T23:02:40.000Z"
-    },
-    {
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-29T22:12:43.000Z"
     }
   ]
 }
