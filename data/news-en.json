@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:12:35.900Z",
+  "updatedAt": "2026-12-30T06:12:41.035Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-30T06:00:00.000Z"
+    },
     {
       "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-29T12:11:54.000Z"
-    },
-    {
-      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-      "source": "Decrypt",
-      "time": "2026-12-29T12:01:46.000Z"
     }
   ]
 }
