@@ -17,6 +17,18 @@
   },
   "history": [
     {
+      "at": "2026-12-30T22:34:24.677Z",
+      "candle": 1798666200,
+      "market": "BTCIRT",
+      "kind": "signal1h",
+      "tf": "1h",
+      "from": "wait",
+      "to": "buy",
+      "text": "سیگنال ۱ ساعته بیت‌کوین/تومان از «صبر» به «خرید» تغییر کرد (اطمینان ۵۳٪)",
+      "price": 14883162835,
+      "sent": true
+    },
+    {
       "at": "2026-12-30T20:34:24.892Z",
       "candle": 1798659000,
       "market": "BTCIRT",
@@ -328,18 +340,9 @@
       "to": "down",
       "price": 48433.9,
       "sent": true
-    },
-    {
-      "at": "2026-12-28T04:34:18.556Z",
-      "candle": 1798417800,
-      "market": "BTCIRT",
-      "kind": "trend",
-      "text": "روند ۴ ساعته بیت‌کوین/تومان از «صعودی» به «خنثی» تغییر کرد",
-      "price": 14201000001,
-      "sent": true
     }
   ],
-  "updatedAt": "2026-12-30T20:34:24.892Z",
+  "updatedAt": "2026-12-30T22:34:24.677Z",
   "chatId": "439533854",
   "signals": {
     "BTCUSDT": {
@@ -359,22 +362,22 @@
   },
   "signals1h": {
     "BTCUSDT": {
-      "t": 1798651800,
+      "t": 1798666200,
       "action": "wait",
-      "lean": "wait",
-      "score": 23,
-      "confidence": 23,
-      "price": 48446,
+      "lean": "buy",
+      "score": 58,
+      "confidence": 59,
+      "price": 49519.94,
       "alertAt": 1798594456
     },
     "BTCIRT": {
-      "t": 1798659000,
-      "action": "wait",
+      "t": 1798666200,
+      "action": "buy",
       "lean": "buy",
       "score": 52,
       "confidence": 53,
-      "price": 14576000009,
-      "alertAt": 1798662857
+      "price": 14883162835,
+      "alertAt": 1798670058
     }
   },
   "regime1h": {
