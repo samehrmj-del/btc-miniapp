@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:12:47.581Z",
+  "updatedAt": "2026-12-31T18:12:34.377Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -10,22 +10,40 @@
     {
       "source": "رمزارز نیوز",
       "url": "https://ramzarz.news/feed/",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "items": 10
     },
     {
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 3
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "شب‌نامه کریپتو؛ ترن هوایی بیت کوین، رالی کوین‌های حریم خصوصی و زره کوانتومی اتریوم!",
+      "link": "https://ramzarz.news/news/cryptonight-btc-privacy-coins-eth-quantum/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T17:00:41.000Z"
+    },
+    {
+      "title": "رشد دو رقمی پاپکت و توربو هم‌زمان با اعلام لیست شدن در آپ‌بیت!",
+      "link": "https://ramzarz.news/news/upbit-popcat-turbo-listings/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T15:30:04.000Z"
+    },
     {
       "title": "تازه‌ترین پیش‌بینی تحلیلگری که سقوط بیت کوین در ۲۰۲۶ را درست حدس زده بود!",
       "link": "https://arzdigital.com/blog/benjamin-cowen-bitcoin-price-prediction-2027/",
       "source": "ارزدیجیتال",
       "time": "2026-12-31T15:03:50.000Z"
+    },
+    {
+      "title": "پیش‌بینی جدید مورگان استنلی از مسیر نرخ بهره فدرال رزرو آمریکا!",
+      "link": "https://ramzarz.news/news/morgan-stanley-fed-rate-hikes/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T14:30:53.000Z"
     },
     {
       "title": "برندگان و بازندگان کریپتو در سال ۲۰۲۶؛ کدام ارزها سود نجومی دادند؟",
@@ -46,6 +64,24 @@
       "time": "2026-12-31T13:01:42.000Z"
     },
     {
+      "title": "سه سناریوی کریپتوکوانت برای بیت‌ کوین در سال ۲۰۲۷",
+      "link": "https://ramzarz.news/news/btc-price-cryptoquant-scenarios-2027/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T12:30:56.000Z"
+    },
+    {
+      "title": "زی کش به بالای ۱,۰۰۰ دلار برگشت؛ روند صعودی ZEC ادامه دارد؟",
+      "link": "https://ramzarz.news/news/zcash-quantum-resistant-privacy-rally/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T11:44:49.000Z"
+    },
+    {
+      "title": "آخرین وضعیت آدرس‌های اتریوم در برابر تهدیدات کوانتومی!",
+      "link": "https://ramzarz.news/news/ethereum-quantum-safe-upgrade/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T11:29:47.000Z"
+    },
+    {
       "title": "علت افزایش قیمت دلار امروز چیست؟ دلار تا کجا پیش می‌رود؟",
       "link": "https://arzdigital.com/blog/dollar-price-surge-reasons-prediction/",
       "source": "ارزدیجیتال",
@@ -64,52 +100,16 @@
       "time": "2026-12-31T10:25:00.000Z"
     },
     {
+      "title": "سال سخت میم‌ کوین‌ها",
+      "link": "https://ramzarz.news/news/meme-coins-market-losses/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T08:47:02.000Z"
+    },
+    {
       "title": "بیت‌کوین در آخرین روز سال سبزپوش شد",
       "link": "https://tejaratnews.com/%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%af%d8%b1-%d8%a2%d8%ae%d8%b1%db%8c%d9%86-%d8%b1%d9%88%d8%b2-%d8%b3%d8%a7%d9%84-%d8%b3%d8%a8%d8%b2%d9%be%d9%88%d8%b4-%d8%b4%d8%af",
       "source": "تجارت‌نیوز",
       "time": "2026-12-31T08:30:43.000Z"
-    },
-    {
-      "title": "کارنامه ارزهای جهان در ۲۰۲۶؛ کدام ارزها دلار آمریکا را شکست دادند؟",
-      "link": "https://arzdigital.com/blog/global-currency-scorecard-2026-dollar-dominance/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T14:30:00.000Z"
-    },
-    {
-      "title": "هر یک مثقال طلا چند گرم است؟ جدول تبدیل مثقال به گرم و طلای ۱۸ عیار",
-      "link": "https://arzdigital.com/blog/how-much-does-a-mithghal-weigh/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T13:58:05.000Z"
-    },
-    {
-      "title": "هنگام ریزش بیت کوین، بخریم یا صبر کنیم؟ راز سودآوری خرید در بازار نزولی",
-      "link": "https://arzdigital.com/blog/bitcoin-buying-during-market-crash/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T13:30:00.000Z"
-    },
-    {
-      "title": "ایردراپ چیست؟ آموزش کسب ارز دیجیتال رایگان – آپدیت ۲۰۲۷",
-      "link": "https://arzdigital.com/blog/what-is-an-airdrop/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T12:32:32.000Z"
-    },
-    {
-      "title": "اتفاق بی‌سابقه در تاریخ بیت کوین؛ دو سال متوالی ضرر ثبت شد!",
-      "link": "https://arzdigital.com/blog/bitcoin-first-back-to-back-losing-years/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T12:11:49.000Z"
-    },
-    {
-      "title": "کشف ۷۳۰ دستگاه ماینر قاچاق به ارزش بیش از ۵۰ میلیارد تومان در تهران",
-      "link": "https://tejaratnews.com/%da%a9%d8%b4%d9%81-%db%b7%db%b3%db%b0-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%85%d8%a7%db%8c%d9%86%d8%b1-%d9%82%d8%a7%da%86%d8%a7%d9%82-%d8%a8%d9%87-%d8%a7%d8%b1%d8%b2%d8%b4-%d8%a8%db%8c%d8%b4-%d8%a7",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-30T11:40:35.000Z"
-    },
-    {
-      "title": "قیمت ماینر در ایران؛ لیست قیمت انواع ماینر نو و دست دوم در ۱۴۰۵",
-      "link": "https://arzdigital.com/blog/miners-price-in-iran/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T10:43:04.000Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:12:48.218Z",
+  "updatedAt": "2026-12-31T18:12:34.796Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,28 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 18
+      "items": 19
     }
   ],
   "items": [
+    {
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "source": "Decrypt",
+      "time": "2026-12-31T18:01:03.000Z"
+    },
+    {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-31T18:00:00.000Z"
+    },
+    {
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-31T17:32:01.000Z"
+    },
     {
       "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
       "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-30T18:25:50.000Z"
-    },
-    {
-      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-      "source": "Decrypt",
-      "time": "2026-12-30T17:01:02.000Z"
-    },
-    {
-      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-      "source": "Decrypt",
-      "time": "2026-12-30T16:36:58.000Z"
-    },
-    {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T16:21:32.000Z"
     }
   ]
 }
