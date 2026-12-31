@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:12:40.586Z",
+  "updatedAt": "2026-12-31T09:12:38.676Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-31T08:38:29.000Z"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -134,12 +140,6 @@
       "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
       "source": "Decrypt",
       "time": "2026-12-30T11:01:03.000Z"
-    },
-    {
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T11:00:00.000Z"
     }
   ]
 }
