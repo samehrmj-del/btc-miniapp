@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:12:34.587Z",
+  "updatedAt": "2026-12-31T16:12:30.317Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "رشد دو رقمی پاپکت و توربو هم‌زمان با اعلام لیست شدن در آپ‌بیت!",
+      "link": "https://ramzarz.news/news/upbit-popcat-turbo-listings/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T15:30:04.000Z"
+    },
     {
       "title": "تازه‌ترین پیش‌بینی تحلیلگری که سقوط بیت کوین در ۲۰۲۶ را درست حدس زده بود!",
       "link": "https://arzdigital.com/blog/benjamin-cowen-bitcoin-price-prediction-2027/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/bitcoin-rally-security-upgrade/",
       "source": "رمزارز نیوز",
       "time": "2026-12-31T07:00:05.000Z"
-    },
-    {
-      "title": "شب‌نامه کریپتو؛ صورت‌جلسه فدرال رزرو، آزمایش‌های ضدکوانتومی اتریوم و جرم‌انگاری ماینینگ در روسیه!",
-      "link": "https://ramzarz.news/news/cryptonight-fed-minutes-eth-russia-mining/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-30T16:14:47.000Z"
     }
   ]
 }
