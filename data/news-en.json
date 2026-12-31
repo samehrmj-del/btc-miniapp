@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:12:30.691Z",
+  "updatedAt": "2026-12-31T17:12:48.218Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2026-12-31T16:59:29.000Z"
+    },
     {
       "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
       "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-30T16:21:32.000Z"
-    },
-    {
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T15:59:01.000Z"
     }
   ]
 }
