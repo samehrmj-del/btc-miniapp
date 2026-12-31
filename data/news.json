@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:12:38.808Z",
+  "updatedAt": "2026-12-31T13:12:33.878Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,22 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 3
     }
   ],
   "items": [
+    {
+      "title": "حساب دو پلتفرم فروش تتر مسدود شد",
+      "link": "https://tejaratnews.com/%d8%ad%d8%b3%d8%a7%d8%a8-%d8%af%d9%88-%d9%be%d9%84%d8%aa%d9%81%d8%b1%d9%85-%d9%81%d8%b1%d9%88%d8%b4-%d8%aa%d8%aa%d8%b1-%d9%85%d8%b3%d8%af%d9%88%d8%af-%d8%b4%d8%af",
+      "source": "تجارت‌نیوز",
+      "time": "2026-12-31T13:01:42.000Z"
+    },
+    {
+      "title": "سه سناریوی کریپتوکوانت برای بیت‌ کوین در سال ۲۰۲۷",
+      "link": "https://ramzarz.news/news/btc-price-cryptoquant-scenarios-2027/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T12:30:56.000Z"
+    },
     {
       "title": "زی کش به بالای ۱,۰۰۰ دلار برگشت؛ روند صعودی ZEC ادامه دارد؟",
       "link": "https://ramzarz.news/news/zcash-quantum-resistant-privacy-rally/",
@@ -98,18 +110,6 @@
       "link": "https://ramzarz.news/news/crypto-thefts-2026-binance-top-five/",
       "source": "رمزارز نیوز",
       "time": "2026-12-30T13:30:39.000Z"
-    },
-    {
-      "title": "هنگام ریزش بیت کوین، بخریم یا صبر کنیم؟ راز سودآوری خرید در بازار نزولی",
-      "link": "https://arzdigital.com/blog/bitcoin-buying-during-market-crash/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T13:30:00.000Z"
-    },
-    {
-      "title": "بیت‌کوین به محدوده کف‌های تاریخی برگشت؛ چرا افت قیمت ممکن است ادامه پیدا کند؟",
-      "link": "https://ramzarz.news/news/bitcoin-historical-bottom-glassnode/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-30T12:39:24.000Z"
     }
   ]
 }
