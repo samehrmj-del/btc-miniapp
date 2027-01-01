@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:12:34.185Z",
+  "updatedAt": "2027-01-01T16:40:08.409Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2027-01-01T16:14:13.000Z"
+    },
     {
       "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
       "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-30T23:26:58.000Z"
-    },
-    {
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T22:11:27.000Z"
     }
   ]
 }
