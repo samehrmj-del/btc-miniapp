@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:40:08.409Z",
+  "updatedAt": "2027-01-01T18:12:50.935Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "source": "Decrypt",
+      "time": "2027-01-01T18:01:03.000Z"
+    },
+    {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "time": "2027-01-01T17:13:39.000Z"
+    },
     {
       "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
       "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -128,18 +140,6 @@
       "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-31T05:09:07.000Z"
-    },
-    {
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-31T02:14:05.000Z"
-    },
-    {
-      "title": "NSA names cryptographic algorithms at risk from AI advances",
-      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T23:26:58.000Z"
     }
   ]
 }
