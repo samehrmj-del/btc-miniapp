@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:12:30.817Z",
+  "updatedAt": "2027-01-01T12:12:33.567Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,7 +17,7 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 2
+      "items": 1
     }
   ],
   "items": [
@@ -94,12 +94,6 @@
       "time": "2026-12-31T13:26:07.000Z"
     },
     {
-      "title": "حساب دو پلتفرم فروش تتر مسدود شد",
-      "link": "https://tejaratnews.com/%d8%ad%d8%b3%d8%a7%d8%a8-%d8%af%d9%88-%d9%be%d9%84%d8%aa%d9%81%d8%b1%d9%85-%d9%81%d8%b1%d9%88%d8%b4-%d8%aa%d8%aa%d8%b1-%d9%85%d8%b3%d8%af%d9%88%d8%af-%d8%b4%d8%af",
-      "source": "تجارت‌نیوز",
-      "time": "2026-12-31T13:01:42.000Z"
-    },
-    {
       "title": "سه سناریوی کریپتوکوانت برای بیت‌ کوین در سال ۲۰۲۷",
       "link": "https://ramzarz.news/news/btc-price-cryptoquant-scenarios-2027/",
       "source": "رمزارز نیوز",
@@ -110,6 +104,12 @@
       "link": "https://ramzarz.news/news/zcash-quantum-resistant-privacy-rally/",
       "source": "رمزارز نیوز",
       "time": "2026-12-31T11:44:49.000Z"
+    },
+    {
+      "title": "آخرین وضعیت آدرس‌های اتریوم در برابر تهدیدات کوانتومی!",
+      "link": "https://ramzarz.news/news/ethereum-quantum-safe-upgrade/",
+      "source": "رمزارز نیوز",
+      "time": "2026-12-31T11:29:47.000Z"
     }
   ]
 }
