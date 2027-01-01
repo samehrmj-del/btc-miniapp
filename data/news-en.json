@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:12:31.426Z",
+  "updatedAt": "2027-01-01T16:12:34.185Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -17,10 +17,16 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
       "ok": true,
-      "items": 19
+      "items": 20
     }
   ],
   "items": [
+    {
+      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "source": "Decrypt",
+      "time": "2027-01-01T16:01:04.000Z"
+    },
     {
       "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
       "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
@@ -134,12 +140,6 @@
       "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-30T22:11:27.000Z"
-    },
-    {
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T21:46:13.000Z"
     }
   ]
 }
