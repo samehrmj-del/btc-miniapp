@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:12:32.806Z",
+  "updatedAt": "2027-01-01T11:12:30.817Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "بیت‌کوین با سقوط نزدیک به ۴۴ درصدی، یک الگوی تاریخی را شکست",
+      "link": "https://ramzarz.news/news/bitcoin-2026-drop-breaks-cycle/",
+      "source": "رمزارز نیوز",
+      "time": "2027-01-01T10:45:04.000Z"
+    },
     {
       "title": "از سود ۹ میلیون دلاری بیت‌کوین تا شرط‌بندی ۳۷.۷ میلیون دلاری روی اتریوم",
       "link": "https://ramzarz.news/news/whale-ethereum-long-bitcoin-profit/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/zcash-quantum-resistant-privacy-rally/",
       "source": "رمزارز نیوز",
       "time": "2026-12-31T11:44:49.000Z"
-    },
-    {
-      "title": "آخرین وضعیت آدرس‌های اتریوم در برابر تهدیدات کوانتومی!",
-      "link": "https://ramzarz.news/news/ethereum-quantum-safe-upgrade/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-31T11:29:47.000Z"
     }
   ]
 }
