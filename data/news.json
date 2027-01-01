@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:09:42.664Z",
+  "updatedAt": "2027-01-01T09:12:32.386Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -17,10 +17,28 @@
       "source": "تجارت‌نیوز",
       "url": "https://www.tejaratnews.com/feed",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ],
   "items": [
+    {
+      "title": "بیت‌کوین برای دومین سال متوالی با افت سالانه روبه‌رو شد",
+      "link": "https://tejaratnews.com/%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d9%88%d9%85%db%8c%d9%86-%d8%b3%d8%a7%d9%84-%d9%85%d8%aa%d9%88%d8%a7%d9%84%db%8c-%d8%a8%d8%a7-%d8%a7%d9%81%d8%aa",
+      "source": "تجارت‌نیوز",
+      "time": "2027-01-01T09:08:28.000Z"
+    },
+    {
+      "title": "۵ ارز دیجیتال با شانس جهش در سال ۲۰۲۷؛ انتخاب‌های یک تحلیلگر مطرح بازار",
+      "link": "https://arzdigital.com/blog/van-de-poppe-5-altcoin-picks-2027/",
+      "source": "ارزدیجیتال",
+      "time": "2027-01-01T08:58:56.000Z"
+    },
+    {
+      "title": "آینده باینری ایکس؛ پیش بینی قیمت فور (FORM) از سال ۲۰۲۷ تا ۲۰۳۰",
+      "link": "https://arzdigital.com/blog/bnx-future-price-prediction/",
+      "source": "ارزدیجیتال",
+      "time": "2027-01-01T08:42:48.000Z"
+    },
     {
       "title": "شب‌نامه کریپتو؛ ترن هوایی بیت کوین، رالی کوین‌های حریم خصوصی و زره کوانتومی اتریوم!",
       "link": "https://ramzarz.news/news/cryptonight-btc-privacy-coins-eth-quantum/",
@@ -92,24 +110,6 @@
       "link": "https://arzdigital.com/blog/martingale-vs-whole-purchase-in-crypto/",
       "source": "ارزدیجیتال",
       "time": "2026-12-31T10:50:00.000Z"
-    },
-    {
-      "title": "بررسی آخرین گزارش فدرال رزرو در ۲۰۲۶؛ ۵ نکته مهم برای سرمایه‌گذاران",
-      "link": "https://arzdigital.com/blog/fed-final-meeting-minutes-2026/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-31T10:25:00.000Z"
-    },
-    {
-      "title": "سال سخت میم‌ کوین‌ها",
-      "link": "https://ramzarz.news/news/meme-coins-market-losses/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-31T08:47:02.000Z"
-    },
-    {
-      "title": "قیمت بیت‌ کوین به محدوده ۵۱ هزار دلار رسید؛ علت جهش قیمت چیست؟",
-      "link": "https://ramzarz.news/news/bitcoin-rally-security-upgrade/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-31T07:00:05.000Z"
     }
   ]
 }
