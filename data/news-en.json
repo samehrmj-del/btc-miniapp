@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:12:54.589Z",
+  "updatedAt": "2027-01-01T00:12:32.469Z",
   "sources": [
     {
       "source": "CoinDesk",
@@ -16,11 +16,17 @@
     {
       "source": "Decrypt",
       "url": "https://decrypt.co/feed",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "items": 19
     }
   ],
   "items": [
+    {
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "source": "Decrypt",
+      "time": "2026-12-31T18:01:03.000Z"
+    },
     {
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
       "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40,10 +46,22 @@
       "time": "2026-12-31T16:59:29.000Z"
     },
     {
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "source": "Decrypt",
+      "time": "2026-12-31T16:01:03.000Z"
+    },
+    {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-31T14:10:18.000Z"
+    },
+    {
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "source": "Decrypt",
+      "time": "2026-12-31T14:01:02.000Z"
     },
     {
       "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
@@ -122,24 +140,6 @@
       "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "time": "2026-12-30T18:25:50.000Z"
-    },
-    {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T16:21:32.000Z"
-    },
-    {
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T15:59:01.000Z"
-    },
-    {
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "time": "2026-12-30T13:48:57.000Z"
     }
   ]
 }
