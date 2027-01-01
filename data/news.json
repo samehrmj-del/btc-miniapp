@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:12:33.567Z",
+  "updatedAt": "2027-01-01T14:12:31.149Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,12 @@
     }
   ],
   "items": [
+    {
+      "title": "احتمال افزایش نرخ بهره آمریکا به ۸۹٪ رسید؛ فشار بر رمزارزها ادامه دارد؟",
+      "link": "https://ramzarz.news/news/us-jobless-claims-rate-hike-crypto-pressure/",
+      "source": "رمزارز نیوز",
+      "time": "2027-01-01T13:40:54.000Z"
+    },
     {
       "title": "بیت‌کوین با سقوط نزدیک به ۴۴ درصدی، یک الگوی تاریخی را شکست",
       "link": "https://ramzarz.news/news/bitcoin-2026-drop-breaks-cycle/",
@@ -104,12 +110,6 @@
       "link": "https://ramzarz.news/news/zcash-quantum-resistant-privacy-rally/",
       "source": "رمزارز نیوز",
       "time": "2026-12-31T11:44:49.000Z"
-    },
-    {
-      "title": "آخرین وضعیت آدرس‌های اتریوم در برابر تهدیدات کوانتومی!",
-      "link": "https://ramzarz.news/news/ethereum-quantum-safe-upgrade/",
-      "source": "رمزارز نیوز",
-      "time": "2026-12-31T11:29:47.000Z"
     }
   ]
 }
