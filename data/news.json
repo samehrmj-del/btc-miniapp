@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:12:51.040Z",
+  "updatedAt": "2027-01-02T08:12:48.601Z",
   "sources": [
     {
       "source": "ارزدیجیتال",
@@ -21,6 +21,18 @@
     }
   ],
   "items": [
+    {
+      "title": "آخرین وضعیت صرافی‌ها امروز شنبه ۱۲ دی؛ وضعیت واریز/برداشت و معاملات",
+      "link": "https://arzdigital.com/blog/latest-status-of-iranian-crypto-exchanges/",
+      "source": "ارزدیجیتال",
+      "time": "2027-01-02T08:01:22.000Z"
+    },
+    {
+      "title": "آدرس صرافی‌ها و وب‌سایت‌های ضروری در زمان قطعی اینترنت",
+      "link": "https://arzdigital.com/blog/list-of-addresses-of-crypto-exchanges-and-websites/",
+      "source": "ارزدیجیتال",
+      "time": "2027-01-02T07:24:25.000Z"
+    },
     {
       "title": "۵ ارز دیجیتال با شانس جهش در سال ۲۰۲۷؛ انتخاب‌های یک تحلیلگر مطرح بازار",
       "link": "https://arzdigital.com/blog/van-de-poppe-5-altcoin-picks-2027/",
@@ -98,18 +110,6 @@
       "link": "https://arzdigital.com/blog/bitcoin-first-back-to-back-losing-years/",
       "source": "ارزدیجیتال",
       "time": "2026-12-30T12:11:49.000Z"
-    },
-    {
-      "title": "قیمت ماینر در ایران؛ لیست قیمت انواع ماینر نو و دست دوم در ۱۴۰۵",
-      "link": "https://arzdigital.com/blog/miners-price-in-iran/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T10:43:04.000Z"
-    },
-    {
-      "title": "چگونه قیمت لحظه‌ای طلا و ارز را در سایت خود نمایش دهیم؟",
-      "link": "https://arzdigital.com/blog/display-live-gold-currency-prices-on-website/",
-      "source": "ارزدیجیتال",
-      "time": "2026-12-30T10:09:49.000Z"
     }
   ]
 }
